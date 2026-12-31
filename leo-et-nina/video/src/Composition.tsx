@@ -3,9 +3,12 @@ import { Audio } from "@remotion/media";
 import { AbsoluteFill, Composition, Img, Sequence, Still, staticFile, useCurrentFrame } from "remotion";
 import T0 from "./timing.json";
 import { C, Bill, Char, ease, T, Tag } from "./kit";
-import { Card, SC } from "./scenes";
+import { Card, SC as SC1 } from "./scenes";
+import { SC2 } from "./scenes2";
 
-const BG = [C.cream, "#FFE3D6", "#D8ECFB", "#E9E0FA", "#DDF2E3", "#CFE4F8", "#FFEFC2"];
+const SC = { ...SC1, ...SC2 };
+
+const BG = [C.cream, "#FFE3D6", "#D8ECFB", "#E9E0FA", "#DDF2E3", "#CFE4F8", "#FBE0E6", "#E4E7EE", "#FFEFC2"];
 type Sc = { id: string; start: number; dur: number; beats: number[]; n?: number; ch?: string };
 const scenes = T0.scenes as Sc[];
 let cur = 0;

@@ -12,20 +12,22 @@ Léo et Nina ont le même âge, le même métier, le même salaire et les mêmes
 
 00:00 Le piège
 00:29 Le tapis roulant
-01:30 Les fuites invisibles
-02:22 Le vrai prix des choses
-03:01 La règle des 50 %
-03:39 La boule de neige
-04:28 Ton plan en 3 étapes
+02:02 Les fuites invisibles
+03:51 Le vrai prix des choses
+05:03 La règle des 50 %
+06:02 La boule de neige
+08:04 « Oui, mais moi… »
+09:15 Les 3 erreurs
+09:49 Ton plan en 3 étapes
 
-Hypothèses : salaire net de 1 800 € augmenté de 100 €/mois chaque année ; Nina place la moitié de chaque augmentation (50 €/mois la 2e année, 100 € la 3e…, plafonné à 500 €/mois) ; rendement hypothétique de 5 % par an, hors frais, impôts et inflation.
+Hypothèses : salaire net de 1 800 € augmenté de 100 €/mois chaque année ; Nina place la moitié de chaque augmentation (50 €/mois la 2e année, 100 € la 3e…, plafonné à 500 €/mois) ; rendement hypothétique de 5 % par an, hors frais, impôts et inflation. Crédit auto : 15 000 € sur 60 mois à 6 %. Comparaison 30 ans / 20 ans : 200 €/mois à 5 % par an.
 Contenu éducatif, pas un conseil en investissement. Investir comporte un risque de perte en capital.
 
 **Tags** : finances personnelles, épargne, gérer son argent, budget, augmentation de salaire, intérêts composés, liberté financière
 
 **Commentaire à épingler** : Quelle dépense tu supprimes en premier ? Moi, je commence par…
 
-**Au moment de publier** : ajouter `sous-titres.srt`, `miniature.png`, et un écran de fin sur les 7 dernières secondes.
+**Au moment de publier** : ajouter `sous-titres.srt`, `miniature.png`, et un écran de fin sur les 12 dernières secondes.
 
 # Prochains sujets (même univers, Léo et Nina)
 1. Bonne dette, mauvaise dette (annoncée à la fin de la vidéo 1)

@@ -13,7 +13,7 @@ for sid,ch,ls in S:
         nz=np.where(np.abs(a)>.01)[0]; a=a[max(0,nz[0]-600):nz[-1]+1800]
         beats.append(round((t-start)*FPS)); ev.append((t,'pop')); clips.append((t,a)); d=len(a)/SR; sub.append((t,t+d,x)); t+=d+GAP
     t+=TAIL-GAP; tl.append(dict(id=sid,start=round(start*FPS),beats=beats))
-t+=7 # ecran de fin
+t+=11.5 # ecran de fin
 tot=round(t*FPS)
 for i,s in enumerate(tl): s['dur']=(tl[i+1]['start'] if i+1<len(tl) else tot)-s['start']
 json.dump(dict(total=tot,scenes=tl),open(P+'/src/timing.json','w'),ensure_ascii=False,indent=1)
@@ -43,9 +43,9 @@ while bt*B<t:
 M/=abs(M).max(); f=int(3*SR); M[-f:]*=np.linspace(1,0,f); 
 e=np.convolve((abs(V)>.02).astype(float),np.ones(6000)/6000,'same'); duck=1-.55*np.clip(e*3,0,1)
 V*=.8/abs(V).max(); mix=V+F+M*.17*duck; mix=np.tanh(mix*1.15)
-sf.write(P+'/public/mix.wav',np.stack([mix,mix],1),SR)
+sf.write(P+'/public/mix.wav',mix,SR)
 # sous-titres, avec nombres en chiffres
-R=[("cent vingt-neuf mille","129 000"),("trente et un mille six cents","31 600"),("vingt-sept mille","27 000"),("quarante mille","40 000"),("trente mille","30 000"),("neuf mille","9 000"),("deux mille huit cents","2 800"),("mille huit cents","1 800"),("mille sept cents","1 700"),("cinq mille","5 000"),("deux mille","2 000"),("mille euros","1 000 €"),("cent quatre-vingts","180"),("quatre-vingt-quatre","84"),("cent cinquante","150"),("cinq cents","500"),("Soixante-quinze","75"),("cent vingt","120"),("cinquante","50"),("Cinquante","50"),("cinq pour cent","5 %"),("zéro pour cent","0 %"),("cent euros","100 €"),("vingt du mois","20 du mois"),("quinze euros","15 €"),("douze","12")]
+R=[("mille neuf cent cinquante-cinq","1955"),("quinze mille euros","15 000 €"),("deux cent quatre-vingt-dix","290"),("dix-sept mille quatre cents","17 400"),("Deux mille quatre cents","2 400"),("deux mille trois cents","2 300"),("cent soixante-trois mille","163 000"),("quatre-vingt-un mille","81 000"),("vingt-quatre mille","24 000"),("deux cents euros","200 €"),("six pour cent","6 %"),("deux pour cent","2 %"),("Vingt euros","20 €"),("cent vingt-neuf mille","129 000"),("trente et un mille six cents","31 600"),("vingt-sept mille","27 000"),("quarante mille","40 000"),("trente mille","30 000"),("neuf mille","9 000"),("Neuf mille","9 000"),("trente pour cent","30 %"),("vingt euros par sortie","20 € par sortie"),("deux cents fois","200 fois"),("quarante euros","40 €"),("deux mille huit cents","2 800"),("mille huit cents","1 800"),("mille sept cents","1 700"),("cinq mille","5 000"),("deux mille","2 000"),("mille euros","1 000 €"),("cent quatre-vingts","180"),("quatre-vingt-quatre","84"),("cent cinquante","150"),("cinq cents","500"),("Soixante-quinze","75"),("cent vingt","120"),("cinquante","50"),("Cinquante","50"),("cinq pour cent","5 %"),("zéro pour cent","0 %"),("cent euros","100 €"),("vingt du mois","20 du mois"),("quinze euros","15 €"),("douze","12")]
 ts=lambda x:f"{int(x//3600):02}:{int(x//60%60):02}:{int(x%60):02},{int(x%1*1000):03}"
 with open(SRT,'w') as o:
     for i,(a,b,x) in enumerate(sub,1):

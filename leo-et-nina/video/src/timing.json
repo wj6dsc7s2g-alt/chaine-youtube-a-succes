@@ -1,0 +1,566 @@
+{
+ "total": 21602,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0,
+   "beats": [
+    10,
+    70
+   ],
+   "dur": 178
+  },
+  {
+   "id": "piege",
+   "start": 178,
+   "beats": [
+    10,
+    92
+   ],
+   "dur": 195
+  },
+  {
+   "id": "duo",
+   "start": 373,
+   "beats": [
+    10,
+    120,
+    225,
+    372
+   ],
+   "dur": 514
+  },
+  {
+   "id": "card",
+   "n": 1,
+   "ch": "Le tapis roulant",
+   "start": 887,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "depart",
+   "start": 959,
+   "beats": [
+    11,
+    125
+   ],
+   "dur": 258
+  },
+  {
+   "id": "augment",
+   "start": 1217,
+   "beats": [
+    11,
+    152,
+    233,
+    366
+   ],
+   "dur": 550
+  },
+  {
+   "id": "hedon",
+   "start": 1767,
+   "beats": [
+    11,
+    102,
+    241
+   ],
+   "dur": 359
+  },
+  {
+   "id": "tapis",
+   "start": 2126,
+   "beats": [
+    10,
+    78,
+    175
+   ],
+   "dur": 292
+  },
+  {
+   "id": "social",
+   "start": 2418,
+   "beats": [
+    10,
+    86,
+    278
+   ],
+   "dur": 407
+  },
+  {
+   "id": "parkinson",
+   "start": 2825,
+   "beats": [
+    10,
+    265,
+    449
+   ],
+   "dur": 556
+  },
+  {
+   "id": "dixans",
+   "start": 3381,
+   "beats": [
+    10,
+    104,
+    169
+   ],
+   "dur": 284
+  },
+  {
+   "id": "card",
+   "n": 2,
+   "ch": "Les fuites invisibles",
+   "start": 3665,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "fuites",
+   "start": 3737,
+   "beats": [
+    10,
+    84,
+    174
+   ],
+   "dur": 253
+  },
+  {
+   "id": "abo",
+   "start": 3990,
+   "beats": [
+    10,
+    124,
+    192,
+    246
+   ],
+   "dur": 349
+  },
+  {
+   "id": "cinq",
+   "start": 4339,
+   "beats": [
+    10,
+    89,
+    195
+   ],
+   "dur": 395
+  },
+  {
+   "id": "cent",
+   "start": 4734,
+   "beats": [
+    10,
+    113,
+    288
+   ],
+   "dur": 491
+  },
+  {
+   "id": "credit",
+   "start": 5225,
+   "beats": [
+    10,
+    163,
+    303,
+    427
+   ],
+   "dur": 628
+  },
+  {
+   "id": "cafe",
+   "start": 5853,
+   "beats": [
+    10,
+    113,
+    272,
+    468
+   ],
+   "dur": 662
+  },
+  {
+   "id": "tri",
+   "start": 6515,
+   "beats": [
+    10,
+    150,
+    297
+   ],
+   "dur": 432
+  },
+  {
+   "id": "card",
+   "n": 3,
+   "ch": "Le vrai prix des choses",
+   "start": 6947,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "heures",
+   "start": 7019,
+   "beats": [
+    10,
+    92
+   ],
+   "dur": 196
+  },
+  {
+   "id": "tel",
+   "start": 7215,
+   "beats": [
+    10,
+    175,
+    269
+   ],
+   "dur": 389
+  },
+  {
+   "id": "question",
+   "start": 7604,
+   "beats": [
+    10,
+    82,
+    147,
+    244,
+    386
+   ],
+   "dur": 525
+  },
+  {
+   "id": "attente",
+   "start": 8129,
+   "beats": [
+    11,
+    94,
+    231,
+    366
+   ],
+   "dur": 509
+  },
+  {
+   "id": "usage",
+   "start": 8638,
+   "beats": [
+    11,
+    113,
+    247,
+    373
+   ],
+   "dur": 456
+  },
+  {
+   "id": "card",
+   "n": 4,
+   "ch": "La règle des 50 %",
+   "start": 9094,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "moitie",
+   "start": 9166,
+   "beats": [
+    11,
+    82,
+    198
+   ],
+   "dur": 323
+  },
+  {
+   "id": "oubli",
+   "start": 9489,
+   "beats": [
+    11,
+    207,
+    325,
+    464
+   ],
+   "dur": 632
+  },
+  {
+   "id": "ecart",
+   "start": 10121,
+   "beats": [
+    11,
+    115,
+    205
+   ],
+   "dur": 386
+  },
+  {
+   "id": "compare",
+   "start": 10507,
+   "beats": [
+    11,
+    176
+   ],
+   "dur": 368
+  },
+  {
+   "id": "card",
+   "n": 5,
+   "ch": "La boule de neige",
+   "start": 10875,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "neige",
+   "start": 10947,
+   "beats": [
+    11,
+    62,
+    236
+   ],
+   "dur": 344
+  },
+  {
+   "id": "courbe",
+   "start": 11291,
+   "beats": [
+    11,
+    107,
+    267,
+    451
+   ],
+   "dur": 612
+  },
+  {
+   "id": "attention",
+   "start": 11903,
+   "beats": [
+    11,
+    125,
+    245
+   ],
+   "dur": 425
+  },
+  {
+   "id": "krach",
+   "start": 12328,
+   "beats": [
+    11,
+    187,
+    286,
+    521
+   ],
+   "dur": 753
+  },
+  {
+   "id": "liberte",
+   "start": 13081,
+   "beats": [
+    11,
+    83,
+    319,
+    492
+   ],
+   "dur": 629
+  },
+  {
+   "id": "retard",
+   "start": 13710,
+   "beats": [
+    11,
+    134,
+    364,
+    564,
+    669
+   ],
+   "dur": 830
+  },
+  {
+   "id": "card",
+   "n": 6,
+   "ch": "« Oui, mais moi… »",
+   "start": 14540,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "obj1",
+   "start": 14612,
+   "beats": [
+    11,
+    143,
+    297,
+    470
+   ],
+   "dur": 679
+  },
+  {
+   "id": "obj2",
+   "start": 15291,
+   "beats": [
+    11,
+    107,
+    320
+   ],
+   "dur": 514
+  },
+  {
+   "id": "obj3",
+   "start": 15805,
+   "beats": [
+    11,
+    84,
+    277
+   ],
+   "dur": 449
+  },
+  {
+   "id": "obj4",
+   "start": 16254,
+   "beats": [
+    11,
+    79,
+    249
+   ],
+   "dur": 425
+  },
+  {
+   "id": "card",
+   "n": 7,
+   "ch": "Les 3 erreurs",
+   "start": 16679,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "err1",
+   "start": 16751,
+   "beats": [
+    11,
+    85
+   ],
+   "dur": 253
+  },
+  {
+   "id": "err2",
+   "start": 17004,
+   "beats": [
+    11,
+    116
+   ],
+   "dur": 311
+  },
+  {
+   "id": "err3",
+   "start": 17315,
+   "beats": [
+    11,
+    126,
+    265
+   ],
+   "dur": 381
+  },
+  {
+   "id": "card",
+   "n": 8,
+   "ch": "Ton plan en 3 étapes",
+   "start": 17696,
+   "beats": [
+    0
+   ],
+   "dur": 72
+  },
+  {
+   "id": "etape1",
+   "start": 17768,
+   "beats": [
+    11,
+    60,
+    172
+   ],
+   "dur": 272
+  },
+  {
+   "id": "etape2",
+   "start": 18040,
+   "beats": [
+    11,
+    175
+   ],
+   "dur": 330
+  },
+  {
+   "id": "etape3",
+   "start": 18370,
+   "beats": [
+    11,
+    163,
+    278
+   ],
+   "dur": 411
+  },
+  {
+   "id": "placer",
+   "start": 18781,
+   "beats": [
+    11,
+    64,
+    320,
+    507
+   ],
+   "dur": 724
+  },
+  {
+   "id": "soir",
+   "start": 19505,
+   "beats": [
+    11,
+    147,
+    270,
+    364,
+    493
+   ],
+   "dur": 604
+  },
+  {
+   "id": "recap",
+   "start": 20109,
+   "beats": [
+    11,
+    49,
+    175,
+    272
+   ],
+   "dur": 430
+  },
+  {
+   "id": "final",
+   "start": 20539,
+   "beats": [
+    11,
+    105,
+    200
+   ],
+   "dur": 375
+  },
+  {
+   "id": "outro",
+   "start": 20914,
+   "beats": [
+    11,
+    123
+   ],
+   "dur": 688
+  }
+ ]
+}
