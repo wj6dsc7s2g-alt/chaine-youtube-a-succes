@@ -20,7 +20,6 @@
 Ce documentaire suit un cycle en cinq actes : la bonne nouvelle, le boom, l'euphorie, la détresse, la panique. De Wall Street à Lehman Brothers, puis jusqu'aux signaux de fin 2026, il explique le rôle du crédit, des banques et des banques centrales. Et pourquoi le moment le plus dangereux n'est pas celui que l'on croit.
 
 CHAPITRES
-<!--chapitres-->
 00:00 Deux files, 78 ans d’écart
 00:45 Un cycle en cinq actes
 01:24 L'argent facile
@@ -29,7 +28,6 @@ CHAPITRES
 07:05 Le piège du calme
 08:26 Et maintenant ?
 09:58 La prochaine crise
-<!--/chapitres-->
 
 SOURCES
 FMI, crises bancaires systémiques (2026) : https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf

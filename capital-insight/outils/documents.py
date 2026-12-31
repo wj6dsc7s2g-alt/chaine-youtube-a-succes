@@ -47,4 +47,4 @@ for i, s in enumerate(F):
     if s.get('s'): v += '<br>*' + net(s['s']) + '*'
     sb.append(f"| {hm(z['start'])} – {hm(z['start'] + z['dur'])}<br>({z['dur']:.1f} s) | {net(ch(' '.join(s['l']))) or '(sans voix)'} | {v} | {a} | {SON.get(s['t'], 'Souffle léger')} ; {NIV[s['id'][0]]} | {'Volet émeraude' if nx == 'Chapter' else 'Fin' if nx is None else 'Fondu enchaîné 0,35 s'} |")
 open(D + '/3-script.md', 'w', encoding='utf8').write('\n'.join(sc) + '\n'); open(D + '/4-storyboard.md', 'w', encoding='utf8').write('\n'.join(sb) + '\n')
-f = D + '/8-seo.md'; t = open(f, encoding='utf8').read(); t = re.sub(r'(?s)<!--chapitres-->.*?<!--/chapitres-->', '<!--chapitres-->\n' + '\n'.join(cp) + '\n<!--/chapitres-->', t); open(f, 'w', encoding='utf8').write(t); print('\n'.join(cp))
+f = D + '/8-seo.md'; t = open(f, encoding='utf8').read(); t = re.sub(r'(?s)CHAPITRES\n.*?\n\nSOURCES', lambda m: 'CHAPITRES\n' + '\n'.join(cp) + '\n\nSOURCES', t); open(f, 'w', encoding='utf8').write(t); print('\n'.join(cp))
