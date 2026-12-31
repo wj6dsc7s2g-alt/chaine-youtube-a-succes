@@ -1,0 +1,761 @@
+1
+00:00:00,400 --> 00:00:05,962
+New York, 24 octobre 1929. Une
+foule se masse devant la Bourse.
+
+2
+00:00:07,062 --> 00:00:12,418
+Angleterre, 14 septembre 2007. Une file
+d'attente se forme devant une banque.
+
+3
+00:00:13,518 --> 00:00:16,597
+Près de 78 ans séparent ces deux images.
+
+4
+00:00:16,597 --> 00:00:19,983
+Et pourtant, c'est
+presque la même histoire.
+
+5
+00:00:21,583 --> 00:00:27,977
+Depuis 1970, des chercheurs du Fonds
+monétaire international en ont recensé
+
+6
+00:00:27,977 --> 00:00:30,194
+164, dans le monde entier.
+
+7
+00:00:31,294 --> 00:00:33,529
+Alors, pourquoi recommence-t-on toujours ?
+
+8
+00:00:34,629 --> 00:00:37,421
+La réponse tient dans un
+cycle, en cinq actes.
+
+9
+00:00:37,421 --> 00:00:41,063
+Et l'acte le plus dangereux
+n'est pas celui que vous croyez.
+
+10
+00:00:46,363 --> 00:00:49,602
+On explique souvent les
+crises par un coupable.
+
+11
+00:00:49,602 --> 00:00:51,877
+Un banquier avide. Une loi ratée.
+
+12
+00:00:51,877 --> 00:00:52,704
+Un accident.
+
+13
+00:00:53,704 --> 00:00:58,444
+Mais les coupables changent. Le
+mécanisme, lui, reste étonnamment stable.
+
+14
+00:01:00,044 --> 00:01:04,591
+Dans les années 1970, l'historien de
+l'économie Charles Kindleberger l'a
+
+15
+00:01:04,591 --> 00:01:07,937
+décrit, en s'appuyant sur
+les travaux d'Hyman Minsky.
+
+16
+00:01:08,437 --> 00:01:11,920
+Une bonne nouvelle. Un boom.
+Vient ensuite l'euphorie.
+
+17
+00:01:11,920 --> 00:01:14,436
+Puis la détresse. Et enfin, la panique.
+
+18
+00:01:15,536 --> 00:01:18,888
+Nous allons suivre ce cycle deux fois.
+
+19
+00:01:18,888 --> 00:01:19,594
+En 1929.
+
+20
+00:01:20,094 --> 00:01:21,037
+Puis en 2008.
+
+21
+00:01:21,537 --> 00:01:23,652
+Et nous verrons ensuite
+s'il peut recommencer.
+
+22
+00:01:27,352 --> 00:01:30,054
+Acte un. Tout commence
+par une bonne nouvelle.
+
+23
+00:01:30,054 --> 00:01:31,111
+Et elle est vraie.
+
+24
+00:01:31,611 --> 00:01:34,162
+L'Amérique des années 1920 s'électrifie.
+
+25
+00:01:34,162 --> 00:01:36,521
+Elle achète des voitures, des radios.
+
+26
+00:01:36,521 --> 00:01:41,240
+Les entreprises prospèrent. La hausse
+de la Bourse a, au départ, de vraies
+
+27
+00:01:41,240 --> 00:01:41,750
+raisons.
+
+28
+00:01:42,850 --> 00:01:51,639
+Entre août 1921 et septembre 1929, le
+Dow Jones passe de 63 à 381 points.
+
+29
+00:01:52,139 --> 00:01:53,570
+Il est multiplié par six.
+
+30
+00:01:54,670 --> 00:01:56,653
+Puis vient l'accélérateur : le crédit.
+
+31
+00:01:57,153 --> 00:02:01,288
+Pour acheter 100 dollars d'actions,
+il suffit souvent d'en apporter dix.
+
+32
+00:02:01,288 --> 00:02:02,552
+Le reste est emprunté.
+
+33
+00:02:03,052 --> 00:02:05,498
+Si l'action gagne 10 %, la mise double.
+
+34
+00:02:05,998 --> 00:02:08,945
+Mais si elle perd 10 %, la mise disparaît.
+
+35
+00:02:10,045 --> 00:02:12,678
+La Réserve fédérale s'inquiète.
+
+36
+00:02:12,678 --> 00:02:17,178
+En août 1929, à New York,
+elle relève son taux à 6 %.
+
+37
+00:02:17,678 --> 00:02:21,920
+Mais refroidir une bulle sans casser
+l'économie est un exercice redoutable.
+
+38
+00:02:23,020 --> 00:02:24,782
+En octobre, la confiance se brise.
+
+39
+00:02:25,882 --> 00:02:29,363
+Le lundi 28, le Dow
+Jones perd près de 13 %.
+
+40
+00:02:29,863 --> 00:02:31,649
+Le lendemain, encore près de 12 %.
+
+41
+00:02:32,749 --> 00:02:34,375
+Les prêteurs réclament leur argent.
+
+42
+00:02:34,875 --> 00:02:36,279
+Il faut vendre pour rembourser.
+
+43
+00:02:36,779 --> 00:02:39,461
+Et chaque vente fait baisser
+les prix, un peu plus.
+
+44
+00:02:40,561 --> 00:02:44,990
+À l'été 1932, le Dow Jones a perdu 89 %.
+
+45
+00:02:45,490 --> 00:02:49,560
+Il ne retrouvera son sommet
+qu'en novembre 1954.
+
+46
+00:02:49,560 --> 00:02:51,002
+25 ans plus tard.
+
+47
+00:02:52,102 --> 00:02:54,377
+Mais voici ce que l'on oublie souvent.
+
+48
+00:02:54,377 --> 00:02:57,791
+À lui seul, le krach n'explique
+pas la Grande Dépression.
+
+49
+00:02:58,791 --> 00:03:02,213
+Ce qui transforme la chute en
+catastrophe, ce sont les banques.
+
+50
+00:03:03,813 --> 00:03:08,361
+À partir de l'automne 1930, des
+déposants inquiets retirent leur argent.
+
+51
+00:03:08,861 --> 00:03:12,246
+Une banque ferme. Et les clients
+de la suivante prennent peur.
+
+52
+00:03:13,346 --> 00:03:19,715
+Entre 1930 et 1933, environ 9 000
+banques américaines suspendent leurs
+
+53
+00:03:19,715 --> 00:03:20,625
+activités.
+
+54
+00:03:21,725 --> 00:03:26,877
+Et la banque centrale ne joue pas assez
+son rôle de prêteur en dernier ressort.
+
+55
+00:03:26,877 --> 00:03:30,790
+La quantité de monnaie en
+circulation chute de près de 30 %.
+
+56
+00:03:31,890 --> 00:03:36,075
+En mai 1933, le chômage dépasse 25 %.
+
+57
+00:03:36,575 --> 00:03:40,130
+Le cycle est complet. On jure
+alors que cela n'arrivera plus.
+
+58
+00:03:43,830 --> 00:03:46,499
+70 ans plus tard, le décor a changé.
+
+59
+00:03:46,499 --> 00:03:48,724
+Mais le scénario est familier.
+
+60
+00:03:49,224 --> 00:03:54,346
+Après l'éclatement de la bulle internet,
+la Réserve fédérale abaisse ses taux
+
+61
+00:03:54,346 --> 00:03:57,007
+autour de 1 %. Emprunter devient facile.
+
+62
+00:03:58,107 --> 00:04:00,455
+Les banques prêtent.
+Donc les prix montent.
+
+63
+00:04:00,955 --> 00:04:03,506
+Les prix montent. Donc
+le risque semble faible.
+
+64
+00:04:04,006 --> 00:04:07,021
+Et si le risque semble faible,
+les banques prêtent davantage.
+
+65
+00:04:08,121 --> 00:04:14,189
+Entre 2000 et l'été 2006, les prix des
+logements augmentent d'environ 85 %.
+
+66
+00:04:15,289 --> 00:04:19,226
+Dans le même temps, la dette immobilière
+des ménages fait plus que doubler.
+
+67
+00:04:20,326 --> 00:04:23,406
+Mais cette fois, le risque
+ne reste pas à la banque.
+
+68
+00:04:23,406 --> 00:04:26,308
+Les prêts sont mélangés,
+découpés, puis revendus.
+
+69
+00:04:26,808 --> 00:04:30,093
+Beaucoup de ces produits reçoivent
+la meilleure note possible.
+
+70
+00:04:31,193 --> 00:04:33,661
+Le risque n'a pas disparu.
+Il s'est dispersé.
+
+71
+00:04:34,161 --> 00:04:36,886
+Et plus personne ne sait
+exactement où il se trouve.
+
+72
+00:04:37,986 --> 00:04:44,108
+Le 9 août 2007, BNP Paribas suspend
+trois fonds, devenus trop difficiles à
+
+73
+00:04:44,108 --> 00:04:44,770
+évaluer.
+
+74
+00:04:45,270 --> 00:04:49,832
+Le jour même, la Banque centrale
+européenne injecte près de 95 milliards
+
+75
+00:04:49,832 --> 00:04:50,339
+d'euros.
+
+76
+00:04:51,439 --> 00:04:55,440
+Cinq semaines plus tard, en Angleterre,
+des clients font la queue devant
+
+77
+00:04:55,440 --> 00:04:57,552
+Northern Rock. C'est l'image du début.
+
+78
+00:04:58,652 --> 00:05:01,013
+Et derrière, il y a toujours la dette.
+
+79
+00:05:01,013 --> 00:05:05,548
+La banque Lehman Brothers porte plus
+de 30 dollars d'actifs, pour un seul
+
+80
+00:05:05,548 --> 00:05:07,039
+dollar de fonds propres.
+
+81
+00:05:07,539 --> 00:05:11,871
+À ce niveau, une baisse d'un peu
+plus de 3 % suffit à tout effacer.
+
+82
+00:05:12,971 --> 00:05:16,634
+Le 15 septembre 2008, Lehman
+Brothers fait faillite.
+
+83
+00:05:17,534 --> 00:05:19,769
+Les banques cessent de se faire confiance.
+
+84
+00:05:19,769 --> 00:05:20,833
+Le crédit se bloque.
+
+85
+00:05:22,333 --> 00:05:25,834
+Les grandes actions
+américaines perdent 57 %.
+
+86
+00:05:26,334 --> 00:05:27,812
+Le chômage atteint 10 %.
+
+87
+00:05:28,312 --> 00:05:32,921
+Et le patrimoine des ménages recule
+d'environ 14 000 milliards de dollars.
+
+88
+00:05:36,621 --> 00:05:39,301
+Posons maintenant les
+deux crises côte à côte.
+
+89
+00:05:39,301 --> 00:05:42,856
+Pendant près d'un an et demi,
+les deux chutes se ressemblent.
+
+90
+00:05:43,356 --> 00:05:45,147
+Puis les trajectoires se séparent.
+
+91
+00:05:45,147 --> 00:05:45,673
+Pourquoi ?
+
+92
+00:05:46,773 --> 00:05:50,426
+Parce qu'en 2008, la banque
+centrale agit vite, et massivement.
+
+93
+00:05:50,926 --> 00:05:56,675
+En quatre mois, son bilan passe d'environ
+900 milliards de dollars à plus de 2
+
+94
+00:05:56,675 --> 00:05:57,706
+200 milliards.
+
+95
+00:05:58,806 --> 00:06:02,840
+Les dépôts sont assurés, une protection
+née justement des années 1930.
+
+96
+00:06:03,340 --> 00:06:07,588
+Le choc reste brutal. Mais ce n'est
+pas une nouvelle Grande Dépression.
+
+97
+00:06:07,588 --> 00:06:11,358
+Et beaucoup d'économistes y voient
+l'effet des leçons apprises.
+
+98
+00:06:12,458 --> 00:06:14,104
+Il existe même une contre-preuve.
+
+99
+00:06:15,104 --> 00:06:20,023
+Le 19 octobre 1987, le
+Dow Jones perd 22,6 %.
+
+100
+00:06:20,023 --> 00:06:27,018
+En un seul jour. C'est pire que
+n'importe quelle séance de 1929.
+
+101
+00:06:28,618 --> 00:06:31,930
+Et pourtant, pas de récession.
+Pas de crise bancaire.
+
+102
+00:06:32,430 --> 00:06:37,545
+Moins de deux ans plus tard, la Bourse
+américaine a dépassé son ancien sommet.
+
+103
+00:06:38,645 --> 00:06:41,882
+Voilà la clé. Une Bourse qui
+tombe fait des perdants.
+
+104
+00:06:43,082 --> 00:06:47,447
+Mais quand elle tombe sur une montagne
+de dettes, elle peut emporter les
+
+105
+00:06:47,447 --> 00:06:49,932
+banques. Et avec elles, toute l'économie.
+
+106
+00:06:51,732 --> 00:06:54,806
+Ce sauvetage pose pourtant
+une question dérangeante.
+
+107
+00:06:54,806 --> 00:06:59,064
+Si une grande banque sait qu'elle sera
+secourue, prendra-t-elle moins de
+
+108
+00:06:59,064 --> 00:07:00,424
+risques, ou davantage ?
+
+109
+00:07:00,924 --> 00:07:03,025
+Les économistes parlent d'aléa moral.
+
+110
+00:07:03,025 --> 00:07:04,445
+Et le débat reste ouvert.
+
+111
+00:07:08,145 --> 00:07:11,158
+Si le scénario est connu,
+pourquoi recommence-t-on ?
+
+112
+00:07:11,158 --> 00:07:15,677
+D'abord, parce que chaque époque a une
+bonne raison de croire que, cette fois,
+
+113
+00:07:15,677 --> 00:07:16,604
+c'est différent.
+
+114
+00:07:17,104 --> 00:07:19,677
+Les tulipes. Le chemin de fer. La radio.
+
+115
+00:07:19,677 --> 00:07:21,156
+Internet. L'immobilier.
+
+116
+00:07:21,656 --> 00:07:23,416
+La nouveauté est souvent réelle.
+
+117
+00:07:23,416 --> 00:07:25,780
+C'est le prix qui finit
+par ne plus l'être.
+
+118
+00:07:26,880 --> 00:07:31,050
+Ensuite, parce qu'au milieu d'une bulle,
+la prudence ressemble à une erreur.
+
+119
+00:07:31,050 --> 00:07:34,232
+Celui qui refuse d'acheter
+regarde ses voisins s'enrichir.
+
+120
+00:07:34,732 --> 00:07:38,841
+Et celui qui avertit trop tôt passe,
+pendant des mois, parfois des années, pour
+
+121
+00:07:38,841 --> 00:07:40,454
+quelqu'un qui n'a rien compris.
+
+122
+00:07:41,554 --> 00:07:43,571
+Et voici l'acte le plus dangereux.
+
+123
+00:07:43,571 --> 00:07:44,996
+Ce n'est pas la panique.
+
+124
+00:07:46,096 --> 00:07:46,745
+C'est le calme.
+
+125
+00:07:47,845 --> 00:07:50,057
+C'est l'intuition d'Hyman Minsky.
+
+126
+00:07:50,057 --> 00:07:52,469
+Plus tout va bien, plus on emprunte.
+
+127
+00:07:52,469 --> 00:07:56,022
+Et plus on emprunte, plus
+le système devient fragile.
+
+128
+00:07:56,022 --> 00:07:59,172
+La stabilité finit par
+fabriquer l'instabilité.
+
+129
+00:08:00,872 --> 00:08:03,975
+Peut-on voir venir une crise ? En partie.
+
+130
+00:08:03,975 --> 00:08:09,197
+Une étude publiée en 2022 a examiné
+les crises depuis l'après-guerre.
+
+131
+00:08:09,697 --> 00:08:14,344
+En temps normal, le risque qu'une crise
+débute dans les trois ans est d'environ
+
+132
+00:08:14,344 --> 00:08:14,580
+7 %.
+
+133
+00:08:15,080 --> 00:08:19,388
+Quand le crédit et les prix
+s'emballent ensemble, il monte à 40 %.
+
+134
+00:08:20,488 --> 00:08:22,993
+40 %, ce n'est pas une certitude.
+
+135
+00:08:22,993 --> 00:08:25,270
+C'est un signal. Pas une date.
+
+136
+00:08:29,670 --> 00:08:36,300
+Mars 2023. En une seule journée, les
+clients de la Silicon Valley Bank retirent
+
+137
+00:08:36,300 --> 00:08:38,314
+42 milliards de dollars.
+
+138
+00:08:39,414 --> 00:08:41,925
+En 1931, il fallait faire la queue.
+
+139
+00:08:41,925 --> 00:08:44,292
+Aujourd'hui, un téléphone suffit.
+
+140
+00:08:44,292 --> 00:08:47,233
+Les paniques bancaires n'ont pas disparu.
+
+141
+00:08:47,233 --> 00:08:49,242
+Elles ont changé de vitesse.
+
+142
+00:08:50,342 --> 00:08:54,896
+Et aujourd'hui ? Regardons deux
+indicateurs, sans jouer aux devins.
+
+143
+00:08:54,896 --> 00:08:59,926
+Le premier compare le prix des actions
+américaines à dix ans de bénéfices.
+
+144
+00:09:00,426 --> 00:09:04,467
+Fin 2026, il dépasse 38.
+C'est plus qu'en 1929.
+
+145
+00:09:04,467 --> 00:09:08,163
+Et moins qu'au sommet
+de la bulle internet.
+
+146
+00:09:09,263 --> 00:09:13,652
+Le second mesure ce que les ménages
+américains consacrent au remboursement de
+
+147
+00:09:13,652 --> 00:09:14,393
+leurs dettes.
+
+148
+00:09:14,893 --> 00:09:18,292
+Fin 2007, c'était près
+de 16 % de leur revenu.
+
+149
+00:09:18,292 --> 00:09:20,583
+C'est environ 11 % aujourd'hui.
+
+150
+00:09:21,683 --> 00:09:27,400
+Les prix sont donc élevés. Mais ces ménages
+sont moins étranglés qu'avant 2008.
+
+151
+00:09:28,400 --> 00:09:30,727
+Aucun de ces chiffres ne donne une date.
+
+152
+00:09:30,727 --> 00:09:33,869
+Et le prochain risque peut
+très bien venir d'ailleurs.
+
+153
+00:09:35,469 --> 00:09:40,084
+Que faut-il en retenir ? Un. Se méfier
+de la dette, plus encore que de la
+
+154
+00:09:40,084 --> 00:09:43,814
+baisse. Une chute fait mal. Une
+chute à crédit peut ruiner.
+
+155
+00:09:44,314 --> 00:09:48,984
+Deux. Quand une hausse paraît évidente à
+tout le monde, regarder ce que fait le
+
+156
+00:09:48,984 --> 00:09:49,989
+crédit, derrière.
+
+157
+00:09:50,489 --> 00:09:52,582
+Trois. Connaître ses protections.
+
+158
+00:09:52,582 --> 00:09:57,402
+En France, les dépôts sont garantis
+jusqu'à 100 000 euros, par client et par
+
+159
+00:09:57,402 --> 00:09:58,290
+établissement.
+
+160
+00:09:59,390 --> 00:10:02,612
+Les crises financières ne
+naissent pas de la peur.
+
+161
+00:10:02,612 --> 00:10:06,608
+Elles naissent de la confiance,
+quand elle se met à emprunter.
+
+162
+00:10:08,008 --> 00:10:13,485
+La prochaine aura un autre visage, une
+autre technologie, un autre vocabulaire.
+
+163
+00:10:13,485 --> 00:10:16,881
+Mais elle commencera sans
+doute de la même façon.
+
+164
+00:10:16,881 --> 00:10:18,476
+Par une bonne nouvelle.
+
+165
+00:10:20,476 --> 00:10:25,145
+Pour apprendre à reconnaître ces
+signaux, abonnez-vous à Capital Insight.
+
+166
+00:10:25,145 --> 00:10:29,175
+Dans le prochain documentaire,
+nous ouvrirons une boîte noire :
+
+167
+00:10:29,175 --> 00:10:32,565
+comment une banque centrale
+crée-t-elle de l'argent ?

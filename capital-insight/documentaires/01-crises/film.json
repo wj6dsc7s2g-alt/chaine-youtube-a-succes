@@ -1,0 +1,1288 @@
+[
+ {
+  "id": "h1",
+  "t": "Photo",
+  "p": {
+   "src": "nyse1.jpg",
+   "date": "24 octobre 1929",
+   "place": "New York, Wall Street",
+   "focus": [
+    50,
+    55
+   ],
+   "zoom": [
+    1.02,
+    1.16
+   ]
+  },
+  "s": "Photo : Associated Press, domaine public",
+  "l": [
+   "New York, vingt-quatre octobre mille neuf cent vingt-neuf. Une foule se masse devant la Bourse."
+  ]
+ },
+ {
+  "id": "h2",
+  "t": "Photo",
+  "p": {
+   "src": "northernrock.jpg",
+   "date": "14 septembre 2007",
+   "place": "Brighton, banque Northern Rock",
+   "focus": [
+    45,
+    38
+   ],
+   "zoom": [
+    1.16,
+    1.02
+   ]
+  },
+  "s": "Photo : Dominic Alves, CC BY 2.0",
+  "l": [
+   "Angleterre, quatorze septembre deux mille sept. Une file d'attente se forme devant une banque."
+  ]
+ },
+ {
+  "id": "h3",
+  "t": "Split",
+  "p": {
+   "a": {
+    "src": "nyse1.jpg",
+    "label": "1929"
+   },
+   "b": {
+    "src": "northernrock.jpg",
+    "label": "2007"
+   },
+   "gap": "≈ 78 ans"
+  },
+  "l": [
+   "Près de soixante-dix-huit ans séparent ces deux images. Et pourtant, c'est presque la même histoire."
+  ]
+ },
+ {
+  "id": "h4",
+  "t": "Stat",
+  "p": {
+   "label": "Crises bancaires systémiques",
+   "to": 164,
+   "sub": "dans le monde, de 1970 à 2025",
+   "map": true
+  },
+  "s": "Source : FMI, document de travail WP/26/94 (épisodes limites inclus)",
+  "l": [
+   "Depuis mille neuf cent soixante-dix, des chercheurs du Fonds monétaire international en ont recensé cent soixante-quatre, dans le monde entier."
+  ]
+ },
+ {
+  "id": "h5",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Pourquoi recommence-t-on *toujours* ?",
+    "Un cycle en *cinq actes*"
+   ]
+  },
+  "l": [
+   "Alors, pourquoi recommence-t-on toujours ?",
+   "La réponse tient dans un cycle, en cinq actes. Et l'acte le plus dangereux n'est pas celui que vous croyez."
+  ]
+ },
+ {
+  "id": "logo",
+  "t": "Intro",
+  "p": {},
+  "hold": 3.6,
+  "l": []
+ },
+ {
+  "id": "p1",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Les coupables *changent*.",
+    "Le mécanisme, lui, *reste*."
+   ],
+   "tags": [
+    "Un banquier avide",
+    "Une loi ratée",
+    "Un accident"
+   ]
+  },
+  "l": [
+   "On explique souvent les crises par un coupable. Un banquier avide. Une loi ratée. Un accident.",
+   "Mais les coupables changent. Le mécanisme, lui, reste étonnamment stable."
+  ]
+ },
+ {
+  "id": "p2",
+  "t": "Cycle",
+  "p": {
+   "seq": [
+    -1,
+    "all"
+   ]
+  },
+  "s": "D'après C. Kindleberger, Manias, Panics, and Crashes (1978), et H. Minsky",
+  "l": [
+   "Dans les années soixante-dix, l'historien de l'économie Charles Kindleberger l'a décrit, en s'appuyant sur les travaux d'Hyman Minsky.",
+   "Une bonne nouvelle. Un boom. Vient ensuite l'euphorie. Puis la détresse. Et enfin, la panique."
+  ]
+ },
+ {
+  "id": "p3",
+  "t": "Timeline",
+  "p": {
+   "items": [
+    {
+     "y": "1929",
+     "l": "Le krach et la Dépression"
+    },
+    {
+     "y": "2008",
+     "l": "La crise des subprimes"
+    },
+    {
+     "y": "Demain",
+     "l": "Peut-il recommencer ?"
+    }
+   ]
+  },
+  "l": [
+   "Nous allons suivre ce cycle deux fois. En mille neuf cent vingt-neuf.",
+   "Puis en deux mille huit.",
+   "Et nous verrons ensuite s'il peut recommencer."
+  ]
+ },
+ {
+  "id": "c0",
+  "t": "Chapter",
+  "p": {
+   "n": "1",
+   "title": "L'argent facile",
+   "sub": "États-Unis, 1921 – 1933"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "c1",
+  "t": "City",
+  "p": {
+   "title": "Les années 1920",
+   "words": [
+    "L’électricité",
+    "L’automobile",
+    "La radio"
+   ],
+   "act": 0
+  },
+  "s": "Illustration : Capital Insight",
+  "l": [
+   "Acte un. Tout commence par une bonne nouvelle. Et elle est vraie.",
+   "L'Amérique des années vingt s'électrifie. Elle achète des voitures, des radios. Les entreprises prospèrent. La hausse de la Bourse a, au départ, de vraies raisons."
+  ]
+ },
+ {
+  "id": "c2",
+  "t": "Line",
+  "p": {
+   "title": "La Bourse américaine s'envole",
+   "unit": "Indice S&P Composite, moyenne mensuelle",
+   "series": [
+    {
+     "d": "sp",
+     "from": "1921-08",
+     "to": "1929-09",
+     "c": "green"
+    }
+   ],
+   "big": {
+    "label": "Dow Jones",
+    "from": 63,
+    "to": 381,
+    "beat": 0,
+    "suffix": " pts",
+    "sub": "août 1921 → sept. 1929"
+   },
+   "tag": {
+    "beat": 1,
+    "t": "× 6"
+   }
+  },
+  "s": "Sources : Federal Reserve History (Dow Jones) ; R. Shiller (S&P)",
+  "l": [
+   "Entre août mille neuf cent vingt et un et septembre mille neuf cent vingt-neuf, le Dow Jones passe de soixante-trois à trois cent quatre-vingt-un points.",
+   "Il est multiplié par six."
+  ]
+ },
+ {
+  "id": "c3",
+  "t": "Margin",
+  "p": {
+   "own": 10,
+   "act": 1
+  },
+  "s": "Source : Federal Reserve History, apport de l'ordre de 10 %. Exemple chiffré : Capital Insight",
+  "l": [
+   "Puis vient l'accélérateur : le crédit.",
+   "Pour acheter cent dollars d'actions, il suffit souvent d'en apporter dix. Le reste est emprunté.",
+   "Si l'action gagne dix pour cent, la mise double.",
+   "Mais si elle perd dix pour cent, la mise disparaît."
+  ]
+ },
+ {
+  "id": "c3b",
+  "t": "Stat",
+  "p": {
+   "label": "Taux d’escompte de la Fed de New York",
+   "to": 6,
+   "suffix": " %",
+   "sub": "août 1929",
+   "dir": "up",
+   "act": 2,
+   "c": "amber"
+  },
+  "s": "Source : Federal Reserve History",
+  "l": [
+   "La Réserve fédérale s'inquiète. En août mille neuf cent vingt-neuf, à New York, elle relève son taux à six pour cent.",
+   "Mais refroidir une bulle sans casser l'économie est un exercice redoutable."
+  ]
+ },
+ {
+  "id": "c4a",
+  "t": "Photo",
+  "p": {
+   "src": "brokers.jpg",
+   "date": "25 octobre 1929",
+   "place": "Bourse de New York",
+   "focus": [
+    50,
+    25
+   ],
+   "zoom": [
+    1.02,
+    1.14
+   ],
+   "act": 3
+  },
+  "s": "Photo : Associated Press, domaine public",
+  "l": [
+   "En octobre, la confiance se brise."
+  ]
+ },
+ {
+  "id": "c4",
+  "t": "Photo",
+  "p": {
+   "src": "nyt.jpg",
+   "date": "28 et 29 octobre 1929",
+   "place": "Lundi noir, mardi noir",
+   "focus": [
+    0,
+    0
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "act": 3,
+   "stats": [
+    {
+     "beat": 0,
+     "t": "− 13 %",
+     "l": "lundi 28"
+    },
+    {
+     "beat": 1,
+     "t": "− 12 %",
+     "l": "mardi 29"
+    }
+   ],
+   "sombre": 0.62
+  },
+  "s": "The New York Times, 30 octobre 1929, domaine public. Chiffres arrondis : Federal Reserve History",
+  "l": [
+   "Le lundi vingt-huit, le Dow Jones perd près de treize pour cent.",
+   "Le lendemain, encore près de douze."
+  ]
+ },
+ {
+  "id": "c5",
+  "t": "Loop",
+  "p": {
+   "title": "La spirale des ventes forcées",
+   "nodes": [
+    "Les prix baissent",
+    "Les prêteurs réclament",
+    "Il faut vendre"
+   ],
+   "act": 4
+  },
+  "l": [
+   "Les prêteurs réclament leur argent.",
+   "Il faut vendre pour rembourser.",
+   "Et chaque vente fait baisser les prix, un peu plus."
+  ]
+ },
+ {
+  "id": "c6",
+  "t": "Line",
+  "p": {
+   "title": "La chute, puis l'attente",
+   "unit": "Indice S&P Composite, moyenne mensuelle",
+   "series": [
+    {
+     "d": "sp",
+     "from": "1926-01",
+     "to": "1954-12",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "1932-07",
+    "1954-12"
+   ],
+   "marks": [
+    {
+     "x": "1929-09",
+     "l": "Sept. 1929",
+     "b": 0
+    },
+    {
+     "x": "1932-06",
+     "l": "Été 1932",
+     "b": 0,
+     "below": true,
+     "dx": -168
+    }
+   ],
+   "big": {
+    "label": "Dow Jones",
+    "from": 0,
+    "to": -89,
+    "beat": 0,
+    "suffix": " %",
+    "sub": "sept. 1929 → été 1932"
+   },
+   "tag": {
+    "beat": 1,
+    "t": "25 ans d'attente"
+   }
+  },
+  "s": "Sources : Federal Reserve History (Dow Jones) ; R. Shiller (S&P). Hors dividendes et inflation",
+  "l": [
+   "À l'été mille neuf cent trente-deux, le Dow Jones a perdu quatre-vingt-neuf pour cent.",
+   "Il ne retrouvera son sommet qu'en novembre mille neuf cent cinquante-quatre. Vingt-cinq ans plus tard."
+  ]
+ },
+ {
+  "id": "c7",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Le krach n'explique pas *tout*.",
+    "Le vrai tournant : *les banques*."
+   ]
+  },
+  "l": [
+   "Mais voici ce que l'on oublie souvent. À lui seul, le krach n'explique pas la Grande Dépression.",
+   "Ce qui transforme la chute en catastrophe, ce sont les banques."
+  ]
+ },
+ {
+  "id": "c8",
+  "t": "Photo",
+  "p": {
+   "src": "bankrun.jpg",
+   "date": "1931",
+   "place": "New York, American Union Bank",
+   "focus": [
+    50,
+    30
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ]
+  },
+  "s": "Photo : National Archives, domaine public",
+  "l": [
+   "À partir de l'automne mille neuf cent trente, des déposants inquiets retirent leur argent.",
+   "Une banque ferme. Et les clients de la suivante prennent peur."
+  ]
+ },
+ {
+  "id": "c9",
+  "t": "Bars",
+  "p": {
+   "title": "Banques américaines ayant suspendu leurs activités",
+   "items": [
+    {
+     "l": "1930",
+     "v": 1350
+    },
+    {
+     "l": "1931",
+     "v": 2293
+    },
+    {
+     "l": "1932",
+     "v": 1453
+    },
+    {
+     "l": "1933",
+     "v": 4000,
+     "hl": true,
+     "pre": "≈ "
+    }
+   ],
+   "tag": {
+    "beat": 0,
+    "t": "≈ 9 000 en quatre ans"
+   },
+   "c": "red"
+  },
+  "s": "Source : FDIC, historique des suspensions bancaires",
+  "l": [
+   "Entre mille neuf cent trente et mille neuf cent trente-trois, environ neuf mille banques américaines suspendent leurs activités."
+  ]
+ },
+ {
+  "id": "c10",
+  "t": "Stat",
+  "p": {
+   "label": "Masse monétaire américaine",
+   "to": -30,
+   "pre": "≈ ",
+   "suffix": " %",
+   "sub": "automne 1930 → hiver 1933",
+   "dir": "down"
+  },
+  "s": "Source : Federal Reserve History, The Great Depression",
+  "l": [
+   "Et la banque centrale ne joue pas assez son rôle de prêteur en dernier ressort. La quantité de monnaie en circulation chute de près de trente pour cent."
+  ]
+ },
+ {
+  "id": "c11",
+  "t": "Photo",
+  "p": {
+   "src": "soup.jpg",
+   "date": "Février 1931",
+   "place": "Chicago, soupe populaire",
+   "focus": [
+    35,
+    60
+   ],
+   "zoom": [
+    1.18,
+    1.03
+   ],
+   "stats": [
+    {
+     "beat": 0,
+     "t": "25,6 %",
+     "l": "de chômage, mai 1933"
+    }
+   ]
+  },
+  "s": "Photo : National Archives, domaine public. Chômage : NBER, via FRED",
+  "l": [
+   "En mai mille neuf cent trente-trois, le chômage dépasse vingt-cinq pour cent.",
+   "Le cycle est complet. On jure alors que cela n'arrivera plus."
+  ]
+ },
+ {
+  "id": "d0",
+  "t": "Chapter",
+  "p": {
+   "n": "2",
+   "title": "La maison brûle",
+   "sub": "États-Unis, 2000 – 2009"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "d1",
+  "t": "Line",
+  "p": {
+   "title": "Le prix de l'argent s'effondre",
+   "unit": "Taux directeur effectif de la Réserve fédérale, en %",
+   "series": [
+    {
+     "d": "ff",
+     "from": "2000-01",
+     "to": "2004-06",
+     "c": "green"
+    }
+   ],
+   "zero": true,
+   "tag": {
+    "beat": 1,
+    "t": "≈ 1 %"
+   },
+   "act": 0
+  },
+  "s": "Source : Réserve fédérale, via FRED (FEDFUNDS)",
+  "l": [
+   "Soixante-dix ans plus tard, le décor a changé. Mais le scénario est familier.",
+   "Après l'éclatement de la bulle internet, la Réserve fédérale abaisse ses taux autour de un pour cent. Emprunter devient facile."
+  ]
+ },
+ {
+  "id": "d2",
+  "t": "Loop",
+  "p": {
+   "title": "La machine à optimisme",
+   "nodes": [
+    "Les banques prêtent",
+    "Les prix montent",
+    "Le risque semble faible"
+   ],
+   "act": 1,
+   "up": true
+  },
+  "l": [
+   "Les banques prêtent. Donc les prix montent.",
+   "Les prix montent. Donc le risque semble faible.",
+   "Et si le risque semble faible, les banques prêtent davantage."
+  ]
+ },
+ {
+  "id": "d3",
+  "t": "Line",
+  "p": {
+   "title": "Le prix des logements américains",
+   "unit": "Indice Case-Shiller national, janvier 2000 = 100",
+   "series": [
+    {
+     "d": "cs",
+     "from": "1997-01",
+     "to": "2006-07",
+     "c": "green"
+    }
+   ],
+   "big": {
+    "label": "Depuis janvier 2000",
+    "from": 0,
+    "to": 85,
+    "beat": 0,
+    "pre": "+",
+    "suffix": " %",
+    "sub": "en juillet 2006"
+   },
+   "act": 2
+  },
+  "s": "Source : S&P Case-Shiller, via FRED (CSUSHPINSA)",
+  "l": [
+   "Entre deux mille et l'été deux mille six, les prix des logements augmentent d'environ quatre-vingt-cinq pour cent."
+  ]
+ },
+ {
+  "id": "d4",
+  "t": "Bars",
+  "p": {
+   "title": "Dette immobilière des ménages américains",
+   "items": [
+    {
+     "l": "2000",
+     "v": 4514
+    },
+    {
+     "l": "2002",
+     "v": 5475
+    },
+    {
+     "l": "2004",
+     "v": 7078
+    },
+    {
+     "l": "2006",
+     "v": 9195
+    },
+    {
+     "l": "2008",
+     "v": 10648,
+     "hl": true
+    }
+   ],
+   "suffix": " Md$",
+   "tag": {
+    "beat": 0,
+    "t": "× 2,4"
+   },
+   "c": "red"
+  },
+  "s": "Source : Réserve fédérale, comptes financiers, via FRED (HHMSDODNS), 1er trimestre",
+  "l": [
+   "Dans le même temps, la dette immobilière des ménages fait plus que doubler."
+  ]
+ },
+ {
+  "id": "d5",
+  "t": "Flow",
+  "p": {
+   "title": "La fabrique à risque",
+   "steps": [
+    {
+     "t": "Prêts",
+     "s": "dont des emprunteurs fragiles"
+    },
+    {
+     "t": "Mélange",
+     "s": "des milliers de crédits"
+    },
+    {
+     "t": "Découpage",
+     "s": "en tranches notées"
+    },
+    {
+     "t": "Revente",
+     "s": "dans le monde entier"
+    }
+   ],
+   "stamp": "AAA"
+  },
+  "s": "D'après la Financial Crisis Inquiry Commission (2011)",
+  "l": [
+   "Mais cette fois, le risque ne reste pas à la banque. Les prêts sont mélangés, découpés, puis revendus.",
+   "Beaucoup de ces produits reçoivent la meilleure note possible."
+  ]
+ },
+ {
+  "id": "d6",
+  "t": "Map",
+  "p": {
+   "title": "Un risque exporté",
+   "from": [
+    -74,
+    40.7
+   ],
+   "to": [
+    [
+     -0.1,
+     51.5,
+     "Londres",
+     -24,
+     -90
+    ],
+    [
+     8.7,
+     50.1,
+     "Francfort",
+     -22,
+     16
+    ],
+    [
+     2.35,
+     48.85,
+     "Paris",
+     36,
+     -62
+    ],
+    [
+     139.7,
+     35.7,
+     "Tokyo"
+    ],
+    [
+     114.2,
+     22.3,
+     "Hong Kong",
+     30,
+     16
+    ],
+    [
+     -21.9,
+     64.1,
+     "Reykjavik",
+     -24,
+     -60
+    ],
+    [
+     151.2,
+     -33.9,
+     "Sydney"
+    ],
+    [
+     -46.6,
+     -23.5,
+     "São Paulo"
+    ]
+   ]
+  },
+  "s": "Illustration schématique : les flux ne représentent pas des montants",
+  "l": [
+   "Le risque n'a pas disparu. Il s'est dispersé.",
+   "Et plus personne ne sait exactement où il se trouve."
+  ]
+ },
+ {
+  "id": "d6b",
+  "t": "Stat",
+  "p": {
+   "label": "La BCE injecte en une seule journée",
+   "from": 0,
+   "to": 94.8,
+   "dec": 1,
+   "suffix": " Md€",
+   "sub": "9 août 2007, après le gel de trois fonds de BNP Paribas",
+   "beat": 1,
+   "avant": {
+    "t": "Trois fonds *suspendus*",
+    "s": "BNP Paribas, 9 août 2007"
+   }
+  },
+  "s": "Sources : communiqué BNP Paribas ; dépêches du 9 août 2007",
+  "l": [
+   "Le neuf août deux mille sept, BNP Paribas suspend trois fonds, devenus trop difficiles à évaluer.",
+   "Le jour même, la Banque centrale européenne injecte près de quatre-vingt-quinze milliards d'euros."
+  ]
+ },
+ {
+  "id": "d6c",
+  "t": "Photo",
+  "p": {
+   "src": "northernrock.jpg",
+   "date": "14 septembre 2007",
+   "place": "Brighton, banque Northern Rock",
+   "focus": [
+    45,
+    38
+   ],
+   "zoom": [
+    1.02,
+    1.16
+   ],
+   "act": 3
+  },
+  "s": "Photo : Dominic Alves, CC BY 2.0",
+  "l": [
+   "Cinq semaines plus tard, en Angleterre, des clients font la queue devant Northern Rock. C'est l'image du début."
+  ]
+ },
+ {
+  "id": "d7",
+  "t": "Leverage",
+  "p": {
+   "n": 30,
+   "name": "Lehman Brothers"
+  },
+  "s": "Source : L. Zingales, témoignage, archives FCIC (levier supérieur à 30)",
+  "l": [
+   "Et derrière, il y a toujours la dette. La banque Lehman Brothers porte plus de trente dollars d'actifs, pour un seul dollar de fonds propres.",
+   "À ce niveau, une baisse d'un peu plus de trois pour cent suffit à tout effacer."
+  ]
+ },
+ {
+  "id": "d8",
+  "t": "Crisis",
+  "p": {
+   "date": "15 septembre 2008",
+   "title": "Lehman Brothers fait faillite",
+   "sub": "Les banques cessent de se faire confiance",
+   "act": 4
+  },
+  "s": "Source : Federal Reserve History",
+  "l": [
+   "Le quinze septembre deux mille huit, Lehman Brothers fait faillite.",
+   "Les banques cessent de se faire confiance. Le crédit se bloque."
+  ]
+ },
+ {
+  "id": "d9",
+  "t": "Trio",
+  "p": {
+   "title": "Le bilan américain",
+   "items": [
+    {
+     "to": -57,
+     "suffix": " %",
+     "l": "S&P 500",
+     "s": "oct. 2007 → mars 2009"
+    },
+    {
+     "to": 10,
+     "suffix": " %",
+     "l": "Chômage",
+     "s": "octobre 2009"
+    },
+    {
+     "to": -14000,
+     "suffix": " Md$",
+     "l": "Patrimoine net",
+     "s": "ménages et associations, 2007 → 2009",
+     "pre": "≈ "
+    }
+   ]
+  },
+  "s": "Source : Federal Reserve History, The Great Recession. Patrimoine : environ 69 000 à 55 000 Md$",
+  "l": [
+   "Les grandes actions américaines perdent cinquante-sept pour cent.",
+   "Le chômage atteint dix pour cent.",
+   "Et le patrimoine des ménages recule d'environ quatorze mille milliards de dollars."
+  ]
+ },
+ {
+  "id": "e0",
+  "t": "Chapter",
+  "p": {
+   "n": "3",
+   "title": "Deux chutes, deux destins",
+   "sub": "1929 face à 2007"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "e1",
+  "t": "Overlay",
+  "p": {
+   "title": "Même départ, autre destination",
+   "unit": "Bourse américaine, sommet = 100, en mois après le sommet",
+   "a": {
+    "d": "sp",
+    "from": "1929-09",
+    "l": "1929"
+   },
+   "b": {
+    "d": "sp",
+    "from": "2007-10",
+    "l": "2007"
+   },
+   "months": 60,
+   "split": 17
+  },
+  "s": "Source : R. Shiller, S&P Composite, moyennes mensuelles, hors dividendes",
+  "l": [
+   "Posons maintenant les deux crises côte à côte. Pendant près d'un an et demi, les deux chutes se ressemblent.",
+   "Puis les trajectoires se séparent. Pourquoi ?"
+  ]
+ },
+ {
+  "id": "e2",
+  "t": "Bars",
+  "p": {
+   "title": "Bilan de la Réserve fédérale",
+   "items": [
+    {
+     "l": "Août 2008",
+     "v": 910
+    },
+    {
+     "l": "Déc. 2008",
+     "v": 2239,
+     "hl": true
+    }
+   ],
+   "suffix": " Md$",
+   "tag": {
+    "beat": 1,
+    "t": "en 4 mois"
+   },
+   "c": "green"
+  },
+  "s": "Source : Réserve fédérale, via FRED (WALCL)",
+  "l": [
+   "Parce qu'en deux mille huit, la banque centrale agit vite, et massivement.",
+   "En quatre mois, son bilan passe d'environ neuf cents milliards de dollars à plus de deux mille deux cents milliards."
+  ]
+ },
+ {
+  "id": "e3",
+  "t": "Compare",
+  "p": {
+   "title": "Ce qui a changé",
+   "a": {
+    "t": "1929 – 1933",
+    "rows": [
+     "Pas d'assurance fédérale des dépôts",
+     "Soutien monétaire insuffisant",
+     "Chômage : 25,6 %"
+    ]
+   },
+   "b": {
+    "t": "2007 – 2009",
+    "rows": [
+     "Dépôts assurés",
+     "Soutien massif et rapide",
+     "Chômage : 10 %"
+    ]
+   }
+  },
+  "s": "Sources : FDIC, Federal Reserve History, NBER et BLS via FRED. Séries de chômage de méthodes différentes",
+  "l": [
+   "Les dépôts sont assurés, une protection née justement des années trente.",
+   "Le choc reste brutal. Mais ce n'est pas une nouvelle Grande Dépression. Et beaucoup d'économistes y voient l'effet des leçons apprises."
+  ]
+ },
+ {
+  "id": "e5",
+  "t": "Stat",
+  "p": {
+   "label": "Dow Jones, en une seule séance",
+   "to": -22.6,
+   "dec": 1,
+   "suffix": " %",
+   "sub": "19 octobre 1987, le « lundi noir »",
+   "dir": "down",
+   "beat": 1,
+   "avant": {
+    "t": "La *contre-preuve*",
+    "s": "Un krach peut-il ne rien détruire ?"
+   }
+  },
+  "s": "Source : Federal Reserve History, Stock Market Crash of 1987",
+  "l": [
+   "Il existe même une contre-preuve.",
+   "Le dix-neuf octobre mille neuf cent quatre-vingt-sept, le Dow Jones perd vingt-deux virgule six pour cent. En un seul jour. C'est pire que n'importe quelle séance de mille neuf cent vingt-neuf."
+  ]
+ },
+ {
+  "id": "e6",
+  "t": "Line",
+  "p": {
+   "title": "1987 : un krach sans crise",
+   "unit": "Indice S&P Composite, moyenne mensuelle",
+   "series": [
+    {
+     "d": "sp",
+     "from": "1986-06",
+     "to": "1989-12",
+     "c": "green"
+    }
+   ],
+   "zero": false,
+   "tag": {
+    "beat": 1,
+    "t": "Sommet dépassé"
+   }
+  },
+  "s": "Sources : R. Shiller ; Federal Reserve History",
+  "l": [
+   "Et pourtant, pas de récession. Pas de crise bancaire.",
+   "Moins de deux ans plus tard, la Bourse américaine a dépassé son ancien sommet."
+  ]
+ },
+ {
+  "id": "e7",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Ce n'est pas la *chute* qui détruit.",
+    "C'est la *dette* cachée derrière."
+   ],
+   "c": "red"
+  },
+  "l": [
+   "Voilà la clé. Une Bourse qui tombe fait des perdants.",
+   "Mais quand elle tombe sur une montagne de dettes, elle peut emporter les banques. Et avec elles, toute l'économie."
+  ]
+ },
+ {
+  "id": "e4",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Sauver les banques, est-ce *les encourager* ?",
+    "L'*aléa moral*"
+   ]
+  },
+  "l": [
+   "Ce sauvetage pose pourtant une question dérangeante. Si une grande banque sait qu'elle sera secourue, prendra-t-elle moins de risques, ou davantage ?",
+   "Les économistes parlent d'aléa moral. Et le débat reste ouvert."
+  ]
+ },
+ {
+  "id": "f0",
+  "t": "Chapter",
+  "p": {
+   "n": "4",
+   "title": "Le piège du calme",
+   "sub": "Pourquoi nous recommençons"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "f1",
+  "t": "Photo",
+  "p": {
+   "src": "tulip.jpg",
+   "date": "Avant 1640",
+   "place": "La tulipe Semper Augustus, Pays-Bas",
+   "focus": [
+    55,
+    20
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "fit": true,
+   "words": [
+    "Les tulipes",
+    "Le chemin de fer",
+    "La radio",
+    "Internet",
+    "L'immobilier"
+   ]
+  },
+  "s": "Aquarelle anonyme, XVIIe siècle, domaine public",
+  "l": [
+   "Si le scénario est connu, pourquoi recommence-t-on ? D'abord, parce que chaque époque a une bonne raison de croire que, cette fois, c'est différent.",
+   "Les tulipes. Le chemin de fer. La radio. Internet. L'immobilier.",
+   "La nouveauté est souvent réelle. C'est le prix qui finit par ne plus l'être."
+  ]
+ },
+ {
+  "id": "f2",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Dans une bulle, la prudence ressemble à *une erreur*."
+   ]
+  },
+  "l": [
+   "Ensuite, parce qu'au milieu d'une bulle, la prudence ressemble à une erreur. Celui qui refuse d'acheter regarde ses voisins s'enrichir.",
+   "Et celui qui avertit trop tôt passe, pendant des mois, parfois des années, pour quelqu'un qui n'a rien compris."
+  ]
+ },
+ {
+  "id": "f3",
+  "t": "Cycle",
+  "p": {
+   "seq": [
+    4,
+    0,
+    "rev"
+   ],
+   "calm": true
+  },
+  "s": "Hypothèse d'instabilité financière, H. Minsky (interprétation résumée)",
+  "l": [
+   "Et voici l'acte le plus dangereux. Ce n'est pas la panique.",
+   "C'est le calme.",
+   "C'est l'intuition d'Hyman Minsky. Plus tout va bien, plus on emprunte. Et plus on emprunte, plus le système devient fragile. La stabilité finit par fabriquer l'instabilité."
+  ]
+ },
+ {
+  "id": "f4",
+  "t": "Bars",
+  "p": {
+   "title": "Risque de crise dans les trois ans",
+   "items": [
+    {
+     "l": "En temps normal",
+     "v": 7,
+     "b": 1,
+     "pre": "≈ "
+    },
+    {
+     "l": "Crédit et prix en surchauffe",
+     "v": 40,
+     "hl": true,
+     "b": 2,
+     "pre": "≈ "
+    }
+   ],
+   "suffix": " %",
+   "c": "red",
+   "max": 60,
+   "avant": {
+    "t": "Peut-on *voir venir* une crise ?",
+    "s": "Une étude sur les crises financières depuis l’après-guerre"
+   }
+  },
+  "s": "Source : Greenwood, Hanson, Shleifer, Sørensen, Journal of Finance, 2022",
+  "l": [
+   "Peut-on voir venir une crise ? En partie. Une étude publiée en deux mille vingt-deux a examiné les crises depuis l'après-guerre.",
+   "En temps normal, le risque qu'une crise débute dans les trois ans est d'environ sept pour cent.",
+   "Quand le crédit et les prix s'emballent ensemble, il monte à quarante pour cent."
+  ]
+ },
+ {
+  "id": "f5",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Un *signal*. Pas une date."
+   ]
+  },
+  "l": [
+   "Quarante pour cent, ce n'est pas une certitude. C'est un signal. Pas une date."
+  ]
+ },
+ {
+  "id": "g0",
+  "t": "Chapter",
+  "p": {
+   "n": "5",
+   "title": "Et maintenant ?",
+   "sub": "Ce que ces crises nous apprennent"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "g1",
+  "t": "Stat",
+  "p": {
+   "label": "Retraits en une seule journée",
+   "to": 42,
+   "suffix": " Md$",
+   "sub": "Silicon Valley Bank, 9 mars 2023",
+   "dir": "down"
+  },
+  "s": "Source : FDIC, témoignage de M. Gruenberg, mars 2023",
+  "l": [
+   "Mars deux mille vingt-trois. En une seule journée, les clients de la Silicon Valley Bank retirent quarante-deux milliards de dollars."
+  ]
+ },
+ {
+  "id": "g2",
+  "t": "Split",
+  "p": {
+   "a": {
+    "src": "bankrun.jpg",
+    "label": "1931"
+   },
+   "b": {
+    "phone": true,
+    "label": "2023"
+   },
+   "gap": "La même peur"
+  },
+  "s": "Photo : National Archives, domaine public",
+  "l": [
+   "En mille neuf cent trente et un, il fallait faire la queue. Aujourd'hui, un téléphone suffit. Les paniques bancaires n'ont pas disparu. Elles ont changé de vitesse."
+  ]
+ },
+ {
+  "id": "g4",
+  "t": "Line",
+  "p": {
+   "title": "Des actions américaines chères",
+   "unit": "Prix des actions rapporté à dix ans de bénéfices (ratio de Shiller)",
+   "series": [
+    {
+     "d": "pe",
+     "from": "1920-01",
+     "to": "2026-12",
+     "c": "amber"
+    }
+   ],
+   "marks": [
+    {
+     "x": "1929-09",
+     "l": "1929 : 32,6"
+    },
+    {
+     "x": "1999-12",
+     "l": "1999 : 44,2",
+     "dx": -215
+    }
+   ],
+   "tag": {
+    "beat": 1,
+    "t": "38,3"
+   }
+  },
+  "s": "Source : R. Shiller, données de décembre 2026",
+  "l": [
+   "Et aujourd'hui ? Regardons deux indicateurs, sans jouer aux devins. Le premier compare le prix des actions américaines à dix ans de bénéfices.",
+   "Fin deux mille vingt-six, il dépasse trente-huit. C'est plus qu'en mille neuf cent vingt-neuf. Et moins qu'au sommet de la bulle internet."
+  ]
+ },
+ {
+  "id": "g5",
+  "t": "Line",
+  "p": {
+   "title": "Des ménages moins étranglés",
+   "unit": "Service de la dette des ménages américains, en % du revenu disponible",
+   "series": [
+    {
+     "d": "tdsp",
+     "c": "green"
+    }
+   ],
+   "zero": false,
+   "tag": {
+    "beat": 1,
+    "t": "≈ 11 %"
+   }
+  },
+  "s": "Source : Réserve fédérale, via FRED (TDSP), 3e trimestre 2026",
+  "l": [
+   "Le second mesure ce que les ménages américains consacrent au remboursement de leurs dettes.",
+   "Fin deux mille sept, c'était près de seize pour cent de leur revenu. C'est environ onze aujourd'hui."
+  ]
+ },
+ {
+  "id": "g6",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Des signaux *contradictoires*.",
+    "Aucun ne donne *une date*."
+   ]
+  },
+  "l": [
+   "Les prix sont donc élevés. Mais ces ménages sont moins étranglés qu'avant deux mille huit.",
+   "Aucun de ces chiffres ne donne une date. Et le prochain risque peut très bien venir d'ailleurs."
+  ]
+ },
+ {
+  "id": "g3",
+  "t": "Lessons",
+  "p": {
+   "title": "Trois réflexes à garder",
+   "items": [
+    {
+     "t": "Craindre la dette",
+     "s": "Une baisse fait mal. Une baisse à crédit peut ruiner."
+    },
+    {
+     "t": "Regarder le crédit",
+     "s": "Surtout quand une hausse paraît évidente."
+    },
+    {
+     "t": "Connaître ses protections",
+     "s": "France : dépôts garantis jusqu'à 100 000 € par client et par établissement."
+    }
+   ]
+  },
+  "s": "Source : FGDR et ministère de l'Économie. Contenu éducatif, pas un conseil en investissement",
+  "l": [
+   "Que faut-il en retenir ? Un. Se méfier de la dette, plus encore que de la baisse. Une chute fait mal. Une chute à crédit peut ruiner.",
+   "Deux. Quand une hausse paraît évidente à tout le monde, regarder ce que fait le crédit, derrière.",
+   "Trois. Connaître ses protections. En France, les dépôts sont garantis jusqu'à cent mille euros, par client et par établissement."
+  ]
+ },
+ {
+  "id": "z1",
+  "t": "Cycle",
+  "p": {
+   "seq": [
+    "all",
+    0
+   ]
+  },
+  "l": [
+   "Les crises financières ne naissent pas de la peur. Elles naissent de la confiance, quand elle se met à emprunter.",
+   "La prochaine aura un autre visage, une autre technologie, un autre vocabulaire. Mais elle commencera sans doute de la même façon. Par une bonne nouvelle."
+  ]
+ },
+ {
+  "id": "z2",
+  "t": "Outro",
+  "p": {
+   "next": "Comment une banque centrale crée-t-elle de l'argent ?"
+  },
+  "hold": 10,
+  "l": [
+   "Pour apprendre à reconnaître ces signaux, abonnez-vous à Capital Insight. Dans le prochain documentaire, nous ouvrirons une boîte noire : comment une banque centrale crée-t-elle de l'argent ?"
+  ]
+ }
+]

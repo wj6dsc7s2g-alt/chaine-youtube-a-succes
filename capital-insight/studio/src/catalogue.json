@@ -1,0 +1,783 @@
+[
+ {
+  "id": "01-ouverture",
+  "t": "Intro",
+  "d": 3.6,
+  "p": {}
+ },
+ {
+  "id": "02-fin",
+  "t": "Outro",
+  "d": 12,
+  "p": {
+   "next": "Titre du prochain documentaire"
+  }
+ },
+ {
+  "id": "03-titre-de-partie",
+  "t": "Chapter",
+  "d": 4,
+  "p": {
+   "n": "1",
+   "title": "Titre de la partie",
+   "sub": "Période ou angle"
+  }
+ },
+ {
+  "id": "04-phrase-cle",
+  "t": "Key",
+  "d": 5,
+  "p": {
+   "lines": [
+    "Une idée *forte* par écran.",
+    "Le mot clé est *surligné*."
+   ]
+  }
+ },
+ {
+  "id": "05-citation",
+  "t": "Quote",
+  "d": 6,
+  "p": {
+   "t": "Le texte exact de la citation vient ici, *vérifié* à la source.",
+   "who": "Nom de l'auteur",
+   "ref": "Titre de l'ouvrage, année, page"
+  }
+ },
+ {
+  "id": "06-chiffre-cle",
+  "t": "Stat",
+  "d": 5,
+  "p": {
+   "label": "Un indicateur",
+   "to": 1250,
+   "suffix": " Md€",
+   "sub": "période ou périmètre",
+   "dir": "up"
+  },
+  "demo": true
+ },
+ {
+  "id": "07-trois-chiffres",
+  "t": "Trio",
+  "d": 6,
+  "p": {
+   "title": "Le bilan en trois chiffres",
+   "items": [
+    {
+     "to": -35,
+     "suffix": " %",
+     "l": "Premier indicateur",
+     "s": "période"
+    },
+    {
+     "to": 12,
+     "suffix": " %",
+     "l": "Deuxième indicateur",
+     "s": "période"
+    },
+    {
+     "to": 480,
+     "suffix": " Md€",
+     "l": "Troisième indicateur",
+     "s": "période",
+     "c": "green"
+    }
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "10-courbe-boursiere",
+  "t": "Line",
+  "d": 7,
+  "p": {
+   "title": "La Bourse américaine depuis 1990",
+   "unit": "Indice S&P Composite, moyenne mensuelle",
+   "series": [
+    {
+     "d": "sp",
+     "from": "1990-01",
+     "to": "2026-12"
+    }
+   ],
+   "tag": {
+    "beat": 0,
+    "t": "7 406 pts"
+   }
+  },
+  "s": "Source : R. Shiller, décembre 2026"
+ },
+ {
+  "id": "11-deux-indices",
+  "t": "Line",
+  "d": 7,
+  "p": {
+   "title": "Évolution de deux indices",
+   "unit": "Base 100 au départ",
+   "zero": false,
+   "series": [
+    {
+     "l": "Indice A",
+     "d": [
+      [
+       "2020-01",
+       100
+      ],
+      [
+       "2020-07",
+       92
+      ],
+      [
+       "2021-01",
+       108
+      ],
+      [
+       "2021-07",
+       121
+      ],
+      [
+       "2022-01",
+       130
+      ],
+      [
+       "2022-07",
+       118
+      ],
+      [
+       "2023-01",
+       126
+      ],
+      [
+       "2023-07",
+       139
+      ],
+      [
+       "2024-01",
+       151
+      ],
+      [
+       "2024-07",
+       163
+      ]
+     ]
+    },
+    {
+     "l": "Indice B",
+     "c": "grey",
+     "d": [
+      [
+       "2020-01",
+       100
+      ],
+      [
+       "2020-07",
+       97
+      ],
+      [
+       "2021-01",
+       101
+      ],
+      [
+       "2021-07",
+       106
+      ],
+      [
+       "2022-01",
+       109
+      ],
+      [
+       "2022-07",
+       104
+      ],
+      [
+       "2023-01",
+       108
+      ],
+      [
+       "2023-07",
+       112
+      ],
+      [
+       "2024-01",
+       117
+      ],
+      [
+       "2024-07",
+       121
+      ]
+     ]
+    }
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "12-barres",
+  "t": "Bars",
+  "d": 6,
+  "p": {
+   "title": "Comparer des montants",
+   "unit": "En milliards d'euros",
+   "items": [
+    {
+     "l": "2021",
+     "v": 120
+    },
+    {
+     "l": "2022",
+     "v": 164
+    },
+    {
+     "l": "2023",
+     "v": 148
+    },
+    {
+     "l": "2024",
+     "v": 236,
+     "hl": true
+    }
+   ],
+   "suffix": " Md€"
+  },
+  "demo": true
+ },
+ {
+  "id": "13-repartition",
+  "t": "Pie",
+  "d": 6,
+  "p": {
+   "title": "Répartition d'un portefeuille",
+   "unit": "En pourcentage du total",
+   "items": [
+    {
+     "l": "Actions",
+     "v": 46
+    },
+    {
+     "l": "Obligations",
+     "v": 27
+    },
+    {
+     "l": "Immobilier",
+     "v": 17
+    },
+    {
+     "l": "Liquidités",
+     "v": 10
+    }
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "14-deux-periodes",
+  "t": "Overlay",
+  "d": 9,
+  "beats": [
+   0.4,
+   4.6
+  ],
+  "p": {
+   "title": "Deux crises superposées",
+   "unit": "Bourse américaine, sommet = 100, en mois après le sommet",
+   "a": {
+    "d": "sp",
+    "from": "1929-09",
+    "l": "1929"
+   },
+   "b": {
+    "d": "sp",
+    "from": "2007-10",
+    "l": "2007"
+   },
+   "months": 60,
+   "split": 17
+  },
+  "s": "Source : R. Shiller, S&P Composite, hors dividendes"
+ },
+ {
+  "id": "15-inflation",
+  "t": "Line",
+  "d": 7,
+  "p": {
+   "title": "Les prix en zone euro",
+   "unit": "Indice des prix à la consommation harmonisé",
+   "zero": false,
+   "series": [
+    {
+     "d": "hicp",
+     "c": "amber"
+    }
+   ]
+  },
+  "s": "Source : Eurostat, via FRED (CP0000EZ19M086NEST), novembre 2026"
+ },
+ {
+  "id": "16-dette",
+  "t": "Line",
+  "d": 7,
+  "p": {
+   "title": "La dette immobilière américaine",
+   "unit": "Encours des ménages, en milliards de dollars",
+   "series": [
+    {
+     "d": "debt",
+     "c": "red"
+    }
+   ]
+  },
+  "s": "Source : Réserve fédérale, via FRED (HHMSDODNS), 3e trimestre 2026"
+ },
+ {
+  "id": "17-taux-directeur",
+  "t": "Line",
+  "d": 7,
+  "p": {
+   "title": "Le prix de l'argent",
+   "unit": "Taux effectif de la Réserve fédérale, en %",
+   "series": [
+    {
+     "d": "ff"
+    }
+   ]
+  },
+  "s": "Source : Réserve fédérale, via FRED (FEDFUNDS), novembre 2026"
+ },
+ {
+  "id": "18-patrimoines",
+  "t": "Wealth",
+  "d": 6,
+  "p": {
+   "title": "Comparer des patrimoines",
+   "unit": "Patrimoine net médian, en euros",
+   "suffix": " €",
+   "items": [
+    {
+     "l": "Foyer A",
+     "v": 42000
+    },
+    {
+     "l": "Foyer B",
+     "v": 118000
+    },
+    {
+     "l": "Foyer C",
+     "v": 205000,
+     "hl": true
+    },
+    {
+     "l": "Foyer D",
+     "v": 76000
+    }
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "19-frise",
+  "t": "Timeline",
+  "d": 8,
+  "p": {
+   "title": "Quatre dates à retenir",
+   "items": [
+    {
+     "y": "1929",
+     "l": "Krach de Wall Street"
+    },
+    {
+     "y": "1987",
+     "l": "Lundi noir, sans récession"
+    },
+    {
+     "y": "2008",
+     "l": "Faillite de Lehman Brothers"
+    },
+    {
+     "y": "2023",
+     "l": "Silicon Valley Bank"
+    }
+   ]
+  },
+  "s": "Sources : Federal Reserve History ; FDIC"
+ },
+ {
+  "id": "20-carte-du-monde",
+  "t": "Map",
+  "d": 8,
+  "p": {
+   "title": "Des flux entre places financières",
+   "from": [
+    -74,
+    40.7
+   ],
+   "to": [
+    [
+     -0.1,
+     51.5,
+     "Londres",
+     -24,
+     -90
+    ],
+    [
+     8.7,
+     50.1,
+     "Francfort",
+     -22,
+     16
+    ],
+    [
+     2.35,
+     48.85,
+     "Paris",
+     36,
+     -62
+    ],
+    [
+     139.7,
+     35.7,
+     "Tokyo"
+    ],
+    [
+     114.2,
+     22.3,
+     "Hong Kong"
+    ],
+    [
+     151.2,
+     -33.9,
+     "Sydney"
+    ],
+    [
+     -46.6,
+     -23.5,
+     "São Paulo"
+    ]
+   ]
+  },
+  "s": "Illustration schématique, sans montants"
+ },
+ {
+  "id": "30-entreprise",
+  "t": "Card",
+  "d": 6,
+  "p": {
+   "type": "Entreprise",
+   "sigle": "EX",
+   "name": "Nom de l'entreprise",
+   "desc": "Son métier, en une phrase que tout le monde comprend.",
+   "rows": [
+    [
+     "Création",
+     "1998"
+    ],
+    [
+     "Chiffre d'affaires",
+     "42 Md€"
+    ],
+    [
+     "Salariés",
+     "61 000"
+    ]
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "31-personnalite",
+  "t": "Card",
+  "d": 6,
+  "p": {
+   "type": "Personnalité",
+   "personne": true,
+   "name": "Prénom Nom",
+   "desc": "Son rôle dans l'histoire racontée, en une phrase.",
+   "rows": [
+    [
+     "Fonction",
+     "Économiste"
+    ],
+    [
+     "Période",
+     "1950 – 1990"
+    ],
+    [
+     "Idée clé",
+     "À préciser"
+    ]
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "32-ouverture-de-crise",
+  "t": "Crisis",
+  "d": 6,
+  "p": {
+   "date": "15 septembre 2008",
+   "title": "Lehman Brothers fait faillite",
+   "sub": "Les banques cessent de se faire confiance"
+  },
+  "s": "Source : Federal Reserve History",
+  "beats": [
+   0.4,
+   2.8
+  ]
+ },
+ {
+  "id": "33-mecanisme",
+  "t": "Flow",
+  "d": 7,
+  "p": {
+   "title": "Expliquer un mécanisme",
+   "steps": [
+    {
+     "t": "Dépôt",
+     "s": "un client confie son argent"
+    },
+    {
+     "t": "Crédit",
+     "s": "la banque prête"
+    },
+    {
+     "t": "Achat",
+     "s": "l'argent circule"
+    },
+    {
+     "t": "Dépôt",
+     "s": "il revient en banque"
+    }
+   ]
+  },
+  "beats": [
+   0.3
+  ]
+ },
+ {
+  "id": "34-boucle",
+  "t": "Loop",
+  "d": 7,
+  "p": {
+   "title": "Un mécanisme qui s'emballe",
+   "nodes": [
+    "Première étape",
+    "Deuxième étape",
+    "Troisième étape"
+   ]
+  }
+ },
+ {
+  "id": "35-cycle",
+  "t": "Cycle",
+  "d": 9,
+  "beats": [
+   0.2,
+   1.8
+  ],
+  "p": {
+   "seq": [
+    -1,
+    "all"
+   ]
+  },
+  "s": "D'après C. Kindleberger et H. Minsky"
+ },
+ {
+  "id": "36-deux-investissements",
+  "t": "Line",
+  "d": 7,
+  "p": {
+   "title": "10 000 € placés vingt ans",
+   "unit": "Calcul théorique à taux constant, avant frais, impôts et inflation",
+   "series": [
+    {
+     "l": "5 % par an",
+     "d": [
+      [
+       "2000-01",
+       10000
+      ],
+      [
+       "2002-01",
+       11025
+      ],
+      [
+       "2004-01",
+       12155
+      ],
+      [
+       "2006-01",
+       13401
+      ],
+      [
+       "2008-01",
+       14775
+      ],
+      [
+       "2010-01",
+       16289
+      ],
+      [
+       "2012-01",
+       17959
+      ],
+      [
+       "2014-01",
+       19799
+      ],
+      [
+       "2016-01",
+       21829
+      ],
+      [
+       "2018-01",
+       24066
+      ],
+      [
+       "2020-01",
+       26533
+      ]
+     ]
+    },
+    {
+     "l": "2 % par an",
+     "c": "grey",
+     "d": [
+      [
+       "2000-01",
+       10000
+      ],
+      [
+       "2002-01",
+       10404
+      ],
+      [
+       "2004-01",
+       10824
+      ],
+      [
+       "2006-01",
+       11262
+      ],
+      [
+       "2008-01",
+       11717
+      ],
+      [
+       "2010-01",
+       12190
+      ],
+      [
+       "2012-01",
+       12682
+      ],
+      [
+       "2014-01",
+       13195
+      ],
+      [
+       "2016-01",
+       13728
+      ],
+      [
+       "2018-01",
+       14282
+      ],
+      [
+       "2020-01",
+       14859
+      ]
+     ]
+    }
+   ]
+  },
+  "demo": true
+ },
+ {
+  "id": "37-comparatif",
+  "t": "Compare",
+  "d": 6,
+  "beats": [
+   0.3,
+   3
+  ],
+  "p": {
+   "title": "Deux options face à face",
+   "a": {
+    "t": "Option A",
+    "rows": [
+     "Premier critère",
+     "Deuxième critère",
+     "Troisième critère"
+    ]
+   },
+   "b": {
+    "t": "Option B",
+    "rows": [
+     "Premier critère",
+     "Deuxième critère",
+     "Troisième critère"
+    ]
+   }
+  }
+ },
+ {
+  "id": "38-a-retenir",
+  "t": "Lessons",
+  "d": 6,
+  "p": {
+   "title": "Trois idées à retenir",
+   "items": [
+    {
+     "t": "Première idée",
+     "s": "Une explication courte."
+    },
+    {
+     "t": "Deuxième idée",
+     "s": "Une explication courte."
+    },
+    {
+     "t": "Troisième idée",
+     "s": "Une explication courte."
+    }
+   ]
+  }
+ },
+ {
+  "id": "39-archive",
+  "t": "Photo",
+  "d": 6,
+  "p": {
+   "src": "nyse1.jpg",
+   "date": "24 octobre 1929",
+   "place": "New York, Wall Street",
+   "focus": [
+    50,
+    55
+   ],
+   "zoom": [
+    1.02,
+    1.14
+   ]
+  },
+  "s": "Photo : Associated Press, domaine public"
+ },
+ {
+  "id": "40-ville-prosperite",
+  "t": "City",
+  "d": 9,
+  "beats": [
+   0.4,
+   2
+  ],
+  "p": {
+   "title": "Les années 1920",
+   "words": [
+    "L'électricité",
+    "L'automobile",
+    "La radio"
+   ]
+  },
+  "s": "Illustration : Capital Insight"
+ }
+]
