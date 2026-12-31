@@ -31,6 +31,17 @@ def vis(s):
      'Overlay': lambda: (f"Deux courbes superposées : {g('title')}", 'Tracé commun, arrêt, puis divergence'),
      'Compare': lambda: (f"Deux colonnes : {p['a']['t']} / {p['b']['t']}", 'Lignes révélées par paires'),
      'Lessons': lambda: ('Trois réflexes à garder', "La leçon en cours s'allume"),
+     'Pie': lambda: (f"Anneau : {g('title')} ({', '.join(str(i['v']) + ' % ' + i['l'] for i in p['items'])})", 'L’anneau se remplit, part principale en émeraude'),
+     'Wealth': lambda: (f"Barres horizontales : {g('title')}", 'Les barres s’allongent, compteurs'),
+     'Quote': lambda: (f"Citation : « {g('t')} » {g('who')}", 'Texte révélé mot à mot, auteur et date'),
+     'Compte': lambda: (f"Écran de compte : {g('nom')}", 'Le solde passe de zéro au montant, curseur qui clignote' + (f", puis « {g('fin')} »" if 'fin' in p else '')),
+     'Etages': lambda: (f"Schéma à deux étages : {g('title')}", 'Banque centrale en haut, banques, public en bas ; les liens se tracent'),
+     'Bilan': lambda: (f"Bilan en deux colonnes : {g('title')}", 'Chaque colonne se remplit à sa phrase' + (', puis les deux s’effacent' if p.get('efface') else '')),
+     'Achat': lambda: ('Achat d’obligation : fonds, banque, banque centrale', 'Le titre monte vers la banque centrale, la monnaie redescend'),
+     'Billet': lambda: ('Billet fictif dont les zéros se multiplient', 'Les zéros s’ajoutent un à un'),
+     'Deux': lambda: (f"Deux courbes d’épargne : {g('title')}", 'Départ à 20 ans contre 30 ans, écart final chiffré'),
+     'Plages': lambda: (f"Plages du pire au meilleur : {g('title')}", 'Les barres se resserrent quand la durée augmente'),
+     'Nuee': lambda: (f"Nuée d’entreprises : {g('title')}", 'Une seule case s’éteint, puis un panier où une case s’éteint sans effet'),
     }[t]()
 SON = {'Chapter': 'Montée, souffle, impact grave', 'Intro': 'Montée, souffle, impact grave', 'Photo': 'Souffle et impact feutré', 'Split': 'Souffle et impact feutré', 'Crisis': 'Montée puis impact fort, pouls maximal', 'Outro': 'La nappe se retire'}
 NIV = {'h': 'tension', 'p': 'calme, attente', 'c': 'pouls montant', 'd': 'pouls soutenu', 'e': 'nappe ouverte', 'f': 'suspendu', 'g': 'tension retenue', 'z': 'ampleur finale', 'l': 'plein'}
@@ -40,9 +51,9 @@ cp = []
 for i, s in enumerate(F):
     z = T[s['id']]; nx = F[i + 1]['t'] if i + 1 < len(F) else None; v, a = vis(s)
     if s['t'] == 'Chapter': sc += ['', f"## {hm(z['start'])}  {s['p']['title']}", '']; cp.append(f"{hm(z['start'])} {s['p']['title']}")
-    elif i == 0: sc += ['## 00:00  Accroche', '']; cp.append('00:00 Deux files, 78 ans d’écart')
-    elif s['id'] == 'p1': sc += ['', f"## {hm(z['start'])}  La promesse", '']; cp.append(f"{hm(z['start'])} Un cycle en cinq actes")
-    elif s['id'] == 'z1': sc += ['', f"## {hm(z['start'])}  Conclusion", '']; cp.append(f"{hm(z['start'])} La prochaine crise")
+    elif i == 0: sc += ['## 00:00  Accroche', '']; cp.append('00:00 ' + s['chap'])
+    elif s['id'] == 'p1': sc += ['', f"## {hm(z['start'])}  La promesse", '']; cp.append(f"{hm(z['start'])} {s['chap']}")
+    elif s['id'] == 'z1': sc += ['', f"## {hm(z['start'])}  Conclusion", '']; cp.append(f"{hm(z['start'])} {s['chap']}")
     if s['l']: sc += [' '.join(s['l']), '']
     if s.get('s'): v += '<br>*' + net(s['s']) + '*'
     sb.append(f"| {hm(z['start'])} – {hm(z['start'] + z['dur'])}<br>({z['dur']:.1f} s) | {net(ch(' '.join(s['l']))) or '(sans voix)'} | {v} | {a} | {SON.get(s['t'], 'Souffle léger')} ; {NIV[s['id'][0]]} | {'Volet émeraude' if nx == 'Chapter' else 'Fin' if nx is None else 'Fondu enchaîné 0,35 s'} |")

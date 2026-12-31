@@ -13,7 +13,6 @@ NB = set('zéro un une deux trois quatre cinq six sept huit neuf dix onze douze 
 def nz(t): return ''.join(w for w in re.findall(r"[a-zà-ÿœ]+", t.lower()) if w not in NB)
 def note(a, sr, t):
     st = asr.create_stream(); st.accept_waveform(sr, a[:29 * sr]); asr.decode_stream(st); return difflib.SequenceMatcher(None, nz(t), nz(st.result.text), autojunk=False).ratio(), st.result.text
-LENT = {'h3', 'h5', 'p1', 'c7', 'e7', 'f3', 'f5', 'g6', 'z1'}   # plus posé : accroche, idées clés, conclusion
 i = 0
 for c in json.load(open(F, encoding='utf8')):
     for j, t in enumerate(c['l']):
@@ -23,7 +22,7 @@ for c in json.load(open(F, encoding='utf8')):
         if os.path.exists(f): continue
         best = None
         for prise in range(4 if asr else 1):
-            g = s.GenerationConfig(); g.sid = 9; g.num_steps = 16; g.speed = .98 if c['id'] in LENT else 1.05; g.extra = {'lang': 'fr'}
+            g = s.GenerationConfig(); g.sid = 9; g.num_steps = 16; g.speed = .98 if c.get('lent') else 1.05; g.extra = {'lang': 'fr'}
             r = tts.generate(t, g); a = np.array(r.samples, 'float32'); q = note(a, r.sample_rate, t) if asr else (1, '')
             if best is None or q[0] > best[0]: best = (*q, a, r.sample_rate)
             if q[0] > .985: break

@@ -16,6 +16,8 @@
    ]
   },
   "s": "Photo : Associated Press, domaine public",
+  "fort": 0.5,
+  "chap": "Deux files, 78 ans d’écart",
   "l": [
    "New York, vingt-quatre octobre mille neuf cent vingt-neuf. Une foule se masse devant la Bourse."
   ]
@@ -55,6 +57,9 @@
    },
    "gap": "≈ 78 ans"
   },
+  "lent": true,
+  "pause": 0.5,
+  "fort": 0.75,
   "l": [
    "Près de soixante-dix-huit ans séparent ces deux images. Et pourtant, c'est presque la même histoire."
   ]
@@ -82,6 +87,9 @@
     "Un cycle en *cinq actes*"
    ]
   },
+  "lent": true,
+  "pause": 0.6,
+  "fort": 0.8,
   "l": [
    "Alors, pourquoi recommence-t-on toujours ?",
    "La réponse tient dans un cycle, en cinq actes. Et l'acte le plus dangereux n'est pas celui que vous croyez."
@@ -108,6 +116,9 @@
     "Un accident"
    ]
   },
+  "lent": true,
+  "pause": 0.5,
+  "chap": "Un cycle en cinq actes",
   "l": [
    "On explique souvent les crises par un coupable. Un banquier avide. Une loi ratée. Un accident.",
    "Mais les coupables changent. Le mécanisme, lui, reste étonnamment stable."
@@ -243,6 +254,7 @@
    "c": "amber"
   },
   "s": "Source : Federal Reserve History",
+  "fort": 0.6,
   "l": [
    "La Réserve fédérale s'inquiète. En août mille neuf cent vingt-neuf, à New York, elle relève son taux à six pour cent.",
    "Mais refroidir une bulle sans casser l'économie est un exercice redoutable."
@@ -266,6 +278,7 @@
    "act": 3
   },
   "s": "Photo : Associated Press, domaine public",
+  "fort": 0.75,
   "l": [
    "En octobre, la confiance se brise."
   ]
@@ -301,6 +314,8 @@
    "sombre": 0.62
   },
   "s": "The New York Times, 30 octobre 1929, domaine public. Chiffres arrondis : Federal Reserve History",
+  "fort": 0.9,
+  "choc": "0",
   "l": [
    "Le lundi vingt-huit, le Dow Jones perd près de treize pour cent.",
    "Le lendemain, encore près de douze."
@@ -318,6 +333,7 @@
    ],
    "act": 4
   },
+  "fort": 0.95,
   "l": [
    "Les prêteurs réclament leur argent.",
    "Il faut vendre pour rembourser.",
@@ -370,6 +386,7 @@
    }
   },
   "s": "Sources : Federal Reserve History (Dow Jones) ; R. Shiller (S&P). Hors dividendes et inflation",
+  "fort": 0.7,
   "l": [
    "À l'été mille neuf cent trente-deux, le Dow Jones a perdu quatre-vingt-neuf pour cent.",
    "Il ne retrouvera son sommet qu'en novembre mille neuf cent cinquante-quatre. Vingt-cinq ans plus tard."
@@ -384,6 +401,8 @@
     "Le vrai tournant : *les banques*."
    ]
   },
+  "lent": true,
+  "pause": 0.5,
   "l": [
    "Mais voici ce que l'on oublie souvent. À lui seul, le krach n'explique pas la Grande Dépression.",
    "Ce qui transforme la chute en catastrophe, ce sont les banques."
@@ -406,6 +425,7 @@
    ]
   },
   "s": "Photo : National Archives, domaine public",
+  "fort": 0.8,
   "l": [
    "À partir de l'automne mille neuf cent trente, des déposants inquiets retirent leur argent.",
    "Une banque ferme. Et les clients de la suivante prennent peur."
@@ -443,6 +463,8 @@
    "c": "red"
   },
   "s": "Source : FDIC, historique des suspensions bancaires",
+  "fort": 0.85,
+  "choc": "+",
   "l": [
    "Entre mille neuf cent trente et mille neuf cent trente-trois, environ neuf mille banques américaines suspendent leurs activités."
   ]
@@ -459,6 +481,7 @@
    "dir": "down"
   },
   "s": "Source : Federal Reserve History, The Great Depression",
+  "fort": 0.8,
   "l": [
    "Et la banque centrale ne joue pas assez son rôle de prêteur en dernier ressort. La quantité de monnaie en circulation chute de près de trente pour cent."
   ]
@@ -487,6 +510,7 @@
    ]
   },
   "s": "Photo : National Archives, domaine public. Chômage : NBER, via FRED",
+  "fort": 0.55,
   "l": [
    "En mai mille neuf cent trente-trois, le chômage dépasse vingt-cinq pour cent.",
    "Le cycle est complet. On jure alors que cela n'arrivera plus."
@@ -645,6 +669,7 @@
    "stamp": "AAA"
   },
   "s": "D'après la Financial Crisis Inquiry Commission (2011)",
+  "fort": 0.6,
   "l": [
    "Mais cette fois, le risque ne reste pas à la banque. Les prêts sont mélangés, découpés, puis revendus.",
    "Beaucoup de ces produits reçoivent la meilleure note possible."
@@ -713,6 +738,7 @@
    ]
   },
   "s": "Illustration schématique : les flux ne représentent pas des montants",
+  "fort": 0.65,
   "l": [
    "Le risque n'a pas disparu. Il s'est dispersé.",
    "Et plus personne ne sait exactement où il se trouve."
@@ -735,6 +761,7 @@
    }
   },
   "s": "Sources : communiqué BNP Paribas ; dépêches du 9 août 2007",
+  "fort": 0.7,
   "l": [
    "Le neuf août deux mille sept, BNP Paribas suspend trois fonds, devenus trop difficiles à évaluer.",
    "Le jour même, la Banque centrale européenne injecte près de quatre-vingt-quinze milliards d'euros."
@@ -758,6 +785,7 @@
    "act": 3
   },
   "s": "Photo : Dominic Alves, CC BY 2.0",
+  "fort": 0.75,
   "l": [
    "Cinq semaines plus tard, en Angleterre, des clients font la queue devant Northern Rock. C'est l'image du début."
   ]
@@ -770,6 +798,8 @@
    "name": "Lehman Brothers"
   },
   "s": "Source : L. Zingales, témoignage, archives FCIC (levier supérieur à 30)",
+  "fort": 0.85,
+  "choc": "1",
   "l": [
    "Et derrière, il y a toujours la dette. La banque Lehman Brothers porte plus de trente dollars d'actifs, pour un seul dollar de fonds propres.",
    "À ce niveau, une baisse d'un peu plus de trois pour cent suffit à tout effacer."
@@ -785,6 +815,9 @@
    "act": 4
   },
   "s": "Source : Federal Reserve History",
+  "pause": 0.4,
+  "fort": 1,
+  "choc": "+",
   "l": [
    "Le quinze septembre deux mille huit, Lehman Brothers fait faillite.",
    "Les banques cessent de se faire confiance. Le crédit se bloque."
@@ -818,6 +851,7 @@
    ]
   },
   "s": "Source : Federal Reserve History, The Great Recession. Patrimoine : environ 69 000 à 55 000 Md$",
+  "fort": 0.9,
   "l": [
    "Les grandes actions américaines perdent cinquante-sept pour cent.",
    "Le chômage atteint dix pour cent.",
@@ -884,6 +918,7 @@
    "c": "green"
   },
   "s": "Source : Réserve fédérale, via FRED (WALCL)",
+  "fort": 0.55,
   "l": [
    "Parce qu'en deux mille huit, la banque centrale agit vite, et massivement.",
    "En quatre mois, son bilan passe d'environ neuf cents milliards de dollars à plus de deux mille deux cents milliards."
@@ -934,6 +969,8 @@
    }
   },
   "s": "Source : Federal Reserve History, Stock Market Crash of 1987",
+  "pause": 0.5,
+  "fort": 0.85,
   "l": [
    "Il existe même une contre-preuve.",
    "Le dix-neuf octobre mille neuf cent quatre-vingt-sept, le Dow Jones perd vingt-deux virgule six pour cent. En un seul jour. C'est pire que n'importe quelle séance de mille neuf cent vingt-neuf."
@@ -960,6 +997,7 @@
    }
   },
   "s": "Sources : R. Shiller ; Federal Reserve History",
+  "fort": 0.4,
   "l": [
    "Et pourtant, pas de récession. Pas de crise bancaire.",
    "Moins de deux ans plus tard, la Bourse américaine a dépassé son ancien sommet."
@@ -975,6 +1013,9 @@
    ],
    "c": "red"
   },
+  "lent": true,
+  "pause": 0.7,
+  "fort": 0.75,
   "l": [
    "Voilà la clé. Une Bourse qui tombe fait des perdants.",
    "Mais quand elle tombe sur une montagne de dettes, elle peut emporter les banques. Et avec elles, toute l'économie."
@@ -1061,6 +1102,9 @@
    "calm": true
   },
   "s": "Hypothèse d'instabilité financière, H. Minsky (interprétation résumée)",
+  "lent": true,
+  "pause": 0.6,
+  "fort": 0.7,
   "l": [
    "Et voici l'acte le plus dangereux. Ce n'est pas la panique.",
    "C'est le calme.",
@@ -1096,6 +1140,7 @@
    }
   },
   "s": "Source : Greenwood, Hanson, Shleifer, Sørensen, Journal of Finance, 2022",
+  "fort": 0.6,
   "l": [
    "Peut-on voir venir une crise ? En partie. Une étude publiée en deux mille vingt-deux a examiné les crises depuis l'après-guerre.",
    "En temps normal, le risque qu'une crise débute dans les trois ans est d'environ sept pour cent.",
@@ -1110,6 +1155,8 @@
     "Un *signal*. Pas une date."
    ]
   },
+  "lent": true,
+  "pause": 0.7,
   "l": [
    "Quarante pour cent, ce n'est pas une certitude. C'est un signal. Pas une date."
   ]
@@ -1136,6 +1183,7 @@
    "dir": "down"
   },
   "s": "Source : FDIC, témoignage de M. Gruenberg, mars 2023",
+  "fort": 0.8,
   "l": [
    "Mars deux mille vingt-trois. En une seule journée, les clients de la Silicon Valley Bank retirent quarante-deux milliards de dollars."
   ]
@@ -1155,6 +1203,7 @@
    "gap": "La même peur"
   },
   "s": "Photo : National Archives, domaine public",
+  "fort": 0.7,
   "l": [
    "En mille neuf cent trente et un, il fallait faire la queue. Aujourd'hui, un téléphone suffit. Les paniques bancaires n'ont pas disparu. Elles ont changé de vitesse."
   ]
@@ -1228,6 +1277,8 @@
     "Aucun ne donne *une date*."
    ]
   },
+  "lent": true,
+  "pause": 0.5,
   "l": [
    "Les prix sont donc élevés. Mais ces ménages sont moins étranglés qu'avant deux mille huit.",
    "Aucun de ces chiffres ne donne une date. Et le prochain risque peut très bien venir d'ailleurs."
@@ -1269,6 +1320,10 @@
     0
    ]
   },
+  "lent": true,
+  "pause": 0.9,
+  "fort": 0.7,
+  "chap": "La prochaine crise",
   "l": [
    "Les crises financières ne naissent pas de la peur. Elles naissent de la confiance, quand elle se met à emprunter.",
    "La prochaine aura un autre visage, une autre technologie, un autre vocabulaire. Mais elle commencera sans doute de la même façon. Par une bonne nouvelle."
@@ -1281,6 +1336,7 @@
    "next": "Comment une banque centrale crée-t-elle de l'argent ?"
   },
   "hold": 10,
+  "fort": 0.6,
   "l": [
    "Pour apprendre à reconnaître ces signaux, abonnez-vous à Capital Insight. Dans le prochain documentaire, nous ouvrirons une boîte noire : comment une banque centrale crée-t-elle de l'argent ?"
   ]

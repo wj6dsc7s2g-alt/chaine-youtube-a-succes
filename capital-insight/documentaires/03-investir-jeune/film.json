@@ -1,0 +1,736 @@
+[
+ {
+  "id": "h1",
+  "t": "Deux",
+  "p": {
+   "title": "100 € par mois, jusqu’à 60 ans",
+   "unit": "Simulation à 5 % par an constants, avant frais, impôts et inflation"
+  },
+  "s": "Calcul : Capital Insight. Hypothèse théorique, un rendement constant n'existe pas",
+  "chap": "Dix ans d’avance",
+  "fort": 0.55,
+  "l": [
+   "Deux personnes mettent cent euros de côté, chaque mois. Même somme, même rendement. L'une commence à vingt ans. L'autre, à trente.",
+   "À soixante ans, la première a versé douze mille euros de plus. Mais elle possède près de soixante-dix mille euros de plus."
+  ]
+ },
+ {
+  "id": "h2",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Ce n'est pas de la *magie*.",
+    "Ni une *promesse*."
+   ]
+  },
+  "lent": true,
+  "fort": 0.75,
+  "l": [
+   "Ce n'est pas de la magie. Et ce n'est pas une promesse. Car en chemin, la Bourse peut perdre la moitié de sa valeur. C'est déjà arrivé, plusieurs fois."
+  ]
+ },
+ {
+  "id": "h3",
+  "t": "Stat",
+  "p": {
+   "label": "Années de Bourse passées au crible",
+   "to": 155,
+   "sub": "actions américaines, 1871 – 2026",
+   "beat": 0
+  },
+  "s": "Données : R. Shiller",
+  "fort": 0.8,
+  "l": [
+   "Alors, qu'est-ce que le temps change vraiment ? Nous avons refait le calcul, sur plus de cent cinquante ans de Bourse.",
+   "Et la réponse n'est pas tout à fait celle que promettent les vidéos de vos réseaux sociaux."
+  ]
+ },
+ {
+  "id": "logo",
+  "t": "Intro",
+  "p": {},
+  "hold": 3.6,
+  "l": []
+ },
+ {
+  "id": "p1",
+  "t": "Bars",
+  "p": {
+   "title": "Investir en actions tente les Français",
+   "unit": "Part des Français qui envisagent d’investir en actions dans les douze mois",
+   "items": [
+    {
+     "l": "Avant 2023",
+     "v": 20,
+     "pre": "≈ ",
+     "b": 0
+    },
+    {
+     "l": "2026",
+     "v": 34,
+     "hl": true,
+     "b": 0
+    }
+   ],
+   "suffix": " %"
+  },
+  "s": "Source : AMF, baromètre 2026, publié le 8 décembre 2026",
+  "chap": "Avant de commencer",
+  "l": [
+   "Le sujet passionne. Dans le baromètre deux mille vingt-six de l'Autorité des marchés financiers, trente-quatre pour cent des Français envisagent d'investir en actions dans l'année. Avant deux mille vingt-trois, c'était environ un sur cinq."
+  ]
+ },
+ {
+  "id": "p2",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Ce film *explique*.",
+    "Il ne *conseille* pas."
+   ]
+  },
+  "l": [
+   "Ce film ne vous dira pas quoi acheter. Il va vous donner de quoi comprendre, et de quoi vous méfier."
+  ]
+ },
+ {
+  "id": "c0",
+  "t": "Chapter",
+  "p": {
+   "n": "1",
+   "title": "L’argent qui dort",
+   "sub": "Pourquoi ne rien faire a aussi un prix"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "c1",
+  "t": "Line",
+  "p": {
+   "title": "Les prix en France",
+   "unit": "Indice harmonisé des prix à la consommation, novembre 2016 = 100",
+   "zero": false,
+   "series": [
+    {
+     "d": "hfr",
+     "c": "amber"
+    }
+   ],
+   "tag": {
+    "beat": 0,
+    "t": "+27,5 % en dix ans"
+   }
+  },
+  "s": "Source : Eurostat, via FRED ; calcul : Capital Insight",
+  "l": [
+   "Laisser son argent immobile paraît prudent. Mais autour de lui, les prix bougent. En France, ils ont augmenté de plus de vingt-sept pour cent, en dix ans."
+  ]
+ },
+ {
+  "id": "c2",
+  "t": "Stat",
+  "p": {
+   "label": "Ce que 1 000 € oubliés dans un tiroir peuvent encore acheter",
+   "from": 1000,
+   "to": 784,
+   "suffix": " €",
+   "sub": "novembre 2016 → novembre 2026, en pouvoir d’achat",
+   "dir": "down"
+  },
+  "s": "Calcul : Capital Insight, d'après Eurostat",
+  "l": [
+   "Mille euros oubliés dans un tiroir ? Dix ans plus tard, ils n'achètent plus que l'équivalent de sept cent quatre-vingt-quatre euros. Personne ne vous a rien volé. Et pourtant."
+  ]
+ },
+ {
+  "id": "c3",
+  "t": "Bars",
+  "p": {
+   "title": "Livret A contre hausse des prix",
+   "unit": "France, fin 2026, en % sur un an",
+   "items": [
+    {
+     "l": "Livret A",
+     "v": 1.7,
+     "b": 0
+    },
+    {
+     "l": "Hausse des prix",
+     "v": 3.1,
+     "hl": true,
+     "b": 1
+    }
+   ],
+   "suffix": " %",
+   "dec": 1,
+   "c": "red"
+  },
+  "s": "Sources : Service-public.gouv.fr ; Eurostat, novembre 2026. Prochaine révision du taux : 1er février 2027",
+  "l": [
+   "Fin deux mille vingt-six, le Livret A rapporte un virgule sept pour cent.",
+   "Sur un an, les prix ont augmenté de trois virgule un pour cent. En pouvoir d'achat, l'épargnant recule donc un peu."
+  ]
+ },
+ {
+  "id": "c4",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Le livret a un autre rôle :",
+    "*l'imprévu*."
+   ]
+  },
+  "pause": 0.3,
+  "l": [
+   "Faut-il pour autant vider son livret ? Son rôle est ailleurs. Il est garanti, disponible tout de suite, et sans impôt. C'est l'argent de l'imprévu.",
+   "Une voiture en panne n'attend pas que la Bourse remonte."
+  ]
+ },
+ {
+  "id": "c5",
+  "t": "Compare",
+  "p": {
+   "title": "Investir, concrètement",
+   "a": {
+    "t": "Une obligation",
+    "rows": [
+     "Vous prêtez de l’argent",
+     "Un intérêt fixé à l’avance"
+    ]
+   },
+   "b": {
+    "t": "Une action",
+    "rows": [
+     "Vous possédez un morceau d’entreprise",
+     "Aucun gain garanti"
+    ]
+   }
+  },
+  "s": "Contenu éducatif",
+  "l": [
+   "Et investir, concrètement, c'est quoi ? Une obligation, c'est un prêt. Vous prêtez à un État ou à une entreprise, contre un intérêt.",
+   "Une action, c'est une part d'entreprise. Si elle prospère, vous en profitez. Si elle échoue, vous pouvez tout perdre. C'est ce risque qui explique son rendement, plus élevé dans le passé."
+  ]
+ },
+ {
+  "id": "d0",
+  "t": "Chapter",
+  "p": {
+   "n": "2",
+   "title": "Le temps au microscope",
+   "sub": "Ce que disent 155 ans de données"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "d1",
+  "t": "Stat",
+  "p": {
+   "label": "Périodes d’un an testées",
+   "to": 1857,
+   "sub": "une pour chaque mois de départ, depuis 1871"
+  },
+  "s": "Calcul : Capital Insight, données R. Shiller, 1871 – 2026. Actions américaines, dividendes réinvestis, après inflation, avant frais et impôts",
+  "l": [
+   "On répète souvent que le temps protège l'investisseur. Nous avons voulu vérifier. Nous avons pris la Bourse américaine depuis mille huit cent soixante et onze, mois après mois, dividendes réinvestis, inflation retirée."
+  ]
+ },
+ {
+  "id": "d2",
+  "t": "Bars",
+  "p": {
+   "title": "Combien de fois perd-on du pouvoir d’achat ?",
+   "unit": "Part des périodes perdantes selon la durée de détention",
+   "items": [
+    {
+     "l": "1 an",
+     "v": 30.4,
+     "b": 0,
+     "hl": true
+    },
+    {
+     "l": "10 ans",
+     "v": 11.0,
+     "b": 1
+    },
+    {
+     "l": "20 ans",
+     "v": 0.1,
+     "b": 2
+    }
+   ],
+   "suffix": " %",
+   "dec": 1,
+   "c": "red",
+   "max": 38
+  },
+  "s": "Calcul : Capital Insight, données R. Shiller, 1871 – 2026. Actions américaines, dividendes réinvestis, après inflation, avant frais et impôts",
+  "l": [
+   "Sur un an, le résultat est rude. Près d'une fois sur trois, l'investisseur a perdu du pouvoir d'achat.",
+   "Sur dix ans, c'est encore une fois sur neuf.",
+   "Sur vingt ans, presque jamais."
+  ]
+ },
+ {
+  "id": "d3",
+  "t": "Plages",
+  "p": {
+   "title": "Le temps resserre les résultats",
+   "unit": "Du pire au meilleur, rendement réel par an",
+   "items": [
+    {
+     "l": "1 an",
+     "a": -58.1,
+     "z": 151.3
+    },
+    {
+     "l": "10 ans",
+     "a": -5.9,
+     "z": 20.0
+    },
+    {
+     "l": "20 ans",
+     "a": -0.2,
+     "z": 13.6
+    }
+   ]
+  },
+  "s": "Calcul : Capital Insight, données R. Shiller, 1871 – 2026. Actions américaines, dividendes réinvestis, après inflation, avant frais et impôts",
+  "fort": 0.6,
+  "l": [
+   "Et voici ce que l'on montre rarement. Le temps ne supprime pas les chutes. Il resserre les résultats. Sur un an, du pire au meilleur : moins cinquante-huit, à plus cent cinquante et un pour cent.",
+   "Sur vingt ans : entre un peu moins de zéro, et presque quatorze pour cent par an."
+  ]
+ },
+ {
+  "id": "d4",
+  "t": "Line",
+  "p": {
+   "title": "Treize ans pour revenir au point de départ",
+   "unit": "Bourse américaine, dividendes réinvestis, après inflation, août 2000 = 100",
+   "series": [
+    {
+     "d": "reel",
+     "from": "2000-08",
+     "to": "2013-05",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "2009-03",
+    "2013-05"
+   ],
+   "marks": [
+    {
+     "x": "2009-03",
+     "l": "Mars 2009 : −52 %",
+     "below": true,
+     "dx": 28
+    }
+   ]
+  },
+  "s": "Calcul : Capital Insight, données R. Shiller, 1871 – 2026. Actions américaines, dividendes réinvestis, après inflation, avant frais et impôts",
+  "fort": 0.7,
+  "l": [
+   "Vingt ans, c'est long. Celui qui a tout placé à l'été deux mille a vu fondre la moitié de son pouvoir d'achat.",
+   "Il a attendu près de treize ans pour revenir à son point de départ. Dividendes compris."
+  ]
+ },
+ {
+  "id": "d5",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Le *passé*. L'*Amérique*.",
+    "Avant *frais* et *impôts*."
+   ]
+  },
+  "lent": true,
+  "l": [
+   "Alors, lisons les petites lignes, y compris les nôtres. Ce calcul décrit le passé. Il porte sur les États-Unis, l'un des marchés qui ont le mieux réussi. Et il ignore les frais et les impôts.",
+   "Rien ne garantit que les vingt prochaines années ressembleront aux précédentes."
+  ]
+ },
+ {
+  "id": "d6",
+  "t": "Wealth",
+  "p": {
+   "title": "Quand les gains produisent des gains",
+   "unit": "100 € par mois pendant 40 ans, 5 % par an constants, avant frais et impôts",
+   "suffix": " €",
+   "items": [
+    {
+     "l": "Total versé",
+     "v": 48000
+    },
+    {
+     "l": "Gains théoriques",
+     "v": 104602,
+     "hl": true
+    }
+   ]
+  },
+  "s": "Calcul théorique : Capital Insight",
+  "l": [
+   "Pourquoi le temps compte-t-il autant ? Parce que les gains, une fois réinvestis, produisent à leur tour des gains. Sur quarante ans, dans notre exemple, quarante-huit mille euros versés génèrent plus de cent mille euros de gains.",
+   "C'est ce qu'on appelle les intérêts composés."
+  ]
+ },
+ {
+  "id": "d7",
+  "t": "Stat",
+  "p": {
+   "label": "Les 152 600 € de l’exemple, en pouvoir d’achat d’aujourd’hui",
+   "from": 152600,
+   "to": 69100,
+   "suffix": " €",
+   "sub": "avec une inflation de 2 % par an pendant 40 ans",
+   "dir": "down"
+  },
+  "s": "Calcul théorique : Capital Insight",
+  "fort": 0.6,
+  "l": [
+   "Mais voici ce que les simulateurs oublient souvent de dire. Avec deux pour cent d'inflation par an, les cent cinquante-deux mille euros de notre exemple n'achèteraient, dans quarante ans, que l'équivalent de soixante-neuf mille euros d'aujourd'hui. Toujours plus que la mise. Beaucoup moins que le rêve."
+  ]
+ },
+ {
+  "id": "e0",
+  "t": "Chapter",
+  "p": {
+   "n": "3",
+   "title": "Ce que l’on contrôle",
+   "sub": "La diversité, les frais, l’enveloppe"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "e1",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Ni les *marchés*.",
+    "Ni la *date* du prochain krach."
+   ]
+  },
+  "l": [
+   "Personne ne contrôle les marchés. Ni la date du prochain krach. Mais trois choses restent entre vos mains."
+  ]
+ },
+ {
+  "id": "e2",
+  "t": "Nuee",
+  "p": {
+   "title": "Une entreprise, ou un panier ?"
+  },
+  "s": "Illustration : Capital Insight",
+  "l": [
+   "La première, c'est la diversité. Miser sur une seule entreprise, c'est accepter qu'une seule mauvaise nouvelle emporte tout.",
+   "Dans un panier de plusieurs centaines d'entreprises, une faillite devient un accident. Pas une ruine. Mais si tout le marché baisse, le panier baisse aussi."
+  ]
+ },
+ {
+  "id": "e2b",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Suivre l'*indice*,",
+    "plutôt que le battre."
+   ]
+  },
+  "l": [
+   "Certains fonds se contentent de copier un indice. Une liste de centaines d'entreprises, achetée d'un seul coup. On les appelle des fonds indiciels. Beaucoup sont cotés en Bourse, sous le nom d'E T F."
+  ]
+ },
+ {
+  "id": "e3",
+  "t": "Stat",
+  "p": {
+   "label": "Fonds actifs battus par leur indice, sur dix ans",
+   "to": 98,
+   "suffix": " %",
+   "sub": "fonds d’actions mondiales libellés en euros, fin 2025",
+   "beat": 1,
+   "avant": {
+    "t": "Payer un expert pour *choisir* ?",
+    "s": "La réponse des chiffres"
+   }
+  },
+  "s": "Source : S&P Dow Jones Indices, SPIVA Europe, fin 2025",
+  "l": [
+   "Faut-il payer un expert, pour choisir les meilleures ?",
+   "Sur dix ans, environ quatre-vingt-dix-huit pour cent des fonds d'actions mondiales en euros, gérés activement, ont fait moins bien que leur indice de référence."
+  ]
+ },
+ {
+  "id": "e4",
+  "t": "Bars",
+  "p": {
+   "title": "Le prix de deux petits pourcents",
+   "unit": "10 000 € pendant 40 ans, à 5 % par an avant frais, hors impôts et inflation",
+   "items": [
+    {
+     "l": "0,2 % de frais par an",
+     "v": 65231,
+     "b": 1
+    },
+    {
+     "l": "2 % de frais par an",
+     "v": 32620,
+     "b": 2,
+     "hl": true
+    }
+   ],
+   "suffix": " €",
+   "c": "red",
+   "avant": {
+    "t": "Le deuxième levier : *les frais*",
+    "s": "10 000 €, 40 ans, 5 % par an"
+   }
+  },
+  "s": "Calcul théorique : Capital Insight",
+  "l": [
+   "Le deuxième levier, ce sont les frais. Prenons dix mille euros, placés quarante ans, à cinq pour cent par an avant frais.",
+   "Avec zéro virgule deux pour cent de frais chaque année, il reste environ soixante-cinq mille euros.",
+   "Avec deux pour cent, à peine plus de trente-deux mille. La moitié s'est évaporée. Un peu, chaque année."
+  ]
+ },
+ {
+  "id": "e5",
+  "t": "Compare",
+  "p": {
+   "title": "Le plan d’épargne en actions",
+   "a": {
+    "t": "PEA",
+    "rows": [
+     "Résident fiscal français, majeur",
+     "150 000 € de versements",
+     "Actions européennes et fonds éligibles"
+    ]
+   },
+   "b": {
+    "t": "PEA d’un jeune rattaché",
+    "rows": [
+     "Rattaché au foyer de ses parents",
+     "20 000 € de versements",
+     "Devient un PEA classique ensuite"
+    ]
+   }
+  },
+  "s": "Source : Service-public.gouv.fr, fiche F2385. Règles susceptibles d'évoluer",
+  "l": [
+   "Le troisième, c'est l'enveloppe. En France, il existe un plan d'épargne en actions. Un jeune majeur, encore rattaché au foyer fiscal de ses parents, peut aussi en ouvrir un, dans la limite de vingt mille euros.",
+   "Après cinq ans, les gains échappent à l'impôt sur le revenu. Pas aux prélèvements sociaux. Et un retrait trop tôt entraîne, en principe, la fermeture du plan."
+  ]
+ },
+ {
+  "id": "f0",
+  "t": "Chapter",
+  "p": {
+   "n": "4",
+   "title": "Les faux raccourcis",
+   "sub": "Quand la patience paraît trop lente"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "f1",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Le bruit va plus vite",
+    "que les *résultats*."
+   ]
+  },
+  "s": "Source : AMF, L'influence des réseaux sociaux sur l'activité des investisseurs, juillet 2026",
+  "l": [
+   "Le problème de la patience, c'est qu'elle ne fait pas de bonnes vidéos. En juillet deux mille vingt-six, une étude de l'Autorité des marchés financiers observe une surréaction des plus jeunes investisseurs aux messages échangés sur les réseaux sociaux."
+  ]
+ },
+ {
+  "id": "f2",
+  "t": "Trio",
+  "p": {
+   "title": "Forex et CFD : ce que l’AMF a mesuré",
+   "items": [
+    {
+     "to": 14799,
+     "suffix": "",
+     "l": "Particuliers suivis",
+     "s": "de 2009 à 2012",
+     "c": "white"
+    },
+    {
+     "to": 89,
+     "suffix": " %",
+     "l": "Ont perdu de l’argent",
+     "s": "sur quatre ans"
+    },
+    {
+     "to": -10900,
+     "suffix": " €",
+     "l": "Résultat moyen",
+     "s": "par client",
+     "pre": "≈ "
+    }
+   ]
+  },
+  "s": "Source : AMF, lettre de l'Observatoire de l'épargne n° 10, octobre 2014, données 2009 – 2012",
+  "fort": 0.75,
+  "l": [
+   "Premier raccourci : le trading à effet de levier. L'AMF a suivi près de quinze mille particuliers, pendant quatre ans.",
+   "Quatre-vingt-neuf pour cent ont perdu de l'argent.",
+   "En moyenne, près de onze mille euros chacun."
+  ]
+ },
+ {
+  "id": "f3",
+  "t": "Stat",
+  "p": {
+   "label": "Français qui détiennent des crypto-actifs",
+   "to": 12,
+   "suffix": " %",
+   "sub": "enquête menée en 2026",
+   "c": "amber"
+  },
+  "s": "Source : enquête Audirep pour l'AMF, été 2026. Analyse : Capital Insight",
+  "l": [
+   "Deuxième terrain glissant : les cryptoactifs. Douze pour cent des Français en détiennent. Derrière une action, il y a une entreprise et des bénéfices possibles. Derrière beaucoup de cryptoactifs, il n'y a ni bénéfice, ni loyer. Leur prix dépend surtout de ce que le prochain acheteur acceptera de payer."
+  ]
+ },
+ {
+  "id": "f4",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Un gain *sans risque* ?",
+    "C'est *une alerte*."
+   ],
+   "c": "red",
+   "tags": [
+    "10 % par mois",
+    "Capital garanti",
+    "Dernières places"
+   ]
+  },
+  "pause": 0.4,
+  "l": [
+   "Gagnez dix pour cent par mois. Capital garanti. Il ne reste que quelques places.",
+   "Ces trois phrases ont un point commun. Un gain élevé, promis sans risque, ce n'est pas une occasion. C'est une alerte."
+  ]
+ },
+ {
+  "id": "g0",
+  "t": "Chapter",
+  "p": {
+   "n": "5",
+   "title": "Dans le bon ordre",
+   "sub": "Ce qui compte avant le premier euro investi"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "g1",
+  "t": "Flow",
+  "p": {
+   "title": "Un ordre souvent recommandé",
+   "steps": [
+    {
+     "t": "Rembourser",
+     "s": "d’abord les dettes chères"
+    },
+    {
+     "t": "Prévoir",
+     "s": "une réserve pour l’imprévu"
+    },
+    {
+     "t": "Investir",
+     "s": "l’argent dont on peut se passer"
+    },
+    {
+     "t": "Tenir",
+     "s": "même quand ça baisse"
+    }
+   ]
+  },
+  "s": "Principes généraux, à adapter à chaque situation",
+  "l": [
+   "Les guides d'éducation financière décrivent souvent le même ordre. D'abord, rembourser les dettes qui coûtent cher. Puis se constituer une réserve, pour l'imprévu.",
+   "Ensuite seulement, investir l'argent dont on n'aura pas besoin avant longtemps. Et accepter, à l'avance, de le voir baisser."
+  ]
+ },
+ {
+  "id": "g2",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Votre premier capital,",
+    "c'est *vous*."
+   ]
+  },
+  "lent": true,
+  "l": [
+   "Et il y a un placement que les courbes ne montrent pas. À vingt ans, votre plus gros capital n'est pas sur un compte. C'est votre capacité à apprendre, et à gagner votre vie.",
+   "Une compétence qui augmente vos revenus peut peser bien plus lourd que cent euros par mois."
+  ]
+ },
+ {
+  "id": "g3",
+  "t": "Lessons",
+  "p": {
+   "title": "Trois idées à garder",
+   "items": [
+    {
+     "t": "Le temps aide, il ne garantit pas",
+     "s": "Il a resserré les résultats passés, sans supprimer les chutes."
+    },
+    {
+     "t": "Diversité et frais d’abord",
+     "s": "Deux leviers que l’on contrôle, contrairement aux marchés."
+    },
+    {
+     "t": "Pas de raccourci",
+     "s": "Investir seulement ce dont on peut se passer longtemps."
+    }
+   ]
+  },
+  "s": "Contenu éducatif, pas un conseil en investissement. Investir comporte un risque de perte en capital",
+  "l": [
+   "Que faut-il retenir ? Un. Le temps aide. Il ne garantit rien.",
+   "Deux. La diversité et les frais se choisissent. Le prochain krach, non.",
+   "Trois. Il n'y a pas de raccourci. Et on n'investit que ce dont on peut se passer longtemps."
+  ]
+ },
+ {
+  "id": "z1",
+  "t": "Deux",
+  "p": {
+   "title": "Le vrai avantage",
+   "unit": "Simulation à 5 % par an constants, avant frais, impôts et inflation",
+   "fin": true
+  },
+  "chap": "Une chance à la patience",
+  "lent": true,
+  "pause": 0.9,
+  "l": [
+   "À vingt ans, on a rarement beaucoup d'argent. Mais on possède une chose que même les plus riches ne peuvent pas racheter. Des dizaines d'années, devant soi.",
+   "Le temps ne promet rien. Il donne simplement une chance à la patience."
+  ]
+ },
+ {
+  "id": "z2",
+  "t": "Outro",
+  "p": {
+   "next": "Pourquoi tout devient-il plus cher ?",
+   "mention": "Voix off de synthèse. Contenu éducatif, pas un conseil en investissement. Risque de perte en capital."
+  },
+  "hold": 10,
+  "l": [
+   "Pour comprendre l'argent avant de le placer, abonnez-vous à Capital Insight. Dans le prochain documentaire, nous suivrons un voleur discret, qui passe chez tout le monde. L'inflation."
+  ]
+ }
+]

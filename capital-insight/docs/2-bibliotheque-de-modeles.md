@@ -49,3 +49,13 @@ ou une série réelle déjà présente dans `studio/src/data/series.json` : `sp`
 6. Ajoutez le film dans `studio/src/Root.tsx`, sur le modèle du premier.
 
 Le plus simple reste de me demander l'épisode suivant dans cette conversation : je suis cette même méthode.
+
+## Réglages par scène dans `film.json`
+
+`lent` : voix plus posée. `pause` : silence ajouté, en secondes. `fort` : tension de la musique, de 0 à 1. `choc` : impact sonore (numéro de phrase, ou `+`). `chap` : titre du chapitre YouTube, pour l'accroche, la promesse (`p1`) et la conclusion (`z1`).
+
+## Modèles ajoutés avec les films 2 et 3 (`studio/src/monnaie.tsx`)
+
+`Compte`, `Etages`, `Bilan`, `Achat`, `Billet`, `Deux`, `Plages`, `Nuee`. Leurs paramètres se lisent dans les `film.json` des deux films.
+
+Déclarez chaque nouveau film dans `studio/src/Root.tsx` (deux imports, une entrée dans la liste).

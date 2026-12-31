@@ -163,7 +163,7 @@ export const Frise: React.FC<S> = ({ p, b }) => {
 
 /** PATRIMOINES : barres horizontales comparées. */
 export const Horizontales: React.FC<S> = ({ p, b }) => {
-  const t = useT(), max = Math.max(...p.items.map((i: any) => i.v)), n = p.items.length, rh = Math.min(150, 640 / n);
+  const t = useT(), max = Math.max(...p.items.map((i: any) => i.v)), n = p.items.length, rh = n < 3 ? 240 : Math.min(150, 640 / n);
   return <><Titre t={p.title} u={p.unit} />{p.items.map((it: any, i: number) => { const a = b(0) + 0.3 + i * 0.25, k = go(t, a, 1.3); return <div key={i} style={{ position: "absolute", left: M, top: 300 + i * rh }}>
     <Up a={a - 0.1} style={{ position: "absolute", width: 380, top: rh * 0.2, fontFamily: TEXTE, fontWeight: 600, fontSize: 34, color: it.hl ? C.blanc : C.texte2 }}>{it.l}</Up>
     <div style={{ position: "absolute", left: 410, top: 6, height: rh - 44, width: (it.v / max) * 950 * k, background: it.hl ? C.vert : C.acier }} />

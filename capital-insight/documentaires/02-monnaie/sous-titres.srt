@@ -1,0 +1,700 @@
+1
+00:00:00,400 --> 00:00:05,216
+9 mars 2015. Quelque part dans la zone
+euro, une banque centrale achète des
+
+2
+00:00:05,216 --> 00:00:10,226
+obligations d'État. Et elle les paie avec
+un argent qui, une seconde plus tôt,
+
+3
+00:00:10,226 --> 00:00:11,189
+n'existait pas.
+
+4
+00:00:12,289 --> 00:00:16,492
+Pendant un an, les banques centrales
+de la zone euro recommencent.
+
+5
+00:00:16,492 --> 00:00:18,593
+En moyenne, 60 milliards d'euros.
+
+6
+00:00:18,593 --> 00:00:19,357
+Chaque mois.
+
+7
+00:00:20,457 --> 00:00:25,457
+En 2009, un journaliste interroge le
+patron de la banque centrale américaine
+
+8
+00:00:25,457 --> 00:00:27,496
+sur l'argent prêté aux banques.
+
+9
+00:00:27,496 --> 00:00:29,536
+Sa réponse tient en une phrase.
+
+10
+00:00:29,536 --> 00:00:34,536
+Nous utilisons simplement l'ordinateur,
+pour augmenter le montant du compte.
+
+11
+00:00:35,636 --> 00:00:39,950
+Alors, d'où vient cet argent ? Et si
+c'est aussi simple, pourquoi ne pas en
+
+12
+00:00:39,950 --> 00:00:41,445
+créer pour tout le monde ?
+
+13
+00:00:42,445 --> 00:00:44,811
+La réponse commence par une surprise.
+
+14
+00:00:44,811 --> 00:00:49,798
+L'argent qui se trouve sur votre compte
+n'a, le plus souvent, pas été créé par
+
+15
+00:00:49,798 --> 00:00:51,077
+une banque centrale.
+
+16
+00:00:56,277 --> 00:00:59,730
+Pour comprendre, il faut distinguer
+trois formes de monnaie.
+
+17
+00:00:59,730 --> 00:01:01,974
+Les billets, que tout le monde connaît.
+
+18
+00:01:02,474 --> 00:01:06,772
+Les réserves : des comptes que les
+banques possèdent à la banque centrale.
+
+19
+00:01:06,772 --> 00:01:08,166
+Vous n'y avez pas accès.
+
+20
+00:01:08,666 --> 00:01:11,366
+Et les dépôts : l'argent
+de votre compte en banque.
+
+21
+00:01:15,066 --> 00:01:19,913
+En 2014, la Banque d'Angleterre publie
+un article devenu une référence.
+
+22
+00:01:19,913 --> 00:01:24,009
+Il décrit, noir sur blanc, la
+naissance de l'argent moderne.
+
+23
+00:01:25,109 --> 00:01:30,381
+Au Royaume-Uni, 97 % de la monnaie en
+circulation se trouve sous forme de
+
+24
+00:01:30,381 --> 00:01:35,220
+dépôts bancaires. Les billets et
+les pièces ne pèsent presque rien.
+
+25
+00:01:36,320 --> 00:01:39,985
+On imagine souvent que la banque
+prête l'argent déposé par les autres
+
+26
+00:01:39,985 --> 00:01:40,569
+épargnants.
+
+27
+00:01:41,469 --> 00:01:43,329
+L'article explique que c'est l'inverse.
+
+28
+00:01:43,329 --> 00:01:44,854
+C'est le prêt qui crée le dépôt.
+
+29
+00:01:46,354 --> 00:01:51,141
+Prenons un exemple. Vous empruntez 10
+000 euros, pour acheter une voiture.
+
+30
+00:01:51,641 --> 00:01:55,210
+D'un côté de son bilan, la banque
+inscrit ce que vous lui devez.
+
+31
+00:01:55,210 --> 00:01:55,935
+10 000 euros.
+
+32
+00:01:56,435 --> 00:01:59,168
+De l'autre côté, elle
+crédite votre compte.
+
+33
+00:01:59,168 --> 00:02:01,583
+10 000 euros. Personne n'a été débité.
+
+34
+00:02:01,583 --> 00:02:03,554
+Cette somme vient d'apparaître.
+
+35
+00:02:04,654 --> 00:02:07,550
+Des économistes ont donné
+un nom à cet argent :
+
+36
+00:02:07,550 --> 00:02:12,295
+la monnaie de stylo-plume. Elle naissait
+d'un trait, au moment où le banquier
+
+37
+00:02:12,295 --> 00:02:13,281
+signait le prêt.
+
+38
+00:02:14,381 --> 00:02:16,715
+Et quand vous remboursez,
+l'inverse se produit.
+
+39
+00:02:17,215 --> 00:02:21,126
+La dette s'efface. Et la monnaie
+créée ce jour-là disparaît avec elle.
+
+40
+00:02:22,226 --> 00:02:25,013
+Une banque peut-elle
+alors créer sans limite ?
+
+41
+00:02:25,013 --> 00:02:29,677
+Non. Elle doit rester rentable, trouver
+des emprunteurs solides, et respecter
+
+42
+00:02:29,677 --> 00:02:30,889
+des règles strictes.
+
+43
+00:02:31,389 --> 00:02:35,614
+Et surtout, quand votre argent part
+vers une autre banque, elle doit régler
+
+44
+00:02:35,614 --> 00:02:38,995
+cette banque. Avec une monnaie
+que, elle, ne peut pas créer.
+
+45
+00:02:42,695 --> 00:02:44,752
+Cette monnaie, ce sont les réserves.
+
+46
+00:02:44,752 --> 00:02:49,265
+Quand vous payez quelqu'un qui a un compte
+ailleurs, votre banque lui transfère
+
+47
+00:02:49,265 --> 00:02:49,779
+un dépôt.
+
+48
+00:02:50,279 --> 00:02:54,243
+Et derrière, les deux banques règlent
+leurs comptes, à la banque centrale.
+
+49
+00:02:55,343 --> 00:02:57,999
+Ces réserves circulent
+uniquement entre banques.
+
+50
+00:02:57,999 --> 00:03:00,103
+Aucune banque ne peut vous les prêter.
+
+51
+00:03:00,903 --> 00:03:03,689
+C'est l'un des plus grands
+malentendus de la finance.
+
+52
+00:03:03,689 --> 00:03:06,003
+Et il va nous servir,
+dans quelques minutes.
+
+53
+00:03:07,403 --> 00:03:10,390
+La banque centrale crée aussi les billets.
+
+54
+00:03:10,390 --> 00:03:14,870
+Fin 2025, il en circulait pour
+plus de 1 600 milliards d'euros.
+
+55
+00:03:14,870 --> 00:03:18,852
+Même à l'heure du téléphone,
+ce montant augmente encore.
+
+56
+00:03:19,952 --> 00:03:23,542
+Mais son outil principal n'est
+pas la planche à billets.
+
+57
+00:03:23,542 --> 00:03:28,606
+C'est le prix de l'argent. Pendant des
+années, en zone euro, ce taux a même été
+
+58
+00:03:28,606 --> 00:03:29,119
+négatif.
+
+59
+00:03:29,619 --> 00:03:34,094
+Puis, en à peine plus d'un an,
+il passe de moins 0,5 à 4 %.
+
+60
+00:03:34,594 --> 00:03:38,989
+Fin 2026, il est à 2,75 %.
+
+61
+00:03:40,089 --> 00:03:43,205
+Quand ce taux monte, les
+crédits coûtent plus cher.
+
+62
+00:03:43,205 --> 00:03:47,911
+On emprunte moins. Et comme ce sont les
+prêts qui créent les dépôts, moins de
+
+63
+00:03:47,911 --> 00:03:48,949
+monnaie apparaît.
+
+64
+00:03:50,049 --> 00:03:54,945
+Voilà le premier secret. En temps normal,
+une banque centrale ne décide pas de
+
+65
+00:03:54,945 --> 00:03:57,769
+la quantité d'argent.
+Elle agit sur son prix.
+
+66
+00:04:01,469 --> 00:04:03,927
+2008. La crise financière éclate.
+
+67
+00:04:03,927 --> 00:04:07,503
+Aux États-Unis, les taux
+tombent presque à zéro.
+
+68
+00:04:08,003 --> 00:04:13,080
+Et cela ne suffit pas. On ne peut pas
+baisser beaucoup plus un prix déjà proche
+
+69
+00:04:13,080 --> 00:04:13,594
+de zéro.
+
+70
+00:04:14,694 --> 00:04:20,018
+En quatre mois, le bilan de la Réserve
+fédérale passe d'environ 900 milliards
+
+71
+00:04:20,018 --> 00:04:22,646
+de dollars, à plus de 2 200 milliards.
+
+72
+00:04:22,646 --> 00:04:27,971
+Elle prête, en urgence, à un système
+financier qui ne se fait plus confiance.
+
+73
+00:04:29,071 --> 00:04:32,350
+Les banques centrales sortent
+alors un autre outil :
+
+74
+00:04:32,350 --> 00:04:37,079
+l'achat massif d'obligations. Imaginez
+un fonds de pension, qui possède une
+
+75
+00:04:37,079 --> 00:04:38,214
+obligation d'État.
+
+76
+00:04:38,714 --> 00:04:41,724
+La banque centrale l'achète.
+Elle la range dans son bilan.
+
+77
+00:04:42,224 --> 00:04:44,207
+En face, elle crée de la monnaie.
+
+78
+00:04:44,207 --> 00:04:46,430
+Des réserves pour la banque du fonds.
+
+79
+00:04:46,430 --> 00:04:48,533
+Et un dépôt pour le fonds lui-même.
+
+80
+00:04:49,633 --> 00:04:55,517
+Début 2015, le bilan des banques centrales
+de la zone euro représente environ 2
+
+81
+00:04:55,517 --> 00:04:57,156
+200 milliards d'euros.
+
+82
+00:04:57,656 --> 00:05:01,162
+En juin 2022, il dépasse 8 800 milliards.
+
+83
+00:05:01,162 --> 00:05:05,011
+Quatre fois plus, en un
+peu plus de sept ans.
+
+84
+00:05:06,111 --> 00:05:10,981
+Rien que pour la pandémie, l'enveloppe
+autorisée atteint 1 850 milliards
+
+85
+00:05:10,981 --> 00:05:11,522
+d'euros.
+
+86
+00:05:12,622 --> 00:05:15,225
+En Europe, une règle encadre ces achats.
+
+87
+00:05:15,225 --> 00:05:20,236
+Les traités interdisent à la banque
+centrale de prêter directement à un État.
+
+88
+00:05:20,236 --> 00:05:24,531
+Elle achète donc des obligations
+déjà émises, à des investisseurs.
+
+89
+00:05:25,031 --> 00:05:28,173
+Pour ses défenseurs, cette
+frontière est essentielle.
+
+90
+00:05:28,173 --> 00:05:31,019
+Pour ses critiques, elle
+est devenue bien mince.
+
+91
+00:05:32,119 --> 00:05:35,762
+Mais attention au raccourci.
+Ce n'est pas un cadeau.
+
+92
+00:05:35,762 --> 00:05:38,005
+Le fonds a donné une obligation.
+
+93
+00:05:38,005 --> 00:05:39,336
+Il a reçu un dépôt.
+
+94
+00:05:39,836 --> 00:05:41,917
+Il n'est pas forcément plus riche.
+
+95
+00:05:41,917 --> 00:05:45,896
+Il a surtout de l'argent disponible,
+là où il avait un placement.
+
+96
+00:05:46,996 --> 00:05:48,954
+L'effet recherché est indirect.
+
+97
+00:05:48,954 --> 00:05:52,870
+Le prix des obligations monte.
+Les taux à long terme baissent.
+
+98
+00:05:52,870 --> 00:05:54,892
+Emprunter redevient plus facile.
+
+99
+00:05:55,392 --> 00:06:00,167
+Le revers est très discuté. Ces achats
+soutiennent aussi le prix des actions et
+
+100
+00:06:00,167 --> 00:06:03,612
+de l'immobilier. Donc d'abord
+ceux qui en possèdent déjà.
+
+101
+00:06:07,312 --> 00:06:12,825
+Allemagne, 1923. L'État ne parvient plus
+à financer ses dépenses par l'impôt.
+
+102
+00:06:12,825 --> 00:06:15,546
+La création monétaire prend le relais.
+
+103
+00:06:15,546 --> 00:06:18,912
+Les billets gagnent des
+zéros, mois après mois.
+
+104
+00:06:20,012 --> 00:06:24,584
+Le 20 novembre, un seul dollar
+vaut 4 200 milliards de marks.
+
+105
+00:06:25,684 --> 00:06:29,501
+Une simple miche de pain
+en coûte 233 milliards.
+
+106
+00:06:30,601 --> 00:06:33,451
+Pour en sortir, le pays change de monnaie.
+
+107
+00:06:33,451 --> 00:06:36,911
+Un nouveau mark remplace 1
+000 milliards d'anciens.
+
+108
+00:06:36,911 --> 00:06:39,217
+Des épargnes entières ont disparu.
+
+109
+00:06:39,217 --> 00:06:43,898
+Et la mémoire de cette ruine marquera
+l'Allemagne pour des décennies.
+
+110
+00:06:44,998 --> 00:06:48,747
+Car créer de la monnaie ne crée ni
+pain, ni logements, ni médecins.
+
+111
+00:06:49,647 --> 00:06:53,605
+Si l'argent augmente bien plus vite que
+ce qu'il y a à acheter, ce sont les
+
+112
+00:06:53,605 --> 00:06:55,188
+prix qui finissent par bouger.
+
+113
+00:06:56,688 --> 00:07:00,594
+Pourtant, après 2015, des
+milliers de milliards sont créés.
+
+114
+00:07:00,594 --> 00:07:03,705
+Et pendant des années,
+l'inflation reste basse.
+
+115
+00:07:03,705 --> 00:07:04,367
+Pourquoi ?
+
+116
+00:07:04,867 --> 00:07:08,849
+En partie parce que beaucoup de cette
+monnaie est restée sous forme de
+
+117
+00:07:08,849 --> 00:07:13,002
+réserves, entre les banques. Elle n'a
+pas fait la queue à la boulangerie.
+
+118
+00:07:14,102 --> 00:07:19,013
+Puis tout change. En octobre
+2022, l'inflation atteint 10,6 %.
+
+119
+00:07:19,013 --> 00:07:24,875
+Un choc sur l'énergie, des pénuries,
+et une demande soutenue se combinent.
+
+120
+00:07:25,375 --> 00:07:29,005
+La part exacte de la création
+monétaire reste débattue.
+
+121
+00:07:29,005 --> 00:07:33,956
+La réponse, elle, est nette : les taux
+remontent, et les achats s'arrêtent.
+
+122
+00:07:35,056 --> 00:07:40,169
+Reste la question du début. Pourquoi
+ne pas en créer pour tout le monde ?
+
+123
+00:07:40,169 --> 00:07:45,493
+L'idée existe. En 1969, l'économiste
+Milton Friedman imagine un hélicoptère,
+
+124
+00:07:45,493 --> 00:07:48,014
+qui lâche des billets sur une ville.
+
+125
+00:07:49,114 --> 00:07:53,206
+Techniquement, c'est possible. Ses
+partisans y voient un moyen direct de
+
+126
+00:07:53,206 --> 00:07:54,399
+soutenir les ménages.
+
+127
+00:07:54,899 --> 00:07:57,307
+Ses adversaires répondent deux choses.
+
+128
+00:07:57,307 --> 00:07:59,777
+Les prix pourraient absorber le cadeau.
+
+129
+00:07:59,777 --> 00:08:04,401
+Et décider qui reçoit de l'argent,
+c'est le rôle d'élus, pas d'une banque
+
+130
+00:08:04,401 --> 00:08:07,125
+centrale. La BCE, elle,
+ne l'a jamais fait.
+
+131
+00:08:10,825 --> 00:08:15,191
+Fin 2026, ce bilan est redescendu
+sous 6 000 milliards d'euros.
+
+132
+00:08:15,191 --> 00:08:20,458
+Quand une obligation arrive à échéance
+et n'est pas remplacée, la monnaie de
+
+133
+00:08:20,458 --> 00:08:23,091
+banque centrale disparaît, en silence.
+
+134
+00:08:24,191 --> 00:08:27,595
+Une banque centrale peut
+même perdre de l'argent.
+
+135
+00:08:27,595 --> 00:08:31,000
+Près de 8 milliards d'euros
+pour la BCE, en 2024.
+
+136
+00:08:31,000 --> 00:08:33,223
+Et elle continue de fonctionner.
+
+137
+00:08:33,723 --> 00:08:35,709
+Sa vraie limite n'est pas la caisse.
+
+138
+00:08:35,709 --> 00:08:36,758
+C'est la confiance.
+
+139
+00:08:37,858 --> 00:08:42,079
+Que faut-il retenir ? Un. L'essentiel
+de l'argent naît dans les banques, au
+
+140
+00:08:42,079 --> 00:08:43,430
+moment où elles prêtent.
+
+141
+00:08:43,930 --> 00:08:47,820
+Deux. La banque centrale pilote
+surtout le prix de cet argent.
+
+142
+00:08:47,820 --> 00:08:51,962
+Votre crédit, votre épargne, et
+parfois votre emploi en dépendent.
+
+143
+00:08:52,462 --> 00:08:54,895
+Trois. Créer de la monnaie est facile.
+
+144
+00:08:54,895 --> 00:08:57,263
+Créer de la richesse, beaucoup moins.
+
+145
+00:08:58,363 --> 00:09:03,250
+Au fond, un billet, un virement, un
+chiffre sur un écran, sont des promesses.
+
+146
+00:09:03,250 --> 00:09:06,868
+Elles valent ce que vaut la
+confiance qu'on leur accorde.
+
+147
+00:09:08,268 --> 00:09:12,739
+Le vrai pouvoir d'une banque centrale
+n'est pas de taper un nombre sur un
+
+148
+00:09:12,739 --> 00:09:16,903
+clavier. C'est que tout le monde y
+croie encore, le lendemain matin.
+
+149
+00:09:18,903 --> 00:09:23,629
+Pour continuer à ouvrir ces boîtes
+noires, abonnez-vous à Capital Insight.
+
+150
+00:09:23,629 --> 00:09:25,608
+Dans le prochain documentaire :
+
+151
+00:09:25,608 --> 00:09:28,865
+investir à 20 ans. Ce que
+le temps change vraiment.
+
+152
+00:09:28,865 --> 00:09:30,526
+Et ce qu'il ne change pas.

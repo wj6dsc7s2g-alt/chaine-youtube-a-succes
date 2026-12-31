@@ -5,7 +5,6 @@ from scipy.signal import resample_poly, butter, sosfilt, sosfiltfilt, fftconvolv
 D, W, P = sys.argv[1:4]; SR = 48000; rng = np.random.default_rng(7)
 film = json.load(open(f'{D}/film.json', encoding='utf8'))
 LEAD, GAP, TAIL = json.loads(sys.argv[4]) if len(sys.argv) > 4 else (.4, .5, .7)   # 4e argument facultatif : [avant, entre, après] en secondes
-PAUSE = {'h3': .5, 'h5': .6, 'p1': .5, 'f3': .6, 'f5': .7, 'c7': .5, 'e7': .7, 'g6': .5, 'e5': .5, 'z1': .9, 'd8': .4}   # respirations dramatiques
 def bp(x, lo, hi, o=2): return sosfilt(butter(o, [lo, hi], 'bandpass', fs=SR, output='sos'), x)
 def lp(x, f, o=2): return sosfilt(butter(o, f, 'lowpass', fs=SR, output='sos'), x)
 def coupe(a):
@@ -16,8 +15,8 @@ for s in film:
     for j, x in enumerate(s['l']):
         f = glob.glob(f"{W}/{s['id']}_{j}_{hashlib.md5(x.encode()).hexdigest()[:6]}.wav")[0]
         a, sr = sf.read(f, dtype='float32'); a = coupe(resample_poly(a, SR // 100, sr // 100).astype("float32") if sr != SR else a)
-        beats.append(round(t - st, 3)); clips.append((t, a)); subs.append((t, t + len(a) / SR, x)); t += len(a) / SR + (GAP + PAUSE.get(s['id'], 0) if j < len(s['l']) - 1 else 0)
-    t += s.get('hold', TAIL + PAUSE.get(s['id'], 0)); scenes.append({'id': s['id'], 'start': round(st, 3), 'dur': round(t - st, 3), 'beats': beats})
+        beats.append(round(t - st, 3)); clips.append((t, a)); subs.append((t, t + len(a) / SR, x)); t += len(a) / SR + (GAP + s.get('pause', 0) if j < len(s['l']) - 1 else 0)
+    t += s.get('hold', TAIL + s.get('pause', 0)); scenes.append({'id': s['id'], 'start': round(st, 3), 'dur': round(t - st, 3), 'beats': beats})
 T = t; N = int((T + .05) * SR); at = {s['id']: s for s in scenes}
 # --- voix : passe-haut, présence, compression douce
 v = np.zeros(N, 'float32')
@@ -28,7 +27,7 @@ present = np.clip(lp((np.sqrt(np.maximum(lp(v ** 2, 8, 1), 0)) > .02).astype(flo
 # --- musique : nappe en ré mineur, note grave, piano espacé, pouls selon la tension
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 TENS = {'h': .55, 'p': .35, 'c': .45, 'd': .5, 'e': .4, 'f': .35, 'g': .35, 'z': .45, 'l': .8, 's': .72}
-FORT = {'h1': .5, 'h3': .75, 'h5': .8, 'c4': .9, 'c4a': .75, 'c5': .95, 'c6': .7, 'c8': .8, 'c9': .85, 'c10': .8, 'c11': .55, 'd5': .6, 'd6': .65, 'd7': .85, 'd8': 1, 'd9': .9, 'e2': .55, 'f3': .7, 'f4': .6, 'g1': .8, 'e5': .85, 'e6': .4, 'e7': .75, 'd6b': .7, 'd6c': .75, 'c3b': .6, 'g2': .7, 'z1': .7, 'z2': .6}
+FORT = {s['id']: s['fort'] for s in film if 'fort' in s}   # réglages par scène dans film.json : lent, pause, fort, choc, chap
 tg = np.arange(N) / SR; ten = np.zeros(N)
 for s in scenes: ten[int(s['start'] * SR):int((s['start'] + s['dur']) * SR) + 1] = FORT.get(s['id'], TENS[s['id'][0]])
 ten = sosfiltfilt(butter(1, .25, 'lowpass', fs=SR, output='sos'), ten[::1]) if N < 1e6 else np.interp(tg, tg[::4800], np.convolve(np.pad(ten[::4800], 15, 'edge'), np.ones(31) / 31, 'valid'))
@@ -66,8 +65,8 @@ for s in scenes:
     if f['t'] in ('Chapter', 'Intro'): pose(montee(), z - 2.3, .10); pose(souffle(1.2), z - .5, .16); pose(impact(), z + .1, .34)
     elif f['t'] in ('Photo', 'Split', 'Crisis'): pose(souffle(.9), z - .35, .075); pose(impact(.6), z, .20)
     elif f['t'] != 'Outro': pose(souffle(.7), z - .25, .04, rng.uniform(-.4, .4))
-    if s['id'] in ('c4', 'd8', 'c9', 'd7'): pose(impact(), z + (s['beats'][0 if s['id'] == 'c4' else 1] if s['id'] in ('c4', 'd7') else .9), .36)
-    if s['id'] == 'd8': pose(montee(2), z - 1.9, .12)
+    if 'choc' in f: pose(impact(), z + (.9 if f['choc'] == '+' else s['beats'][int(f['choc'])]), .36)
+    if f['t'] == 'Crisis': pose(montee(2), z - 1.9, .12)
     for n, b in enumerate(s['beats']):
         if f['t'] in ('Trio', 'Lessons', 'Timeline', 'Stat', 'Bars'): pose(impact(.35)[:SR], z + b + .15, .16)
 w = np.arange(int(2.6 * SR)) / SR; ir = np.stack([rng.normal(size=len(w)) * np.exp(-w * 2.6) for _ in (0, 1)], 1); ir = sosfilt(butter(1, [180, 4200], 'bandpass', fs=SR, output='sos'), ir, axis=0); ir /= np.sqrt((ir ** 2).sum(0))

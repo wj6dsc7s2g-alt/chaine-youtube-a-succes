@@ -1,0 +1,614 @@
+1
+00:00:00,400 --> 00:00:03,660
+Deux personnes mettent 100
+euros de côté, chaque mois.
+
+2
+00:00:03,660 --> 00:00:06,799
+Même somme, même rendement.
+L'une commence à 20 ans.
+
+3
+00:00:06,799 --> 00:00:07,886
+L'autre, à trente.
+
+4
+00:00:08,386 --> 00:00:12,545
+À soixante ans, la première a
+versé 12 000 euros de plus.
+
+5
+00:00:12,545 --> 00:00:15,975
+Mais elle possède près
+de 70 000 euros de plus.
+
+6
+00:00:17,075 --> 00:00:20,789
+Ce n'est pas de la magie. Et
+ce n'est pas une promesse.
+
+7
+00:00:20,789 --> 00:00:24,842
+Car en chemin, la Bourse peut
+perdre la moitié de sa valeur.
+
+8
+00:00:24,842 --> 00:00:27,138
+C'est déjà arrivé, plusieurs fois.
+
+9
+00:00:28,238 --> 00:00:31,087
+Alors, qu'est-ce que le
+temps change vraiment ?
+
+10
+00:00:31,087 --> 00:00:34,663
+Nous avons refait le calcul,
+sur plus de 150 ans de Bourse.
+
+11
+00:00:35,163 --> 00:00:39,245
+Et la réponse n'est pas tout à fait
+celle que promettent les vidéos de vos
+
+12
+00:00:39,245 --> 00:00:40,128
+réseaux sociaux.
+
+13
+00:00:44,828 --> 00:00:50,255
+Le sujet passionne. Dans le baromètre
+2026 de l'Autorité des marchés
+
+14
+00:00:50,255 --> 00:00:56,322
+financiers, 34 % des Français envisagent
+d'investir en actions dans l'année.
+
+15
+00:00:56,322 --> 00:00:59,515
+Avant 2023, c'était environ un sur cinq.
+
+16
+00:01:00,615 --> 00:01:02,830
+Ce film ne vous dira pas quoi acheter.
+
+17
+00:01:02,830 --> 00:01:06,387
+Il va vous donner de quoi
+comprendre, et de quoi vous méfier.
+
+18
+00:01:10,087 --> 00:01:13,114
+Laisser son argent
+immobile paraît prudent.
+
+19
+00:01:13,114 --> 00:01:15,719
+Mais autour de lui, les prix bougent.
+
+20
+00:01:15,719 --> 00:01:19,662
+En France, ils ont augmenté
+de plus de 27 %, en dix ans.
+
+21
+00:01:20,762 --> 00:01:23,350
+1 000 euros oubliés dans un tiroir ?
+
+22
+00:01:23,350 --> 00:01:28,310
+Dix ans plus tard, ils n'achètent
+plus que l'équivalent de 784 euros.
+
+23
+00:01:28,310 --> 00:01:31,329
+Personne ne vous a rien volé. Et pourtant.
+
+24
+00:01:32,429 --> 00:01:36,898
+Fin 2026, le Livret A rapporte 1,7 %.
+
+25
+00:01:37,398 --> 00:01:40,407
+Sur un an, les prix ont augmenté de 3,1 %.
+
+26
+00:01:40,407 --> 00:01:44,062
+En pouvoir d'achat, l'épargnant
+recule donc un peu.
+
+27
+00:01:45,162 --> 00:01:47,504
+Faut-il pour autant vider son livret ?
+
+28
+00:01:47,504 --> 00:01:52,375
+Son rôle est ailleurs. Il est garanti,
+disponible tout de suite, et sans impôt.
+
+29
+00:01:52,375 --> 00:01:54,101
+C'est l'argent de l'imprévu.
+
+30
+00:01:54,901 --> 00:01:57,507
+Une voiture en panne n'attend
+pas que la Bourse remonte.
+
+31
+00:01:58,907 --> 00:02:01,181
+Et investir, concrètement, c'est quoi ?
+
+32
+00:02:01,181 --> 00:02:05,437
+Une obligation, c'est un prêt. Vous
+prêtez à un État ou à une entreprise,
+
+33
+00:02:05,437 --> 00:02:06,486
+contre un intérêt.
+
+34
+00:02:06,986 --> 00:02:09,489
+Une action, c'est une part d'entreprise.
+
+35
+00:02:09,489 --> 00:02:11,679
+Si elle prospère, vous en profitez.
+
+36
+00:02:11,679 --> 00:02:14,181
+Si elle échoue, vous pouvez tout perdre.
+
+37
+00:02:14,181 --> 00:02:18,498
+C'est ce risque qui explique son
+rendement, plus élevé dans le passé.
+
+38
+00:02:22,198 --> 00:02:26,296
+On répète souvent que le
+temps protège l'investisseur.
+
+39
+00:02:26,296 --> 00:02:32,062
+Nous avons voulu vérifier. Nous avons
+pris la Bourse américaine depuis 1871,
+
+40
+00:02:32,062 --> 00:02:36,464
+mois après mois, dividendes
+réinvestis, inflation retirée.
+
+41
+00:02:37,564 --> 00:02:39,444
+Sur un an, le résultat est rude.
+
+42
+00:02:39,444 --> 00:02:43,500
+Près d'une fois sur trois, l'investisseur
+a perdu du pouvoir d'achat.
+
+43
+00:02:44,000 --> 00:02:46,211
+Sur dix ans, c'est encore
+une fois sur neuf.
+
+44
+00:02:46,711 --> 00:02:48,137
+Sur 20 ans, presque jamais.
+
+45
+00:02:49,237 --> 00:02:52,001
+Et voici ce que l'on montre rarement.
+
+46
+00:02:52,001 --> 00:02:54,691
+Le temps ne supprime pas les chutes.
+
+47
+00:02:54,691 --> 00:02:59,099
+Il resserre les résultats. Sur
+un an, du pire au meilleur :
+
+48
+00:02:59,099 --> 00:03:01,713
+moins cinquante-huit, à plus 151 %.
+
+49
+00:03:02,213 --> 00:03:06,889
+Sur 20 ans : entre un peu moins
+de zéro, et presque 14 % par an.
+
+50
+00:03:07,989 --> 00:03:12,782
+20 ans, c'est long. Celui qui a tout
+placé à l'été 2000 a vu fondre la moitié
+
+51
+00:03:12,782 --> 00:03:14,214
+de son pouvoir d'achat.
+
+52
+00:03:14,714 --> 00:03:18,551
+Il a attendu près de treize ans
+pour revenir à son point de départ.
+
+53
+00:03:18,551 --> 00:03:19,639
+Dividendes compris.
+
+54
+00:03:20,739 --> 00:03:24,632
+Alors, lisons les petites
+lignes, y compris les nôtres.
+
+55
+00:03:24,632 --> 00:03:30,010
+Ce calcul décrit le passé. Il porte sur
+les États-Unis, l'un des marchés qui
+
+56
+00:03:30,010 --> 00:03:34,115
+ont le mieux réussi. Et il
+ignore les frais et les impôts.
+
+57
+00:03:34,615 --> 00:03:39,523
+Rien ne garantit que les vingt prochaines
+années ressembleront aux précédentes.
+
+58
+00:03:40,623 --> 00:03:43,219
+Pourquoi le temps compte-t-il autant ?
+
+59
+00:03:43,219 --> 00:03:48,342
+Parce que les gains, une fois réinvestis,
+produisent à leur tour des gains.
+
+60
+00:03:48,342 --> 00:03:53,670
+Sur quarante ans, dans notre exemple, 48
+000 euros versés génèrent plus de 100
+
+61
+00:03:53,670 --> 00:03:54,968
+000 euros de gains.
+
+62
+00:03:55,468 --> 00:03:57,343
+C'est ce qu'on appelle
+les intérêts composés.
+
+63
+00:03:58,443 --> 00:04:02,590
+Mais voici ce que les simulateurs
+oublient souvent de dire.
+
+64
+00:04:02,590 --> 00:04:08,143
+Avec 2 % d'inflation par an, les 152 000
+euros de notre exemple n'achèteraient,
+
+65
+00:04:08,143 --> 00:04:12,782
+dans quarante ans, que l'équivalent
+de 69 000 euros d'aujourd'hui.
+
+66
+00:04:12,782 --> 00:04:16,577
+Toujours plus que la mise.
+Beaucoup moins que le rêve.
+
+67
+00:04:20,277 --> 00:04:22,204
+Personne ne contrôle les marchés.
+
+68
+00:04:22,204 --> 00:04:26,409
+Ni la date du prochain krach. Mais
+trois choses restent entre vos mains.
+
+69
+00:04:27,509 --> 00:04:29,400
+La première, c'est la diversité.
+
+70
+00:04:29,400 --> 00:04:33,952
+Miser sur une seule entreprise, c'est
+accepter qu'une seule mauvaise nouvelle
+
+71
+00:04:33,952 --> 00:04:34,720
+emporte tout.
+
+72
+00:04:35,220 --> 00:04:40,297
+Dans un panier de plusieurs centaines
+d'entreprises, une faillite devient un
+
+73
+00:04:40,297 --> 00:04:45,574
+accident. Pas une ruine. Mais si tout le
+marché baisse, le panier baisse aussi.
+
+74
+00:04:46,674 --> 00:04:49,854
+Certains fonds se contentent
+de copier un indice.
+
+75
+00:04:49,854 --> 00:04:53,813
+Une liste de centaines d'entreprises,
+achetée d'un seul coup.
+
+76
+00:04:53,813 --> 00:04:56,084
+On les appelle des fonds indiciels.
+
+77
+00:04:56,084 --> 00:04:59,264
+Beaucoup sont cotés en
+Bourse, sous le nom d'ETF.
+
+78
+00:05:00,364 --> 00:05:03,242
+Faut-il payer un expert, pour
+choisir les meilleures ?
+
+79
+00:05:03,742 --> 00:05:08,807
+Sur dix ans, environ 98 % des fonds
+d'actions mondiales en euros, gérés
+
+80
+00:05:08,807 --> 00:05:13,158
+activement, ont fait moins bien
+que leur indice de référence.
+
+81
+00:05:14,258 --> 00:05:16,963
+Le deuxième levier, ce sont les frais.
+
+82
+00:05:16,963 --> 00:05:21,804
+Prenons 10 000 euros, placés quarante
+ans, à 5 % par an avant frais.
+
+83
+00:05:22,304 --> 00:05:28,097
+Avec 0,2 % de frais chaque année,
+il reste environ 65 000 euros.
+
+84
+00:05:28,597 --> 00:05:31,216
+Avec 2 %, à peine plus de 32 000.
+
+85
+00:05:31,216 --> 00:05:34,946
+La moitié s'est évaporée.
+Un peu, chaque année.
+
+86
+00:05:36,046 --> 00:05:38,146
+Le troisième, c'est l'enveloppe.
+
+87
+00:05:38,146 --> 00:05:41,428
+En France, il existe un
+plan d'épargne en actions.
+
+88
+00:05:41,428 --> 00:05:46,547
+Un jeune majeur, encore rattaché au foyer
+fiscal de ses parents, peut aussi en
+
+89
+00:05:46,547 --> 00:05:49,303
+ouvrir un, dans la limite de 20 000 euros.
+
+90
+00:05:49,803 --> 00:05:53,677
+Après cinq ans, les gains
+échappent à l'impôt sur le revenu.
+
+91
+00:05:53,677 --> 00:05:58,713
+Pas aux prélèvements sociaux. Et un
+retrait trop tôt entraîne, en principe, la
+
+92
+00:05:58,713 --> 00:05:59,875
+fermeture du plan.
+
+93
+00:06:03,575 --> 00:06:08,486
+Le problème de la patience, c'est
+qu'elle ne fait pas de bonnes vidéos.
+
+94
+00:06:08,486 --> 00:06:13,675
+En juillet 2026, une étude de l'Autorité
+des marchés financiers observe une
+
+95
+00:06:13,675 --> 00:06:19,140
+surréaction des plus jeunes investisseurs
+aux messages échangés sur les réseaux
+
+96
+00:06:19,140 --> 00:06:19,693
+sociaux.
+
+97
+00:06:20,793 --> 00:06:23,974
+Premier raccourci : le
+trading à effet de levier.
+
+98
+00:06:23,974 --> 00:06:27,998
+L'AMF a suivi près de 15 000
+particuliers, pendant quatre ans.
+
+99
+00:06:28,498 --> 00:06:30,698
+89 % ont perdu de l'argent.
+
+100
+00:06:31,198 --> 00:06:33,247
+En moyenne, près de 11 000 euros chacun.
+
+101
+00:06:34,347 --> 00:06:37,500
+Deuxième terrain glissant
+: les cryptoactifs.
+
+102
+00:06:37,500 --> 00:06:39,743
+12 % des Français en détiennent.
+
+103
+00:06:39,743 --> 00:06:44,648
+Derrière une action, il y a une
+entreprise et des bénéfices possibles.
+
+104
+00:06:44,648 --> 00:06:49,273
+Derrière beaucoup de cryptoactifs,
+il n'y a ni bénéfice, ni loyer.
+
+105
+00:06:49,273 --> 00:06:54,529
+Leur prix dépend surtout de ce que le
+prochain acheteur acceptera de payer.
+
+106
+00:06:55,629 --> 00:06:58,434
+Gagnez dix pour cent par
+mois. Capital garanti.
+
+107
+00:06:58,434 --> 00:07:00,343
+Il ne reste que quelques places.
+
+108
+00:07:01,243 --> 00:07:03,542
+Ces trois phrases ont un point commun.
+
+109
+00:07:03,542 --> 00:07:07,231
+Un gain élevé, promis sans risque,
+ce n'est pas une occasion.
+
+110
+00:07:07,231 --> 00:07:08,260
+C'est une alerte.
+
+111
+00:07:12,360 --> 00:07:16,341
+Les guides d'éducation financière
+décrivent souvent le même ordre.
+
+112
+00:07:16,341 --> 00:07:19,237
+D'abord, rembourser les
+dettes qui coûtent cher.
+
+113
+00:07:19,237 --> 00:07:22,072
+Puis se constituer une
+réserve, pour l'imprévu.
+
+114
+00:07:22,572 --> 00:07:27,138
+Ensuite seulement, investir l'argent dont
+on n'aura pas besoin avant longtemps.
+
+115
+00:07:27,138 --> 00:07:29,680
+Et accepter, à l'avance,
+de le voir baisser.
+
+116
+00:07:30,780 --> 00:07:34,574
+Et il y a un placement que
+les courbes ne montrent pas.
+
+117
+00:07:34,574 --> 00:07:38,575
+À 20 ans, votre plus gros
+capital n'est pas sur un compte.
+
+118
+00:07:38,575 --> 00:07:42,438
+C'est votre capacité à apprendre,
+et à gagner votre vie.
+
+119
+00:07:42,938 --> 00:07:47,240
+Une compétence qui augmente vos revenus
+peut peser bien plus lourd que 100
+
+120
+00:07:47,240 --> 00:07:48,112
+euros par mois.
+
+121
+00:07:49,212 --> 00:07:51,809
+Que faut-il retenir ? Un. Le temps aide.
+
+122
+00:07:51,809 --> 00:07:53,107
+Il ne garantit rien.
+
+123
+00:07:53,607 --> 00:07:56,480
+Deux. La diversité et les
+frais se choisissent.
+
+124
+00:07:56,480 --> 00:07:57,885
+Le prochain krach, non.
+
+125
+00:07:58,385 --> 00:08:00,284
+Trois. Il n'y a pas de raccourci.
+
+126
+00:08:00,284 --> 00:08:03,562
+Et on n'investit que ce dont
+on peut se passer longtemps.
+
+127
+00:08:04,662 --> 00:08:07,445
+À 20 ans, on a rarement beaucoup d'argent.
+
+128
+00:08:07,445 --> 00:08:12,415
+Mais on possède une chose que même les
+plus riches ne peuvent pas racheter.
+
+129
+00:08:12,415 --> 00:08:14,668
+Des dizaines d'années, devant soi.
+
+130
+00:08:16,068 --> 00:08:20,394
+Le temps ne promet rien. Il donne
+simplement une chance à la patience.
+
+131
+00:08:22,394 --> 00:08:27,069
+Pour comprendre l'argent avant de le
+placer, abonnez-vous à Capital Insight.
+
+132
+00:08:27,069 --> 00:08:31,866
+Dans le prochain documentaire, nous
+suivrons un voleur discret, qui passe chez
+
+133
+00:08:31,866 --> 00:08:33,527
+tout le monde. L'inflation.

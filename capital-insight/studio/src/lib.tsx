@@ -37,7 +37,7 @@ export const Mots: React.FC<{ t: string; a: number; c?: string; size: number; st
           return <span key={j} style={{ display: "inline-block", overflow: "hidden", verticalAlign: "bottom", paddingTop: "0.12em", marginTop: "-0.12em", paddingBottom: "0.14em", marginBottom: "-0.14em" }}><span style={{ display: "inline-block", translate: `0px ${(1 - g) * 115}%`, whiteSpace: "pre" }}>{w}</span></span>;
         });
         const u = go(t, a + (start + words.length) * 0.07 + 0.35, 0.8);
-        const lead = k > 0 && !/^[.,?!…]/.test(part.replace(/\*/g, "")) && !/^\s*[.,]/.test(part) ? " " : "";
+        const lead = k > 0 && !/[’']$/.test(txt.split(/(\*[^*]+\*)/).filter(Boolean)[k - 1]) && !/^[.,?!…]/.test(part.replace(/\*/g, "")) && !/^\s*[.,]/.test(part) ? " " : "";
         return <React.Fragment key={k}>{lead}{hl
           ? <span style={{ position: "relative", display: "inline-block", whiteSpace: "nowrap", color: c }}>{inner.map((x, j) => <React.Fragment key={j}>{j ? " " : ""}{x}</React.Fragment>)}<span style={{ position: "absolute", left: 0, bottom: "-0.1em", height: Math.max(5, size * 0.07), width: `${u * 100}%`, background: c }} /></span>
           : words.map((_, j) => <React.Fragment key={j}>{inner[j]}{j < words.length - 1 ? " " : ""}</React.Fragment>)}</React.Fragment>;

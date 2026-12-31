@@ -1,0 +1,878 @@
+[
+ {
+  "id": "h1",
+  "t": "Compte",
+  "p": {
+   "nom": "Compte de réserves",
+   "banque": "Banque commerciale",
+   "to": 50000000
+  },
+  "s": "Illustration : Capital Insight. Début des achats publics le 9 mars 2015 : BCE",
+  "chap": "L'argent qui n'existait pas",
+  "fort": 0.6,
+  "l": [
+   "Neuf mars deux mille quinze. Quelque part dans la zone euro, une banque centrale achète des obligations d'État. Et elle les paie avec un argent qui, une seconde plus tôt, n'existait pas."
+  ]
+ },
+ {
+  "id": "h2",
+  "t": "Stat",
+  "p": {
+   "label": "Achats nets de la zone euro, chaque mois",
+   "to": 60,
+   "suffix": " Md€",
+   "sub": "mars 2015 → mars 2016",
+   "map": true
+  },
+  "s": "Source : BCE, programme d'achats d'actifs (APP)",
+  "fort": 0.7,
+  "l": [
+   "Pendant un an, les banques centrales de la zone euro recommencent. En moyenne, soixante milliards d'euros. Chaque mois."
+  ]
+ },
+ {
+  "id": "h3",
+  "t": "Quote",
+  "p": {
+   "t": "Nous utilisons simplement *l'ordinateur* pour augmenter le montant du compte.",
+   "who": "Ben Bernanke",
+   "ref": "Réserve fédérale, mars 2009 (traduit de l’anglais)"
+  },
+  "s": "Source : CBS News, 60 Minutes",
+  "fort": 0.65,
+  "l": [
+   "En deux mille neuf, un journaliste interroge le patron de la banque centrale américaine sur l'argent prêté aux banques. Sa réponse tient en une phrase. Nous utilisons simplement l'ordinateur, pour augmenter le montant du compte."
+  ]
+ },
+ {
+  "id": "h4",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "D'où vient *cet argent* ?",
+    "Et pourquoi pas *pour tous* ?"
+   ]
+  },
+  "lent": true,
+  "pause": 0.5,
+  "fort": 0.8,
+  "l": [
+   "Alors, d'où vient cet argent ? Et si c'est aussi simple, pourquoi ne pas en créer pour tout le monde ?",
+   "La réponse commence par une surprise. L'argent qui se trouve sur votre compte n'a, le plus souvent, pas été créé par une banque centrale."
+  ]
+ },
+ {
+  "id": "logo",
+  "t": "Intro",
+  "p": {},
+  "hold": 3.6,
+  "l": []
+ },
+ {
+  "id": "p1",
+  "t": "Etages",
+  "p": {
+   "title": "Trois formes de monnaie"
+  },
+  "s": "Schéma : Capital Insight, d'après la BCE et la Banque d'Angleterre",
+  "chap": "Trois formes de monnaie",
+  "l": [
+   "Pour comprendre, il faut distinguer trois formes de monnaie. Les billets, que tout le monde connaît.",
+   "Les réserves : des comptes que les banques possèdent à la banque centrale. Vous n'y avez pas accès.",
+   "Et les dépôts : l'argent de votre compte en banque."
+  ]
+ },
+ {
+  "id": "c0",
+  "t": "Chapter",
+  "p": {
+   "n": "1",
+   "title": "La banque et le stylo",
+   "sub": "Comment naît l’argent de votre compte"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "c1a",
+  "t": "Photo",
+  "p": {
+   "src": "boe.jpg",
+   "date": "Banque d’Angleterre",
+   "place": "Londres, Threadneedle Street",
+   "focus": [
+    50,
+    45
+   ],
+   "zoom": [
+    1.02,
+    1.14
+   ]
+  },
+  "s": "Photo : It's No Game, CC BY 2.0, prise en 2019, recadrée et teintée",
+  "l": [
+   "En deux mille quatorze, la Banque d'Angleterre publie un article devenu une référence. Il décrit, noir sur blanc, la naissance de l'argent moderne."
+  ]
+ },
+ {
+  "id": "c1",
+  "t": "Pie",
+  "p": {
+   "title": "Où se trouve la monnaie ?",
+   "unit": "Royaume-Uni, monnaie au sens large, 2013",
+   "items": [
+    {
+     "l": "Dépôts bancaires",
+     "v": 97
+    },
+    {
+     "l": "Billets et pièces",
+     "v": 3
+    }
+   ]
+  },
+  "s": "Source : Banque d'Angleterre, Money creation in the modern economy, 2014",
+  "l": [
+   "Au Royaume-Uni, quatre-vingt-dix-sept pour cent de la monnaie en circulation se trouve sous forme de dépôts bancaires. Les billets et les pièces ne pèsent presque rien."
+  ]
+ },
+ {
+  "id": "c2",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "C'est le *prêt*",
+    "qui crée le *dépôt*."
+   ],
+   "tags": [
+    "La banque prête l'argent des épargnants"
+   ]
+  },
+  "s": "Source : Banque d'Angleterre, Money creation in the modern economy, 2014",
+  "pause": 0.4,
+  "l": [
+   "On imagine souvent que la banque prête l'argent déposé par les autres épargnants.",
+   "L'article explique que c'est l'inverse. C'est le prêt qui crée le dépôt."
+  ]
+ },
+ {
+  "id": "c3",
+  "t": "Bilan",
+  "p": {
+   "title": "Le bilan de votre banque",
+   "actif": [
+    "Votre dette",
+    "10 000 €"
+   ],
+   "passif": [
+    "Votre compte",
+    "10 000 €"
+   ]
+  },
+  "s": "Exemple simplifié : Capital Insight, d'après la Banque d'Angleterre",
+  "l": [
+   "Prenons un exemple. Vous empruntez dix mille euros, pour acheter une voiture.",
+   "D'un côté de son bilan, la banque inscrit ce que vous lui devez. Dix mille euros.",
+   "De l'autre côté, elle crédite votre compte. Dix mille euros. Personne n'a été débité. Cette somme vient d'apparaître."
+  ]
+ },
+ {
+  "id": "c4",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "La monnaie de *stylo-plume*"
+   ]
+  },
+  "s": "Source : Banque d'Angleterre, Money creation in the modern economy, 2014 ; J. Tobin, 1963",
+  "l": [
+   "Des économistes ont donné un nom à cet argent : la monnaie de stylo-plume. Elle naissait d'un trait, au moment où le banquier signait le prêt."
+  ]
+ },
+ {
+  "id": "c5",
+  "t": "Bilan",
+  "p": {
+   "title": "Et quand vous remboursez",
+   "actif": [
+    "Votre dette",
+    "10 000 €"
+   ],
+   "passif": [
+    "Votre compte",
+    "10 000 €"
+   ],
+   "efface": true
+  },
+  "s": "Principe simplifié, hors intérêts, d'après la BCE et la Banque d'Angleterre",
+  "l": [
+   "Et quand vous remboursez, l'inverse se produit.",
+   "La dette s'efface. Et la monnaie créée ce jour-là disparaît avec elle."
+  ]
+ },
+ {
+  "id": "c6",
+  "t": "Flow",
+  "p": {
+   "title": "Une banque peut-elle créer sans limite ?",
+   "steps": [
+    {
+     "t": "Rentabilité",
+     "s": "un prêt doit rapporter"
+    },
+    {
+     "t": "Prudence",
+     "s": "l’emprunteur doit rembourser"
+    },
+    {
+     "t": "Règles",
+     "s": "des fonds propres exigés"
+    },
+    {
+     "t": "Règlement",
+     "s": "payer les autres banques"
+    }
+   ]
+  },
+  "s": "Source : Banque d'Angleterre, Money creation in the modern economy, 2014",
+  "l": [
+   "Une banque peut-elle alors créer sans limite ? Non. Elle doit rester rentable, trouver des emprunteurs solides, et respecter des règles strictes.",
+   "Et surtout, quand votre argent part vers une autre banque, elle doit régler cette banque. Avec une monnaie que, elle, ne peut pas créer."
+  ]
+ },
+ {
+  "id": "d0",
+  "t": "Chapter",
+  "p": {
+   "n": "2",
+   "title": "La banque des banques",
+   "sub": "Le vrai levier : le prix de l’argent"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "d1",
+  "t": "Etages",
+  "p": {
+   "title": "Un virement, vu de l’intérieur",
+   "virement": true
+  },
+  "s": "Schéma simplifié : Capital Insight",
+  "l": [
+   "Cette monnaie, ce sont les réserves. Quand vous payez quelqu'un qui a un compte ailleurs, votre banque lui transfère un dépôt.",
+   "Et derrière, les deux banques règlent leurs comptes, à la banque centrale."
+  ]
+ },
+ {
+  "id": "d1b",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Les *réserves*",
+    "ne sortent pas du *circuit*."
+   ],
+   "tags": [
+    "Les réserves financent directement votre crédit"
+   ]
+  },
+  "s": "Source : Banque d'Angleterre, Money creation in the modern economy, 2014",
+  "pause": 0.3,
+  "l": [
+   "Ces réserves circulent uniquement entre banques. Aucune banque ne peut vous les prêter.",
+   "C'est l'un des plus grands malentendus de la finance. Et il va nous servir, dans quelques minutes."
+  ]
+ },
+ {
+  "id": "d2",
+  "t": "Stat",
+  "p": {
+   "label": "Billets en euros en circulation",
+   "to": 1619.5,
+   "dec": 1,
+   "suffix": " Md€",
+   "sub": "fin 2025, en hausse de 2 % sur un an",
+   "dir": "up"
+  },
+  "s": "Source : BCE, bilan consolidé de l'Eurosystème, juin 2026",
+  "l": [
+   "La banque centrale crée aussi les billets. Fin deux mille vingt-cinq, il en circulait pour plus de mille six cents milliards d'euros. Même à l'heure du téléphone, ce montant augmente encore."
+  ]
+ },
+ {
+  "id": "d3",
+  "t": "Line",
+  "p": {
+   "title": "Le prix de l'argent en zone euro",
+   "unit": "Taux de la facilité de dépôt de la BCE, en %, fin de mois",
+   "series": [
+    {
+     "d": "bce",
+     "from": "2014-01",
+     "to": "2026-12"
+    }
+   ],
+   "stops": [
+    "2022-06",
+    "2023-09",
+    "2026-12"
+   ],
+   "tag": {
+    "beat": 2,
+    "t": "2,75 %"
+   }
+  },
+  "s": "Source : BCE, via FRED (ECBDFR)",
+  "l": [
+   "Mais son outil principal n'est pas la planche à billets. C'est le prix de l'argent. Pendant des années, en zone euro, ce taux a même été négatif.",
+   "Puis, en à peine plus d'un an, il passe de moins zéro virgule cinq à quatre pour cent.",
+   "Fin deux mille vingt-six, il est à deux virgule soixante-quinze pour cent."
+  ]
+ },
+ {
+  "id": "d4",
+  "t": "Flow",
+  "p": {
+   "title": "Comment un taux freine la monnaie",
+   "steps": [
+    {
+     "t": "Le taux monte",
+     "s": "à la banque centrale"
+    },
+    {
+     "t": "Le crédit coûte",
+     "s": "pour les ménages, les entreprises"
+    },
+    {
+     "t": "Moins de prêts",
+     "s": "des projets attendent"
+    },
+    {
+     "t": "Moins de monnaie",
+     "s": "moins de dépôts créés"
+    }
+   ]
+  },
+  "s": "Schéma simplifié, d'après la Banque d'Angleterre",
+  "l": [
+   "Quand ce taux monte, les crédits coûtent plus cher. On emprunte moins. Et comme ce sont les prêts qui créent les dépôts, moins de monnaie apparaît."
+  ]
+ },
+ {
+  "id": "d5",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Elle ne fixe pas la *quantité*.",
+    "Elle agit sur le *prix*."
+   ]
+  },
+  "lent": true,
+  "l": [
+   "Voilà le premier secret. En temps normal, une banque centrale ne décide pas de la quantité d'argent. Elle agit sur son prix."
+  ]
+ },
+ {
+  "id": "e0",
+  "t": "Chapter",
+  "p": {
+   "n": "3",
+   "title": "Quand le taux ne suffit plus",
+   "sub": "2008 – 2022"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "e1",
+  "t": "Line",
+  "p": {
+   "title": "Les taux touchent le fond",
+   "unit": "Taux effectif de la Réserve fédérale, en %",
+   "series": [
+    {
+     "d": "ff",
+     "from": "2006-01",
+     "to": "2010-12",
+     "c": "red"
+    }
+   ],
+   "tag": {
+    "beat": 1,
+    "t": "≈ 0 %",
+    "right": true
+   }
+  },
+  "s": "Source : Réserve fédérale, via FRED (FEDFUNDS)",
+  "fort": 0.65,
+  "l": [
+   "Deux mille huit. La crise financière éclate. Aux États-Unis, les taux tombent presque à zéro.",
+   "Et cela ne suffit pas. On ne peut pas baisser beaucoup plus un prix déjà proche de zéro."
+  ]
+ },
+ {
+  "id": "e1b",
+  "t": "Line",
+  "p": {
+   "title": "Quatre mois",
+   "unit": "Bilan de la Réserve fédérale, en milliards de dollars",
+   "series": [
+    {
+     "d": "walcl",
+     "from": "2007-01",
+     "to": "2008-12",
+     "c": "green"
+    }
+   ],
+   "big": {
+    "label": "Total, en milliards de $",
+    "from": 910,
+    "to": 2239,
+    "beat": 0,
+    "pre": "",
+    "suffix": "",
+    "sub": "août → décembre 2008"
+   }
+  },
+  "s": "Source : Réserve fédérale, via FRED (WALCL)",
+  "fort": 0.7,
+  "l": [
+   "En quatre mois, le bilan de la Réserve fédérale passe d'environ neuf cents milliards de dollars, à plus de deux mille deux cents milliards. Elle prête, en urgence, à un système financier qui ne se fait plus confiance."
+  ]
+ },
+ {
+  "id": "e2",
+  "t": "Achat",
+  "p": {
+   "title": "L'achat d'obligations, pas à pas"
+  },
+  "s": "Schéma simplifié, d'après la Banque d'Angleterre",
+  "l": [
+   "Les banques centrales sortent alors un autre outil : l'achat massif d'obligations. Imaginez un fonds de pension, qui possède une obligation d'État.",
+   "La banque centrale l'achète. Elle la range dans son bilan.",
+   "En face, elle crée de la monnaie. Des réserves pour la banque du fonds. Et un dépôt pour le fonds lui-même."
+  ]
+ },
+ {
+  "id": "e3",
+  "t": "Line",
+  "p": {
+   "title": "Le bilan des banques centrales de la zone euro",
+   "unit": "Total de l'actif de l'Eurosystème, en milliards d'euros",
+   "series": [
+    {
+     "d": "eur",
+     "from": "2014-01",
+     "to": "2022-06"
+    }
+   ],
+   "stops": [
+    "2015-02",
+    "2022-06"
+   ],
+   "big": {
+    "label": "Total, en milliards d’€",
+    "from": 2168,
+    "to": 8836,
+    "beat": 1,
+    "suffix": "",
+    "sub": "fin juin 2022"
+   },
+   "tag": {
+    "beat": 1,
+    "t": "× 4"
+   }
+  },
+  "s": "Source : BCE, via FRED (ECBASSETSW)",
+  "fort": 0.65,
+  "l": [
+   "Début deux mille quinze, le bilan des banques centrales de la zone euro représente environ deux mille deux cents milliards d'euros.",
+   "En juin deux mille vingt-deux, il dépasse huit mille huit cents milliards. Quatre fois plus, en un peu plus de sept ans."
+  ]
+ },
+ {
+  "id": "e4",
+  "t": "Stat",
+  "p": {
+   "label": "Enveloppe d'achats d'urgence face à la pandémie",
+   "to": 1850,
+   "suffix": " Md€",
+   "sub": "montant maximal autorisé, décembre 2020"
+  },
+  "s": "Source : BCE, programme PEPP",
+  "l": [
+   "Rien que pour la pandémie, l'enveloppe autorisée atteint mille huit cent cinquante milliards d'euros."
+  ]
+ },
+ {
+  "id": "e4b",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Jamais *directement*",
+    "à un *État*."
+   ]
+  },
+  "s": "Source : Traité sur le fonctionnement de l'Union européenne, article 123",
+  "l": [
+   "En Europe, une règle encadre ces achats. Les traités interdisent à la banque centrale de prêter directement à un État. Elle achète donc des obligations déjà émises, à des investisseurs.",
+   "Pour ses défenseurs, cette frontière est essentielle. Pour ses critiques, elle est devenue bien mince."
+  ]
+ },
+ {
+  "id": "e5",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Ce n'est pas un *cadeau*.",
+    "C'est un *échange*."
+   ]
+  },
+  "lent": true,
+  "l": [
+   "Mais attention au raccourci. Ce n'est pas un cadeau. Le fonds a donné une obligation. Il a reçu un dépôt.",
+   "Il n'est pas forcément plus riche. Il a surtout de l'argent disponible, là où il avait un placement."
+  ]
+ },
+ {
+  "id": "e6",
+  "t": "Compare",
+  "p": {
+   "title": "Deux effets, un débat",
+   "a": {
+    "t": "Le but recherché",
+    "rows": [
+     "Le prix des obligations monte",
+     "Les taux longs baissent",
+     "Emprunter redevient plus facile"
+    ]
+   },
+   "b": {
+    "t": "Le revers discuté",
+    "rows": [
+     "Le prix des actions est soutenu",
+     "L’immobilier aussi",
+     "Les propriétaires en profitent d’abord"
+    ]
+   }
+  },
+  "s": "Synthèse : Capital Insight. L'ampleur de ces effets fait débat entre économistes",
+  "l": [
+   "L'effet recherché est indirect. Le prix des obligations monte. Les taux à long terme baissent. Emprunter redevient plus facile.",
+   "Le revers est très discuté. Ces achats soutiennent aussi le prix des actions et de l'immobilier. Donc d'abord ceux qui en possèdent déjà."
+  ]
+ },
+ {
+  "id": "f0",
+  "t": "Chapter",
+  "p": {
+   "n": "4",
+   "title": "Et si l’on en créait sans fin ?",
+   "sub": "De Berlin, 1923, à la zone euro, 2022"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "f1",
+  "t": "Billet",
+  "p": {
+   "title": "Allemagne, 1923",
+   "zeros": [
+    2,
+    6
+   ]
+  },
+  "s": "Illustration : Capital Insight. Billet fictif",
+  "fort": 0.7,
+  "l": [
+   "Allemagne, mille neuf cent vingt-trois. L'État ne parvient plus à financer ses dépenses par l'impôt. La création monétaire prend le relais. Les billets gagnent des zéros, mois après mois."
+  ]
+ },
+ {
+  "id": "f2",
+  "t": "Stat",
+  "p": {
+   "label": "Le prix d’un seul dollar, en marks",
+   "to": 4200,
+   "suffix": " milliards",
+   "sub": "20 novembre 1923",
+   "dir": "up",
+   "c": "red"
+  },
+  "s": "Source : Historisches Lexikon Bayerns, Inflation 1914-1923",
+  "fort": 0.85,
+  "l": [
+   "Le vingt novembre, un seul dollar vaut quatre mille deux cents milliards de marks."
+  ]
+ },
+ {
+  "id": "f2b",
+  "t": "Stat",
+  "p": {
+   "label": "Le prix d’un pain de seigle, en marks",
+   "to": 233,
+   "suffix": " milliards",
+   "sub": "19 novembre 1923",
+   "c": "red",
+   "dir": "up"
+  },
+  "s": "Source : Historisches Lexikon Bayerns, Inflation 1914-1923",
+  "fort": 0.8,
+  "l": [
+   "Une simple miche de pain en coûte deux cent trente-trois milliards."
+  ]
+ },
+ {
+  "id": "f2c",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "1 mark nouveau",
+    "= *1 000 milliards* d'anciens."
+   ]
+  },
+  "s": "Source : Historisches Lexikon Bayerns",
+  "lent": true,
+  "l": [
+   "Pour en sortir, le pays change de monnaie. Un nouveau mark remplace mille milliards d'anciens. Des épargnes entières ont disparu. Et la mémoire de cette ruine marquera l'Allemagne pour des décennies."
+  ]
+ },
+ {
+  "id": "f3",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Créer de la monnaie",
+    "ne crée ni *pain*, ni *logements*"
+   ],
+   "c": "red"
+  },
+  "pause": 0.4,
+  "l": [
+   "Car créer de la monnaie ne crée ni pain, ni logements, ni médecins.",
+   "Si l'argent augmente bien plus vite que ce qu'il y a à acheter, ce sont les prix qui finissent par bouger."
+  ]
+ },
+ {
+  "id": "f4",
+  "t": "Line",
+  "p": {
+   "title": "L'inflation reste sage",
+   "unit": "Zone euro, hausse des prix sur un an, en %",
+   "series": [
+    {
+     "d": "ipce",
+     "from": "2014-01",
+     "to": "2020-12"
+    }
+   ],
+   "tag": {
+    "beat": 1,
+    "t": "Moins de 2,5 %"
+   }
+  },
+  "s": "Source : Eurostat, via FRED ; calcul : Capital Insight",
+  "l": [
+   "Pourtant, après deux mille quinze, des milliers de milliards sont créés. Et pendant des années, l'inflation reste basse. Pourquoi ?",
+   "En partie parce que beaucoup de cette monnaie est restée sous forme de réserves, entre les banques. Elle n'a pas fait la queue à la boulangerie."
+  ]
+ },
+ {
+  "id": "f5",
+  "t": "Line",
+  "p": {
+   "title": "Puis les prix s’emballent",
+   "unit": "Zone euro, hausse des prix sur un an, en %",
+   "series": [
+    {
+     "d": "ipce",
+     "from": "2019-01",
+     "to": "2026-11",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "2022-10",
+    "2026-11"
+   ],
+   "marks": [
+    {
+     "x": "2022-10",
+     "l": "Octobre 2022 : 10,6 %",
+     "dx": 28
+    }
+   ]
+  },
+  "s": "Source : Eurostat, via FRED ; calcul : Capital Insight",
+  "fort": 0.75,
+  "l": [
+   "Puis tout change. En octobre deux mille vingt-deux, l'inflation atteint dix virgule six pour cent. Un choc sur l'énergie, des pénuries, et une demande soutenue se combinent.",
+   "La part exacte de la création monétaire reste débattue. La réponse, elle, est nette : les taux remontent, et les achats s'arrêtent."
+  ]
+ },
+ {
+  "id": "f6",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Et si on la *donnait*",
+    "à tout le monde ?"
+   ]
+  },
+  "s": "Référence : M. Friedman, The Optimum Quantity of Money, 1969",
+  "l": [
+   "Reste la question du début. Pourquoi ne pas en créer pour tout le monde ? L'idée existe. En mille neuf cent soixante-neuf, l'économiste Milton Friedman imagine un hélicoptère, qui lâche des billets sur une ville."
+  ]
+ },
+ {
+  "id": "f7",
+  "t": "Compare",
+  "p": {
+   "title": "L’argent par hélicoptère",
+   "a": {
+    "t": "Pour",
+    "rows": [
+     "Un effet direct sur les ménages",
+     "Sans passer par les banques"
+    ]
+   },
+   "b": {
+    "t": "Contre",
+    "rows": [
+     "Un risque pour les prix",
+     "Qui décide de donner, et à qui ?"
+    ]
+   }
+  },
+  "s": "Synthèse : Capital Insight. Le sujet reste débattu",
+  "l": [
+   "Techniquement, c'est possible. Ses partisans y voient un moyen direct de soutenir les ménages.",
+   "Ses adversaires répondent deux choses. Les prix pourraient absorber le cadeau. Et décider qui reçoit de l'argent, c'est le rôle d'élus, pas d'une banque centrale. La BCE, elle, ne l'a jamais fait."
+  ]
+ },
+ {
+  "id": "g0",
+  "t": "Chapter",
+  "p": {
+   "n": "5",
+   "title": "Le vrai pouvoir",
+   "sub": "Ce que cela change pour vous"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "g1",
+  "t": "Line",
+  "p": {
+   "title": "De la monnaie détruite, en silence",
+   "unit": "Total de l'actif de l'Eurosystème, en milliards d'euros",
+   "series": [
+    {
+     "d": "eur",
+     "from": "2019-01",
+     "to": "2026-12"
+    }
+   ],
+   "marks": [
+    {
+     "x": "2022-06",
+     "l": "8 836",
+     "dx": -40
+    }
+   ],
+   "tag": {
+    "beat": 0,
+    "t": "< 6 000 Md€"
+   }
+  },
+  "s": "Source : BCE, via FRED (ECBASSETSW), 25 décembre 2026",
+  "l": [
+   "Fin deux mille vingt-six, ce bilan est redescendu sous six mille milliards d'euros. Quand une obligation arrive à échéance et n'est pas remplacée, la monnaie de banque centrale disparaît, en silence."
+  ]
+ },
+ {
+  "id": "g2",
+  "t": "Bars",
+  "p": {
+   "title": "La BCE peut perdre de l’argent",
+   "unit": "Perte annuelle, en milliards d'euros",
+   "items": [
+    {
+     "l": "2024",
+     "v": 7.9,
+     "hl": true
+    },
+    {
+     "l": "2025",
+     "v": 1.3
+    }
+   ],
+   "suffix": " Md€",
+   "dec": 1,
+   "c": "red"
+  },
+  "s": "Source : BCE, états financiers 2025, publiés le 26 février 2026",
+  "l": [
+   "Une banque centrale peut même perdre de l'argent. Près de huit milliards d'euros pour la BCE, en deux mille vingt-quatre. Et elle continue de fonctionner.",
+   "Sa vraie limite n'est pas la caisse. C'est la confiance."
+  ]
+ },
+ {
+  "id": "g3",
+  "t": "Lessons",
+  "p": {
+   "title": "Trois idées à garder",
+   "items": [
+    {
+     "t": "Les prêts créent les dépôts",
+     "s": "L’essentiel de votre argent naît dans une banque commerciale."
+    },
+    {
+     "t": "La banque centrale agit sur le prix",
+     "s": "Votre crédit et votre épargne en dépendent."
+    },
+    {
+     "t": "La monnaie n’est pas la richesse",
+     "s": "Créer un chiffre est facile. Créer ce qu’il achète, non."
+    }
+   ]
+  },
+  "s": "Contenu éducatif, pas un conseil en investissement",
+  "l": [
+   "Que faut-il retenir ? Un. L'essentiel de l'argent naît dans les banques, au moment où elles prêtent.",
+   "Deux. La banque centrale pilote surtout le prix de cet argent. Votre crédit, votre épargne, et parfois votre emploi en dépendent.",
+   "Trois. Créer de la monnaie est facile. Créer de la richesse, beaucoup moins."
+  ]
+ },
+ {
+  "id": "z1",
+  "t": "Compte",
+  "p": {
+   "nom": "Compte de réserves",
+   "banque": "Banque commerciale",
+   "to": 50000000,
+   "fin": "La confiance"
+  },
+  "chap": "Une promesse",
+  "lent": true,
+  "pause": 0.9,
+  "fort": 0.7,
+  "l": [
+   "Au fond, un billet, un virement, un chiffre sur un écran, sont des promesses. Elles valent ce que vaut la confiance qu'on leur accorde.",
+   "Le vrai pouvoir d'une banque centrale n'est pas de taper un nombre sur un clavier. C'est que tout le monde y croie encore, le lendemain matin."
+  ]
+ },
+ {
+  "id": "z2",
+  "t": "Outro",
+  "p": {
+   "next": "Investir à 20 ans : ce que le temps change vraiment"
+  },
+  "hold": 10,
+  "l": [
+   "Pour continuer à ouvrir ces boîtes noires, abonnez-vous à Capital Insight. Dans le prochain documentaire : investir à vingt ans. Ce que le temps change vraiment. Et ce qu'il ne change pas."
+  ]
+ }
+]
