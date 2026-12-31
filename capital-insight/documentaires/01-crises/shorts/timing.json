@@ -1,0 +1,745 @@
+{
+"short-1-levier": {
+"dur": 33.96,
+"beats": [
+0.12,
+6.12,
+8.852,
+12.368,
+13.187,
+16.803,
+18.267,
+21.515,
+24.487,
+26.469,
+28.156,
+30.782
+],
+"caps": [
+[
+0.12,
+1.89,
+"En 1929,"
+],
+[
+1.89,
+3.33,
+"avec *10 $*,"
+],
+[
+3.33,
+4.69,
+"on pouvait souvent acheter"
+],
+[
+4.69,
+6.12,
+"*100 $* d'actions."
+],
+[
+6.12,
+7.62,
+"Les *90* autres"
+],
+[
+7.62,
+8.85,
+"étaient *empruntés*."
+],
+[
+8.85,
+10.95,
+"Si l'action gagnait 10 %,"
+],
+[
+10.95,
+12.37,
+"vous *doubliez* votre mise."
+],
+[
+12.37,
+13.19,
+"Magique."
+],
+[
+13.19,
+15.4,
+"Mais si elle perdait *10 %*,"
+],
+[
+15.4,
+16.8,
+"vous aviez *tout* perdu."
+],
+[
+16.8,
+17.77,
+"Pas 10 %."
+],
+[
+17.77,
+18.27,
+"*Tout.*"
+],
+[
+18.27,
+20.24,
+"Alors, quand les prix ont baissé,"
+],
+[
+20.24,
+21.52,
+"il a fallu *vendre*."
+],
+[
+21.52,
+22.34,
+"Et chaque vente"
+],
+[
+22.34,
+23.6,
+"a fait baisser les prix"
+],
+[
+23.6,
+24.49,
+"*un peu plus*."
+],
+[
+24.49,
+25.43,
+"Ce n'est pas seulement"
+],
+[
+25.43,
+26.47,
+"la *chute* qui ruine."
+],
+[
+26.47,
+27.1,
+"C'est la *dette*"
+],
+[
+27.1,
+28.16,
+"derrière la chute."
+],
+[
+28.16,
+28.95,
+"Et ce mécanisme"
+],
+[
+28.95,
+30.78,
+"est revenu en *2008*."
+],
+[
+30.78,
+31.84,
+"Le documentaire complet"
+],
+[
+31.84,
+33.17,
+"est sur la *chaîne*."
+]
+]
+},
+"short-2-1987": {
+"dur": 33.84,
+"beats": [
+0.12,
+2.449,
+3.562,
+8.371,
+11.701,
+13.339,
+14.957,
+16.15,
+20.444,
+26.012,
+27.681,
+30.326
+],
+"caps": [
+[
+0.12,
+2.45,
+"*−22,6 %*."
+],
+[
+2.45,
+3.56,
+"En *un seul jour*."
+],
+[
+3.56,
+4.68,
+"C'est la *pire séance*"
+],
+[
+4.68,
+6.19,
+"de l'histoire du Dow Jones,"
+],
+[
+6.19,
+8.37,
+"et ce n'est pas 1929."
+],
+[
+8.37,
+11.7,
+"C'est le *19 octobre 1987*."
+],
+[
+11.7,
+12.23,
+"On s'attend"
+],
+[
+12.23,
+13.34,
+"à une *catastrophe*."
+],
+[
+13.34,
+13.91,
+"Et pourtant,"
+],
+[
+13.91,
+14.96,
+"pas de *récession*."
+],
+[
+14.96,
+16.15,
+"Pas de *crise bancaire*."
+],
+[
+16.15,
+18.04,
+"Moins de deux ans plus tard,"
+],
+[
+18.04,
+19.0,
+"la Bourse avait"
+],
+[
+19.0,
+20.44,
+"*dépassé* son sommet."
+],
+[
+20.44,
+22.99,
+"Alors, pourquoi 1929"
+],
+[
+22.99,
+23.9,
+"a tout emporté,"
+],
+[
+23.9,
+26.01,
+"et pas 1987 ?"
+],
+[
+26.01,
+26.71,
+"Parce qu'un krach"
+],
+[
+26.71,
+27.68,
+"fait des *perdants*."
+],
+[
+27.68,
+28.81,
+"Mais une *crise* commence"
+],
+[
+28.81,
+30.33,
+"quand les *banques* tombent."
+],
+[
+30.33,
+31.62,
+"La démonstration complète"
+],
+[
+31.62,
+33.05,
+"est sur la *chaîne*."
+]
+]
+},
+"short-3-telephone": {
+"dur": 31.187,
+"beats": [
+0.12,
+4.554,
+7.563,
+15.112,
+16.361,
+18.3,
+20.786,
+21.91,
+27.183,
+28.189
+],
+"caps": [
+[
+0.12,
+1.85,
+"En 1931,"
+],
+[
+1.85,
+3.14,
+"pour vider sa *banque*,"
+],
+[
+3.14,
+4.55,
+"il fallait *faire la queue*."
+],
+[
+4.55,
+5.94,
+"En 2023,"
+],
+[
+5.94,
+7.56,
+"il suffit d'un *téléphone*."
+],
+[
+7.56,
+10.08,
+"Le 9 mars 2023,"
+],
+[
+10.08,
+11.13,
+"les clients de la"
+],
+[
+11.13,
+12.3,
+"*Silicon Valley Bank*"
+],
+[
+12.3,
+13.43,
+"ont retiré"
+],
+[
+13.43,
+15.11,
+"*42 milliards $*."
+],
+[
+15.11,
+16.36,
+"En *une seule* journée."
+],
+[
+16.36,
+16.98,
+"Le lendemain,"
+],
+[
+16.98,
+18.3,
+"la banque était *fermée*."
+],
+[
+18.3,
+19.59,
+"Près d'un siècle plus tard,"
+],
+[
+19.59,
+20.79,
+"la *peur* est la même."
+],
+[
+20.79,
+21.91,
+"Sa *vitesse*, non."
+],
+[
+21.91,
+22.78,
+"En France,"
+],
+[
+22.78,
+24.1,
+"vos dépôts sont garantis"
+],
+[
+24.1,
+25.47,
+"jusqu'à *100 000 €*,"
+],
+[
+25.47,
+25.95,
+"par client"
+],
+[
+25.95,
+27.18,
+"et par établissement."
+],
+[
+27.18,
+28.19,
+"Le saviez-vous ?"
+],
+[
+28.19,
+29.06,
+"L'histoire complète"
+],
+[
+29.06,
+30.39,
+"est sur la *chaîne*."
+]
+]
+},
+"short-4-courbes": {
+"dur": 30.331,
+"beats": [
+0.12,
+1.876,
+5.787,
+8.123,
+11.301,
+12.629,
+14.22,
+15.318,
+16.358,
+20.465,
+24.096,
+27.314
+],
+"caps": [
+[
+0.12,
+0.78,
+"Regardez bien"
+],
+[
+0.78,
+1.88,
+"ces *deux courbes*."
+],
+[
+1.88,
+2.7,
+"En orange, la Bourse"
+],
+[
+2.7,
+5.79,
+"après le sommet de *1929*."
+],
+[
+5.79,
+6.32,
+"En vert,"
+],
+[
+6.32,
+8.12,
+"après celui de *2007*."
+],
+[
+8.12,
+9.73,
+"Un an et demi plus tard,"
+],
+[
+9.73,
+10.46,
+"elles sont presque"
+],
+[
+10.46,
+11.3,
+"au *même niveau*."
+],
+[
+11.3,
+11.72,
+"Et puis,"
+],
+[
+11.72,
+12.63,
+"tout *bascule*."
+],
+[
+12.63,
+13.31,
+"L'une continue"
+],
+[
+13.31,
+14.22,
+"de *s'enfoncer*."
+],
+[
+14.22,
+15.32,
+"L'autre *remonte*."
+],
+[
+15.32,
+16.36,
+"L'une des raisons ?"
+],
+[
+16.36,
+17.3,
+"En *quatre mois*,"
+],
+[
+17.3,
+18.82,
+"la banque centrale américaine"
+],
+[
+18.82,
+19.71,
+"a plus que *doublé*"
+],
+[
+19.71,
+20.46,
+"son bilan."
+],
+[
+20.46,
+22.0,
+"Dans les années trente,"
+],
+[
+22.0,
+22.71,
+"elle n'avait pas"
+],
+[
+22.71,
+24.1,
+"assez *soutenu* les banques."
+],
+[
+24.1,
+25.27,
+"Mais ce sauvetage"
+],
+[
+25.27,
+25.96,
+"a un *prix*,"
+],
+[
+25.96,
+27.31,
+"et il fait encore débat."
+],
+[
+27.31,
+27.94,
+"Lequel ?"
+],
+[
+27.94,
+29.54,
+"C'est dans le *documentaire*."
+]
+]
+},
+"short-5-calme": {
+"dur": 32.971,
+"beats": [
+0.12,
+3.911,
+4.845,
+7.6,
+8.841,
+9.924,
+12.568,
+15.346,
+18.055,
+21.079,
+28.288,
+29.921
+],
+"caps": [
+[
+0.12,
+0.58,
+"Le moment"
+],
+[
+0.58,
+1.46,
+"le plus *dangereux*"
+],
+[
+1.46,
+2.59,
+"d'une crise financière"
+],
+[
+2.59,
+3.91,
+"n'est pas la *panique*."
+],
+[
+3.91,
+4.84,
+"C'est le *calme*."
+],
+[
+4.84,
+5.82,
+"Quand tout va bien,"
+],
+[
+5.82,
+6.29,
+"le risque"
+],
+[
+6.29,
+7.6,
+"semble avoir *disparu*."
+],
+[
+7.6,
+7.94,
+"Alors,"
+],
+[
+7.94,
+8.84,
+"on *emprunte*."
+],
+[
+8.84,
+9.92,
+"Les prix *montent*."
+],
+[
+9.92,
+11.2,
+"Et comme les prix montent,"
+],
+[
+11.2,
+12.57,
+"on emprunte *encore*."
+],
+[
+12.57,
+13.92,
+"L'économiste Hyman Minsky"
+],
+[
+13.92,
+15.35,
+"a défendu cette idée :"
+],
+[
+15.35,
+16.01,
+"la *stabilité*"
+],
+[
+16.01,
+17.05,
+"finit par fabriquer"
+],
+[
+17.05,
+18.05,
+"l'*instabilité*."
+],
+[
+18.06,
+19.91,
+"Une étude de 2022"
+],
+[
+19.91,
+21.08,
+"mesure ce danger."
+],
+[
+21.08,
+22.64,
+"Quand le *crédit* et les *prix*"
+],
+[
+22.64,
+23.86,
+"s'emballent ensemble,"
+],
+[
+23.86,
+24.83,
+"le risque de crise"
+],
+[
+24.83,
+25.81,
+"dans les trois ans"
+],
+[
+25.81,
+26.89,
+"passe d'environ 7"
+],
+[
+26.89,
+28.29,
+"à *40 %*."
+],
+[
+28.29,
+28.9,
+"Un *signal*."
+],
+[
+28.9,
+29.92,
+"Pas une *date*."
+],
+[
+29.92,
+30.75,
+"Le cycle complet"
+],
+[
+30.75,
+32.18,
+"est sur la *chaîne*."
+]
+]
+}
+}

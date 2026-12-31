@@ -8,6 +8,8 @@ import { MiniCourbe, MiniDuel, MiniIronie } from "./miniatures";
 import { C, M, TEXTE } from "./theme";
 import catalogue from "./catalogue.json";
 import film01 from "../../documentaires/01-crises/film.json";
+import courts01 from "../../documentaires/01-crises/shorts/timing.json";
+import { Court, Tps } from "./court";
 import timing01 from "../../documentaires/01-crises/timing.json";
 
 const FPS = 30, HD = { width: 1920, height: 1080, fps: FPS };
@@ -23,6 +25,7 @@ export const RemotionRoot: React.FC = () => (
     <Folder name="Documentaires">
       <Composition id="01-crises" component={Film} {...HD} durationInFrames={Math.ceil(timing01.total * FPS)} defaultProps={{ audio: "01-crises.m4a", scenes: film01, timing: timing01 } as unknown as FilmProps} />
     </Folder>
+    <Folder name="Shorts">{Object.entries(courts01 as unknown as Record<string, Tps>).map(([id, timing]) => <Composition key={id} id={id} component={Court} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(timing.dur * FPS)} defaultProps={{ id, timing }} />)}</Folder>
     <Folder name="Modeles">{(catalogue as any[]).map((s) => <Composition key={s.id} id={"modele-" + s.id} component={Demo} {...HD} durationInFrames={Math.round(s.d * FPS)} defaultProps={{ s }} />)}</Folder>
     <Folder name="Transparents">{([["volet", 1.2], ["bandeau", 5], ["compteur", 4], ["progression", 4], ["filigrane", 2]] as const).map(([q, d]) => <Composition key={q} id={"alpha-" + q} component={Transp} {...HD} durationInFrames={Math.round(d * FPS)} defaultProps={{ quoi: q as string }} />)}</Folder>
     <Folder name="Miniatures">
