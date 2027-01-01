@@ -23,3 +23,21 @@ Un documentaire de 8 à 12 minutes par semaine au plus. Mieux vaut un bon film t
 3. Huit minutes ou plus, seulement si le sujet les remplit. Pas de remplissage.
 4. Sources en description, limites dites à l'écran, aucun conseil personnalisé.
 5. Après chaque sortie, regarder la courbe de rétention dans YouTube Studio et corriger le film suivant.
+
+## Planning de mise en ligne (janvier – février 2027)
+
+Heure proposée : 18 h, heure de Paris. C'est un point de départ, à ajuster avec les statistiques de la chaîne.
+
+| Date | À publier | Fichier |
+|---|---|---|
+| Dimanche 10 janvier | Film 1 : les crises | `documentaires/01-crises/pourquoi-les-crises-se-repetent.mp4` |
+| Mardi 12 janvier | Short 3 : le téléphone | `documentaires/01-crises/shorts/` |
+| Jeudi 14 janvier | Short 1 : le levier | idem |
+| Dimanche 17 janvier | Film 2 : d'où vient l'argent ? | `documentaires/02-monnaie/d-ou-vient-l-argent.mp4` |
+| Mardi 19 janvier | Short 4 : les deux courbes | `documentaires/01-crises/shorts/` |
+| Jeudi 21 janvier | Short 2 : 1987 | idem |
+| Dimanche 24 janvier | Film 3 : investir à 20 ans | `documentaires/03-investir-jeune/investir-a-20-ans.mp4` |
+| Mardi 26 janvier | Short 5 : le calme | `documentaires/01-crises/shorts/` |
+| Dimanche 7 février | Film 4 : l'inflation | à produire |
+
+Ensuite : un film toutes les deux semaines, le dimanche, et deux Shorts par semaine.
