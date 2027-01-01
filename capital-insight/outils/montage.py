@@ -26,7 +26,7 @@ env = np.sqrt(np.maximum(lp(v ** 2, 12, 1), 1e-9)); v *= np.minimum(1, (.10 / en
 present = np.clip(lp((np.sqrt(np.maximum(lp(v ** 2, 8, 1), 0)) > .02).astype(float), 1.2, 1), 0, 1)
 # --- musique : nappe en ré mineur, note grave, piano espacé, pouls selon la tension
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
-TENS = {'h': .55, 'p': .35, 'c': .45, 'd': .5, 'e': .4, 'f': .35, 'g': .35, 'z': .45, 'l': .8, 's': .72}
+TENS = {'h': .55, 'a': .38, 'b': .5, 'p': .35, 'c': .45, 'd': .5, 'e': .4, 'f': .35, 'g': .35, 'z': .45, 'l': .8, 's': .72}
 FORT = {s['id']: s['fort'] for s in film if 'fort' in s}   # réglages par scène dans film.json : lent, pause, fort, choc, chap
 tg = np.arange(N) / SR; ten = np.zeros(N)
 for s in scenes: ten[int(s['start'] * SR):int((s['start'] + s['dur']) * SR) + 1] = FORT.get(s['id'], TENS[s['id'][0]])

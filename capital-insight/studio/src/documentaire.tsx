@@ -123,7 +123,7 @@ export const Marge: React.FC<S> = ({ p, b }) => {
 };
 /** BOUCLE : mécanisme qui s'auto-alimente. */
 export const Boucle: React.FC<S> = ({ p, b, dur }) => {
-  const t = useT(), c = p.up ? C.vert : C.rouge, P = [[960, 330], [1430, 800], [490, 800]], n = 3, spin = Math.max(0, t - b(2) - 0.8);
+  const t = useT(), c = p.c ? col(p.c) : p.up ? C.vert : C.rouge, P = [[960, 330], [1430, 800], [490, 800]], n = 3, spin = Math.max(0, t - b(2) - 0.8);
   return (
     <>
       <Titre t={p.title} u={p.unit} />
@@ -161,7 +161,7 @@ export const Crise: React.FC<S> = ({ p, b }) => {
     <div style={{ position: "absolute", left: M, top: 330, width: 960 }}><Up a={0.1} style={{ fontFamily: TEXTE, fontWeight: 700, fontSize: 44, color: C.rouge, marginBottom: 26 }}>{p.date}</Up><Mots t={p.title} a={0.3} size={104} /><Up a={cut} style={{ fontFamily: TEXTE, fontWeight: 500, fontSize: 40, color: C.texte2, marginTop: 36 }}>{p.sub}</Up></div></>;
 };
 /** TROIS CHIFFRES. */
-export const Trois: React.FC<S> = ({ p, b }) => { const t = useT(); return <><Titre t={p.title} u={p.unit} />{p.items.map((it: any, i: number) => <div key={i} style={{ position: "absolute", left: M, top: 270 + i * 232, width: 1680 }}><div style={{ height: 2, width: `${go(t, b(i), 1) * 100}%`, background: C.nuit3 }} /><Up a={b(i) + 0.1} style={{ position: "absolute", top: 62 }}><div style={{ fontFamily: TEXTE, fontWeight: 700, fontSize: 46, color: C.blanc }}>{it.l}</div><div style={{ fontFamily: TEXTE, fontWeight: 500, fontSize: 30, color: C.acier, marginTop: 10 }}>{it.s}</div></Up><div style={{ position: "absolute", right: 0, top: 48 }}><Compteur to={it.to} a={b(i) + 0.3} pre={it.pre} suffix={it.suffix} size={150} color={it.c === "green" ? C.vert : it.c === "white" ? C.blanc : C.rouge} /></div></div>)}</>; };
+export const Trois: React.FC<S> = ({ p, b }) => { const t = useT(); return <><Titre t={p.title} u={p.unit} />{p.items.map((it: any, i: number) => <div key={i} style={{ position: "absolute", left: M, top: 270 + i * 232, width: 1680 }}><div style={{ height: 2, width: `${go(t, b(i), 1) * 100}%`, background: C.nuit3 }} /><Up a={b(i) + 0.1} style={{ position: "absolute", top: 62 }}><div style={{ fontFamily: TEXTE, fontWeight: 700, fontSize: 46, color: C.blanc }}>{it.l}</div><div style={{ fontFamily: TEXTE, fontWeight: 500, fontSize: 30, color: C.acier, marginTop: 10 }}>{it.s}</div></Up><div style={{ position: "absolute", right: 0, top: 48 }}><Compteur to={it.to} a={b(i) + 0.3} pre={it.pre} dec={it.dec} suffix={it.suffix} size={150} color={it.c === "green" ? C.vert : it.c === "amber" ? C.ambre : it.c === "white" ? C.blanc : C.rouge} /></div></div>)}</>; };
 /** COMPARATIF en deux colonnes. */
 export const Comparatif: React.FC<S> = ({ p, b }) => { const t = useT(); return <><Titre t={p.title} u={p.unit} />{[p.a, p.b].map((s: any, i: number) => <div key={i} style={{ position: "absolute", left: M + i * 860, top: 280, width: 820, height: 640, background: i ? C.nuit2 : "transparent", borderTop: `8px solid ${i ? C.vert : C.ambre}`, padding: "44px 48px", boxSizing: "border-box", opacity: go(t, 0.2 + i * 0.2, 0.6) }}><div style={{ ...ttl, fontSize: 60, color: i ? C.vert : C.ambre, marginBottom: 34 }}>{s.t}</div>{s.rows.map((r: string, j: number) => <Up key={j} a={(j < 2 ? b(0) + 0.6 + j * 1.2 : b(1) + 0.4) + i * 0.35} style={{ borderTop: `1.5px solid ${C.nuit3}`, padding: "32px 0", fontFamily: TEXTE, fontWeight: 600, fontSize: 39, color: C.blanc }}>{r}</Up>)}</div>)}</>; };
 /** LEÇONS / points à retenir. */

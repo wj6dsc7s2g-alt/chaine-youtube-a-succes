@@ -4,7 +4,7 @@ import { Film, FilmProps, Scene, SceneDef } from "./Film";
 import { Compteur, doux, go, useT } from "./lib";
 import { Nom, Sigle, Volet } from "./marque";
 import { Bandeau } from "./documentaire";
-import { MiniBillet, MiniCourbe, MiniDeparts, MiniDuel, MiniExtremes, MiniIronie, MiniPanier, MiniPhoto, MiniSolde } from "./miniatures";
+import { MiniBillet, MiniCourbe, MiniDeparts, MiniDuel, MiniExtremes, MiniFonte, MiniIronie, MiniPanier, MiniPhoto, MiniSolde, MiniSuspects, MiniTicket } from "./miniatures";
 import { C, M, TEXTE } from "./theme";
 import catalogue from "./catalogue.json";
 import film01 from "../../documentaires/01-crises/film.json";
@@ -12,6 +12,8 @@ import film02 from "../../documentaires/02-monnaie/film.json";
 import timing02 from "../../documentaires/02-monnaie/timing.json";
 import film03 from "../../documentaires/03-investir-jeune/film.json";
 import timing03 from "../../documentaires/03-investir-jeune/timing.json";
+import film04 from "../../documentaires/04-inflation/film.json";
+import timing04 from "../../documentaires/04-inflation/timing.json";
 import courts01 from "../../documentaires/01-crises/shorts/timing.json";
 import { Court, Tps } from "./court";
 import timing01 from "../../documentaires/01-crises/timing.json";
@@ -27,7 +29,7 @@ const Transp: React.FC<{ quoi: string }> = ({ quoi }) => <AbsoluteFill>{quoi ===
 export const RemotionRoot: React.FC = () => (
   <>
     <Folder name="Documentaires">
-      {([["01-crises", film01, timing01], ["02-monnaie", film02, timing02], ["03-investir-jeune", film03, timing03]] as const).map(([id, scenes, timing]) => <Composition key={id} id={id} component={Film} {...HD} durationInFrames={Math.ceil(timing.total * FPS)} defaultProps={{ audio: `${id}.m4a`, scenes, timing } as unknown as FilmProps} />)}
+      {([["01-crises", film01, timing01], ["02-monnaie", film02, timing02], ["03-investir-jeune", film03, timing03], ["04-inflation", film04, timing04]] as const).map(([id, scenes, timing]) => <Composition key={id} id={id} component={Film} {...HD} durationInFrames={Math.ceil(timing.total * FPS)} defaultProps={{ audio: `${id}.m4a`, scenes, timing } as unknown as FilmProps} />)}
     </Folder>
     <Folder name="Shorts">{Object.entries(courts01 as unknown as Record<string, Tps>).map(([id, timing]) => <Composition key={id} id={id} component={Court} width={1080} height={1920} fps={FPS} durationInFrames={Math.ceil(timing.dur * FPS)} defaultProps={{ id, timing }} />)}</Folder>
     <Folder name="Modeles">{(catalogue as any[]).map((s) => <Composition key={s.id} id={"modele-" + s.id} component={Demo} {...HD} durationInFrames={Math.round(s.d * FPS)} defaultProps={{ s }} />)}</Folder>
@@ -42,6 +44,9 @@ export const RemotionRoot: React.FC = () => (
       <Still id="miniature-03-A-departs" component={MiniDeparts} width={1280} height={720} defaultProps={{ l: [["10 ANS"], ["D’ÉCART"]] }} />
       <Still id="miniature-03-B-extremes" component={MiniExtremes} width={1280} height={720} defaultProps={{ a: "−58 %", z: "+151 %", l: [["EN UN AN."], ["ET EN 20 ANS ?", C.vert]] }} />
       <Still id="miniature-03-C-panier" component={MiniPanier} width={1280} height={720} defaultProps={{ l: [["TOUT MISER"], ["SUR UNE SEULE ?", C.rouge]] }} />
+      <Still id="miniature-04-A-ticket" component={MiniTicket} width={1280} height={720} defaultProps={{ a: "20 €", z: "25 €", l: [["QUI"], ["FAIT"], ["ÇA ?", C.rouge]] }} />
+      <Still id="miniature-04-B-suspects" component={MiniSuspects} width={1280} height={720} defaultProps={{ noms: ["ÉNERGIE", "MARGES", "SALAIRES", "MONNAIE"], l: [["4 SUSPECTS,"], ["1 ADDITION", C.rouge]] }} />
+      <Still id="miniature-04-C-fonte" component={MiniFonte} width={1280} height={720} defaultProps={{ l: [["1 000 €"], ["QUI FONDENT", C.rouge]] }} />
     </Folder>
     <Folder name="Marque">
       <Still id="logo-horizontal" component={Marque} width={1400} height={500} defaultProps={{}} />

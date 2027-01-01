@@ -1,0 +1,683 @@
+1
+00:00:00,400 --> 00:00:06,062
+Voici un ticket de caisse. Du pain, de
+la viande, des laitages, des fruits.
+
+2
+00:00:06,062 --> 00:00:07,949
+Novembre 2020 : 20 euros.
+
+3
+00:00:08,449 --> 00:00:10,800
+Le même panier, six ans plus tard ?
+
+4
+00:00:10,800 --> 00:00:14,628
+Un peu plus de 25 euros. Et
+dans le sac, rien n'a changé.
+
+5
+00:00:15,728 --> 00:00:17,766
+L'alimentation a pris 25 %.
+
+6
+00:00:18,266 --> 00:00:20,987
+L'énergie du logement, près de 70 %.
+
+7
+00:00:21,487 --> 00:00:24,023
+Et l'ensemble des prix, plus de 21 %.
+
+8
+00:00:25,123 --> 00:00:26,405
+Tout le monde a son coupable.
+
+9
+00:00:27,405 --> 00:00:29,860
+L'énergie. Les marges des entreprises.
+
+10
+00:00:29,860 --> 00:00:32,315
+Les salaires. Ou la planche à billets.
+
+11
+00:00:33,315 --> 00:00:36,915
+Nous avons ouvert le dossier, et
+interrogé les quatre suspects.
+
+12
+00:00:36,915 --> 00:00:39,830
+La réponse n'est pas celle
+que l'on entend le plus.
+
+13
+00:00:47,630 --> 00:00:53,047
+Commençons par un malentendu. L'inflation
+n'est pas le niveau des prix.
+
+14
+00:00:53,047 --> 00:00:58,770
+C'est leur vitesse. En février 2023,
+en France, elle dépasse 7 % sur un an.
+
+15
+00:00:59,270 --> 00:01:02,331
+Puis elle ralentit. Mais
+ralentir n'est pas reculer.
+
+16
+00:01:02,331 --> 00:01:06,746
+Une voiture qui passe de cent trente à
+trente à l'heure continue d'avancer.
+
+17
+00:01:06,746 --> 00:01:07,629
+Les prix aussi.
+
+18
+00:01:08,129 --> 00:01:12,698
+Et fin 2026, elle accélère de nouveau :
+
+19
+00:01:12,698 --> 00:01:13,401
+3,1 %.
+
+20
+00:01:14,501 --> 00:01:18,174
+Pour la mesurer, les statisticiens
+suivent un immense panier.
+
+21
+00:01:18,174 --> 00:01:22,270
+Chaque produit y pèse selon la place
+qu'il occupe dans nos dépenses.
+
+22
+00:01:22,770 --> 00:01:25,372
+L'énergie s'envole. L'alimentation suit.
+
+23
+00:01:25,372 --> 00:01:30,382
+Les loyers, bien moins. Et les communications
+ont même baissé, d'environ 9 %.
+
+24
+00:01:31,482 --> 00:01:35,329
+Voilà pourquoi le chiffre
+officiel semble souvent trop bas.
+
+25
+00:01:35,329 --> 00:01:38,524
+Nous achetons du pain
+plusieurs fois par semaine.
+
+26
+00:01:38,524 --> 00:01:41,785
+Un téléphone, une fois tous
+les deux ou trois ans.
+
+27
+00:01:42,285 --> 00:01:45,380
+On remarque ce qui monte,
+et ce qu'on achète souvent.
+
+28
+00:01:45,380 --> 00:01:47,482
+Votre inflation dépend de votre vie.
+
+29
+00:01:47,482 --> 00:01:51,804
+Un chauffage au fioul, une longue route
+pour aller travailler, et l'indice
+
+30
+00:01:51,804 --> 00:01:53,497
+moyen ne vous ressemble plus.
+
+31
+00:01:54,597 --> 00:01:59,556
+Il existe même une hausse de prix
+qui ne se lit pas sur l'étiquette.
+
+32
+00:01:59,556 --> 00:02:03,202
+Le paquet coûte pareil,
+mais il en contient moins.
+
+33
+00:02:03,202 --> 00:02:08,525
+Depuis juillet 2024, en France, les
+magasins de plus de 400 m² doivent le
+
+34
+00:02:08,525 --> 00:02:10,567
+signaler, pendant deux mois.
+
+35
+00:02:14,267 --> 00:02:19,899
+Ce suspect a un casier. Fin 1973, les
+pays arabes producteurs de pétrole
+
+36
+00:02:19,899 --> 00:02:26,079
+réduisent leurs livraisons. En un mois,
+le prix du baril fait plus que doubler.
+
+37
+00:02:27,179 --> 00:02:32,626
+En France, l'inflation
+atteint 13,6 % en 1974.
+
+38
+00:02:33,126 --> 00:02:37,458
+Elle y reviendra en 1980, après
+le deuxième choc pétrolier.
+
+39
+00:02:37,458 --> 00:02:41,497
+En dix ans, les prix sont
+multipliés par presque trois.
+
+40
+00:02:41,997 --> 00:02:48,366
+Il faudra attendre 1986 pour revoir une
+inflation inférieure à trois pour cent.
+
+41
+00:02:49,466 --> 00:02:52,451
+Cinquante ans plus tard, même mécanique.
+
+42
+00:02:52,451 --> 00:02:56,704
+La Russie envahit l'Ukraine,
+puis coupe peu à peu le gaz.
+
+43
+00:02:56,704 --> 00:03:02,376
+En août 2022, le gaz européen coûte près
+de dix fois plus cher qu'en janvier
+
+44
+00:03:02,376 --> 00:03:02,749
+2021.
+
+45
+00:03:03,249 --> 00:03:06,196
+L'énergie se cache partout.
+Dans l'engrais du blé.
+
+46
+00:03:06,196 --> 00:03:09,261
+Dans le four du boulanger.
+Dans le camion qui livre.
+
+47
+00:03:10,361 --> 00:03:12,828
+Et en 2026, l'histoire recommence.
+
+48
+00:03:12,828 --> 00:03:15,296
+La guerre éclate au Proche-Orient.
+
+49
+00:03:15,296 --> 00:03:17,909
+Les prix des hydrocarbures flambent.
+
+50
+00:03:17,909 --> 00:03:23,498
+En novembre, les carburants coûtent près
+de 23 % de plus qu'un an auparavant.
+
+51
+00:03:24,598 --> 00:03:27,200
+Alors, affaire classée ? Pas tout à fait.
+
+52
+00:03:27,200 --> 00:03:31,771
+Quand le prix de l'énergie redescend,
+les autres prix, eux, redescendent
+
+53
+00:03:31,771 --> 00:03:32,342
+rarement.
+
+54
+00:03:33,242 --> 00:03:35,020
+L'énergie est bien le déclencheur.
+
+55
+00:03:35,020 --> 00:03:36,693
+Mais quelqu'un a pris le relais.
+
+56
+00:03:40,793 --> 00:03:43,673
+Imaginez une facture qui
+arrive de l'étranger.
+
+57
+00:03:43,673 --> 00:03:47,493
+L'énergie coûte plus cher.
+L'entreprise la reçoit en premier.
+
+58
+00:03:47,493 --> 00:03:50,687
+Pour ne pas la payer seule,
+elle augmente ses prix.
+
+59
+00:03:51,187 --> 00:03:54,787
+Le client la récupère. Son
+salaire achète moins de choses.
+
+60
+00:03:54,787 --> 00:03:56,836
+Il demande donc une augmentation.
+
+61
+00:03:57,336 --> 00:03:59,805
+Son employeur voit ses charges monter.
+
+62
+00:03:59,805 --> 00:04:01,820
+Et il augmente encore ses prix.
+
+63
+00:04:01,820 --> 00:04:04,485
+La facture n'a pas disparu. Elle circule.
+
+64
+00:04:05,585 --> 00:04:09,043
+Mais tous n'ont pas la même
+force pour la repousser.
+
+65
+00:04:09,043 --> 00:04:14,031
+Fin 2022, dans la zone euro, les profits
+par unité produite augmentent deux
+
+66
+00:04:14,031 --> 00:04:16,558
+fois plus vite que le coût du travail.
+
+67
+00:04:16,558 --> 00:04:21,679
+D'après la Banque centrale européenne,
+ils expliquent alors plus de la moitié
+
+68
+00:04:21,679 --> 00:04:24,007
+des tensions internes sur les prix.
+
+69
+00:04:25,107 --> 00:04:29,940
+Attention au raccourci. Un profit
+moyen cache des situations opposées.
+
+70
+00:04:29,940 --> 00:04:33,117
+Certaines entreprises
+ont gonflé leurs marges.
+
+71
+00:04:33,117 --> 00:04:35,396
+D'autres ont vu les leurs fondre.
+
+72
+00:04:35,396 --> 00:04:38,917
+Et ce chiffre décrit un
+moment précis, pas une loi.
+
+73
+00:04:40,017 --> 00:04:43,159
+Et les salaires ? En
+France, ils ont augmenté.
+
+74
+00:04:43,159 --> 00:04:48,417
+Mais moins vite que les prix. Selon
+l'Insee, à la mi-2027, les salaires réels
+
+75
+00:04:48,417 --> 00:04:53,129
+n'auraient toujours pas retrouvé
+leur niveau du début de la décennie.
+
+76
+00:04:53,629 --> 00:04:56,233
+Cette fois, le salarié a
+surtout couru derrière.
+
+77
+00:04:57,333 --> 00:04:59,590
+Cela n'a pas toujours été le cas.
+
+78
+00:04:59,590 --> 00:05:02,464
+Dans les années 70, les prix montent vite.
+
+79
+00:05:02,964 --> 00:05:05,654
+Beaucoup de salaires suivent,
+presque automatiquement.
+
+80
+00:05:06,154 --> 00:05:08,331
+Les coûts des entreprises augmentent.
+
+81
+00:05:08,331 --> 00:05:09,625
+Et les prix repartent.
+
+82
+00:05:10,725 --> 00:05:15,367
+En juin 1982, le gouvernement
+bloque les prix et les salaires.
+
+83
+00:05:15,367 --> 00:05:18,586
+Puis il met fin à cette
+course automatique.
+
+84
+00:05:19,086 --> 00:05:22,721
+L'inflation finit par tomber,
+aidée par la baisse du pétrole.
+
+85
+00:05:22,721 --> 00:05:26,594
+Mais la part des salaires dans la
+richesse produite recule aussi.
+
+86
+00:05:26,594 --> 00:05:28,263
+Là encore, quelqu'un a payé.
+
+87
+00:05:31,963 --> 00:05:37,779
+Reste la planche à billets. Entre 2015
+et 2020, le bilan des banques centrales
+
+88
+00:05:37,779 --> 00:05:42,552
+de la zone euro passe d'environ
+2 200 à 7 000 milliards d'euros.
+
+89
+00:05:42,552 --> 00:05:47,399
+Et l'inflation ? Elle reste presque
+toujours sous deux pour cent.
+
+90
+00:05:47,899 --> 00:05:52,000
+Puis l'économie rouvre, les chaînes
+d'approvisionnement craquent, l'énergie
+
+91
+00:05:52,000 --> 00:05:56,210
+flambe. Là, l'argent abondant trouve
+face à lui trop peu de choses à acheter.
+
+92
+00:05:56,710 --> 00:05:58,839
+La monnaie n'allume pas toujours le feu.
+
+93
+00:05:58,839 --> 00:06:01,129
+Mais quand il prend,
+elle peut l'alimenter.
+
+94
+00:06:02,229 --> 00:06:03,526
+Aucun des quatre n'agit seul.
+
+95
+00:06:04,026 --> 00:06:07,833
+Et c'est bien le problème. Car la police,
+elle, n'a presque qu'une seule arme.
+
+96
+00:06:08,933 --> 00:06:11,290
+Cette arme, c'est le taux d'intérêt.
+
+97
+00:06:11,290 --> 00:06:15,676
+En mars 1980, l'inflation américaine
+approche les quinze pour cent.
+
+98
+00:06:16,176 --> 00:06:21,315
+Paul Volcker, à la tête de la banque
+centrale, laisse le taux directeur monter
+
+99
+00:06:21,315 --> 00:06:24,477
+à dix-9 %. Emprunter
+devient presque impossible.
+
+100
+00:06:24,977 --> 00:06:28,647
+Trois ans plus tard, l'inflation
+est tombée sous trois pour cent.
+
+101
+00:06:28,647 --> 00:06:31,413
+Mais le chômage, lui, a
+frôlé les onze pour cent.
+
+102
+00:06:32,513 --> 00:06:37,668
+En Europe, la BCE fait passer le sien
+de moins 0,5 à quatre pour cent, en
+
+103
+00:06:37,668 --> 00:06:40,139
+quatorze mois. Puis elle le baisse.
+
+104
+00:06:40,639 --> 00:06:47,555
+Et en décembre 2026, face au nouveau
+choc, elle le relève encore :
+
+105
+00:06:47,555 --> 00:06:48,289
+2,75 %.
+
+106
+00:06:49,389 --> 00:06:53,630
+Mais un taux d'intérêt ne fabrique
+ni pétrole, ni gaz, ni blé.
+
+107
+00:06:53,630 --> 00:06:55,750
+Il agit en freinant les achats.
+
+108
+00:06:55,750 --> 00:06:58,965
+Donc aussi les projets,
+et parfois les emplois.
+
+109
+00:06:59,865 --> 00:07:03,662
+Le remède soigne la fièvre. Il
+peut aussi fatiguer le malade.
+
+110
+00:07:05,162 --> 00:07:08,332
+Alors, pourquoi viser deux
+pour cent, et pas zéro ?
+
+111
+00:07:08,332 --> 00:07:12,746
+Parce que des prix qui baissent partout
+peuvent aussi faire des dégâts.
+
+112
+00:07:12,746 --> 00:07:17,408
+La BCE veut garder une marge de sécurité
+contre ce risque, qu'on appelle la
+
+113
+00:07:17,408 --> 00:07:18,029
+déflation.
+
+114
+00:07:21,729 --> 00:07:24,706
+Reste la vraie question. Qui paie ?
+
+115
+00:07:24,706 --> 00:07:30,830
+En 2023, la hausse des prix représente
+un surcoût moyen de 730 euros par
+
+116
+00:07:30,830 --> 00:07:36,869
+personne pour les plus modestes, et
+de 2 170 euros pour les plus aisés.
+
+117
+00:07:37,369 --> 00:07:40,940
+Mais rapporté au niveau
+de vie, tout s'inverse.
+
+118
+00:07:40,940 --> 00:07:42,460
+Pour les uns, 7,1 %.
+
+119
+00:07:42,960 --> 00:07:44,999
+Pour les autres, 3,1 %.
+
+120
+00:07:46,099 --> 00:07:48,309
+Deuxième perdant : l'argent qui dort.
+
+121
+00:07:48,309 --> 00:07:51,894
+Prenez 1 000 euros, et laissez-les
+vingt ans, sans intérêts.
+
+122
+00:07:52,394 --> 00:07:57,433
+Avec deux pour cent d'inflation, il
+reste l'équivalent de 673 euros.
+
+123
+00:07:57,933 --> 00:08:01,101
+Avec cinq pour cent, à peine 377.
+
+124
+00:08:01,601 --> 00:08:06,571
+Avec dix pour cent, 149. Le chiffre
+sur le compte, lui, n'a pas bougé.
+
+125
+00:08:07,671 --> 00:08:11,044
+Il existe une astuce pour
+le calculer de tête.
+
+126
+00:08:11,044 --> 00:08:16,470
+Divisez 70 par l'inflation. À deux pour
+cent, les prix doublent en 35 ans.
+
+127
+00:08:16,970 --> 00:08:18,519
+À cinq pour cent, en 14 ans.
+
+128
+00:08:19,019 --> 00:08:20,344
+À dix pour cent, en 7 ans.
+
+129
+00:08:21,444 --> 00:08:23,877
+Et il y a des gagnants, plus discrets.
+
+130
+00:08:23,877 --> 00:08:28,422
+Celui qui a emprunté à taux fixe
+rembourse toujours la même mensualité.
+
+131
+00:08:28,422 --> 00:08:31,815
+Si son salaire augmente,
+elle pèse de moins en moins.
+
+132
+00:08:32,315 --> 00:08:35,474
+L'inflation ne détruit pas
+seulement du pouvoir d'achat.
+
+133
+00:08:35,474 --> 00:08:38,801
+Elle le déplace. De celui qui
+a prêté, vers celui qui doit.
+
+134
+00:08:39,901 --> 00:08:43,181
+Que faut-il retenir ? Un.
+L'inflation est une vitesse.
+
+135
+00:08:43,181 --> 00:08:45,914
+Quand elle ralentit, les
+prix montent encore.
+
+136
+00:08:46,414 --> 00:08:49,792
+Deux. Le plus souvent, ce
+n'est pas un coupable unique.
+
+137
+00:08:49,792 --> 00:08:52,126
+C'est un déclencheur, puis des relais.
+
+138
+00:08:52,626 --> 00:08:57,014
+Trois. Un salaire, un loyer, un
+livret ne se jugent jamais seuls.
+
+139
+00:08:57,014 --> 00:08:59,579
+Ils se comparent à la hausse des prix.
+
+140
+00:09:00,679 --> 00:09:02,747
+Reprenons notre ticket de caisse.
+
+141
+00:09:02,747 --> 00:09:05,567
+On dit souvent que
+l'inflation est un voleur.
+
+142
+00:09:05,567 --> 00:09:06,757
+C'est presque vrai.
+
+143
+00:09:08,157 --> 00:09:13,001
+Mais un voleur s'enfuit. L'inflation,
+elle, ressemble plutôt à une addition,
+
+144
+00:09:13,001 --> 00:09:18,036
+posée au milieu de la table. Et la seule
+vraie question, c'est de savoir qui va
+
+145
+00:09:18,036 --> 00:09:18,610
+la payer.
+
+146
+00:09:20,610 --> 00:09:25,317
+Pour comprendre l'argent avant de le
+placer, abonnez-vous à Capital Insight.
+
+147
+00:09:25,317 --> 00:09:30,210
+Dans le prochain documentaire, une banque
+solide le matin, fermée le lendemain.
+
+148
+00:09:30,210 --> 00:09:33,183
+Comment une banque peut-elle
+mourir en un jour ?

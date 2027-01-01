@@ -7,8 +7,8 @@ Un documentaire de 8 à 12 minutes par semaine au plus. Mieux vaut un bon film t
 | 1 | Pourquoi les crises se répètent | Pourquoi recommence-t-on ? | 1929, 2008, crédit | Prêt |
 | 2 | D'où vient l'argent ? | Qui crée la monnaie ? | BCE, Banque d'Angleterre | Prêt |
 | 3 | Investir à 20 ans | Que change le temps ? | 155 ans de Bourse, calcul maison | Prêt |
-| 4 | Pourquoi tout devient-il plus cher ? | D'où vient l'inflation, et qui y perd ? | Eurostat, 1970-1980, 2022 | Annoncé à la fin du film 3 |
-| 5 | Une banque peut-elle mourir en un jour ? | Comment naît une panique ? | Northern Rock, Silicon Valley Bank | À écrire |
+| 4 | Pourquoi tout devient-il plus cher ? | D'où vient l'inflation, et qui y perd ? | Eurostat, 1970-1980, 2022 | Prêt |
+| 5 | Une banque peut-elle mourir en un jour ? | Comment naît une panique ? | Northern Rock, Silicon Valley Bank | Annoncé à la fin du film 4 |
 | 6 | 1987, le krach oublié | Pourquoi −22,6 % en un jour sans dépression ? | Rapport Brady, S&P 500 | À écrire |
 | 7 | Acheter ou louer ? | Que disent vraiment les chiffres ? | Insee, notaires, taux de crédit | À écrire |
 | 8 | Qui possède la dette de la France ? | Un État peut-il faire faillite ? | Agence France Trésor, Insee | À écrire |
@@ -38,6 +38,6 @@ Heure proposée : 18 h, heure de Paris. C'est un point de départ, à ajuster av
 | Jeudi 21 janvier | Short 2 : 1987 | idem |
 | Dimanche 24 janvier | Film 3 : investir à 20 ans | `documentaires/03-investir-jeune/investir-a-20-ans.mp4` |
 | Mardi 26 janvier | Short 5 : le calme | `documentaires/01-crises/shorts/` |
-| Dimanche 7 février | Film 4 : l'inflation | à produire |
+| Dimanche 7 février | Film 4 : l’inflation | `documentaires/04-inflation/pourquoi-tout-devient-il-plus-cher.mp4` |
 
 Ensuite : un film toutes les deux semaines, le dimanche, et deux Shorts par semaine.

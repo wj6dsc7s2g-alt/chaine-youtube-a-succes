@@ -6,6 +6,7 @@ import { Intro, Outro, Volet } from "./marque";
 import * as G from "./graphiques";
 import * as Doc from "./documentaire";
 import * as Mo from "./monnaie";
+import * as En from "./enquete";
 
 /** Nom utilisé dans film.json → modèle */
 export const MODELES: Record<string, React.FC<S>> = {
@@ -13,6 +14,7 @@ export const MODELES: Record<string, React.FC<S>> = {
   Photo: Doc.Photo, Split: Doc.Deux, Stat: Doc.Chiffre, Key: Doc.Phrase, Cycle: Doc.Cycle, Chapter: Doc.Partie, Margin: Doc.Marge, Loop: Doc.Boucle, Flow: Doc.Mecanisme,
   Leverage: Doc.Levier, Crisis: Doc.Crise, Trio: Doc.Trois, Compare: Doc.Comparatif, Lessons: Doc.Lecons, Quote: Doc.Citation, City: Doc.Ville, Card: Doc.Fiche,
   Compte: Mo.Compte, Etages: Mo.Etages, Bilan: Mo.Bilan, Achat: Mo.Achat, Billet: Mo.Billet, Deux: Mo.DeuxDeparts, Plages: Mo.Plages, Nuee: Mo.Nuee,
+  Ticket: En.Ticket, Suspects: En.Suspects, Fonte: En.Fonte, Addition: En.Addition,
 };
 export type SceneDef = { id: string; t: string; p: any; s?: string; hold?: number; l: string[]; demo?: boolean };
 const typo = (v: any): any => (typeof v === "string" ? v.replace(/'/g, "’") : Array.isArray(v) ? v.map(typo) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, typo(x)])) : v);

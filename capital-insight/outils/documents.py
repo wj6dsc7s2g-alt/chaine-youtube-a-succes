@@ -42,9 +42,13 @@ def vis(s):
      'Deux': lambda: (f"Deux courbes d’épargne : {g('title')}", 'Départ à 20 ans contre 30 ans, écart final chiffré'),
      'Plages': lambda: (f"Plages du pire au meilleur : {g('title')}", 'Les barres se resserrent quand la durée augmente'),
      'Nuee': lambda: (f"Nuée d’entreprises : {g('title')}", 'Une seule case s’éteint, puis un panier où une case s’éteint sans effet'),
+     'Ticket': lambda: ('Ticket de caisse : le même panier, avant et après', 'Le ticket s’imprime, les nouveaux prix tombent ligne par ligne' if 'fin' not in p else 'Le ticket revient, face à « ' + ' '.join(map(net, p['fin'])) + ' »'),
+     'Suspects': lambda: (f"Tableau des quatre suspects : {g('title')}", 'Cartes posées une à une' if p.get('intro') else f"Une carte s’éclaire, le verdict « {p['verdict']['t']} » est tamponné"),
+     'Fonte': lambda: (f"1 000 € en cent cases : {g('title')}", 'Les cases s’éteignent à chaque taux d’inflation'),
+     'Addition': lambda: (f"Une facture passe de main en main : {g('title')}", 'La facture saute de l’entreprise au client, puis à l’employeur'),
     }[t]()
 SON = {'Chapter': 'Montée, souffle, impact grave', 'Intro': 'Montée, souffle, impact grave', 'Photo': 'Souffle et impact feutré', 'Split': 'Souffle et impact feutré', 'Crisis': 'Montée puis impact fort, pouls maximal', 'Outro': 'La nappe se retire'}
-NIV = {'h': 'tension', 'p': 'calme, attente', 'c': 'pouls montant', 'd': 'pouls soutenu', 'e': 'nappe ouverte', 'f': 'suspendu', 'g': 'tension retenue', 'z': 'ampleur finale', 'l': 'plein'}
+NIV = {'h': 'tension', 'a': 'calme, attente', 'b': 'pouls montant', 'p': 'calme, attente', 'c': 'pouls montant', 'd': 'pouls soutenu', 'e': 'nappe ouverte', 'f': 'suspendu', 'g': 'tension retenue', 'z': 'ampleur finale', 'l': 'plein'}
 sc = ['# Script final, prêt à enregistrer', '', f"Durée : {hm(json.load(open(D + '/timing.json'))['total'])}. Les nombres sont écrits en toutes lettres : c'est le texte exact lu par la voix. Une ligne vide correspond à une respiration.", '']
 sb = ['# Storyboard scène par scène', '', 'Généré depuis `film.json` et la durée réelle des prises de voix : il correspond exactement à la vidéo. Minutage au format minutes:secondes.', '', '| TIMESTAMP | NARRATION | VISUEL | ANIMATION | MUSIQUE / SON | TRANSITION |', '|---|---|---|---|---|---|']
 cp = []

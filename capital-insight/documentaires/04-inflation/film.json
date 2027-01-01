@@ -1,0 +1,896 @@
+[
+ {
+  "id": "h1",
+  "t": "Ticket",
+  "p": {
+   "la": "Nov. 2020",
+   "lz": "Nov. 2026",
+   "label": "Mêmes rayons, mêmes quantités",
+   "sub": "en six ans",
+   "items": [
+    {
+     "l": "Pain et céréales",
+     "a": 5,
+     "z": 6.16
+    },
+    {
+     "l": "Viande",
+     "a": 5,
+     "z": 6.25
+    },
+    {
+     "l": "Lait, fromage, œufs",
+     "a": 5,
+     "z": 6.35
+    },
+    {
+     "l": "Fruits",
+     "a": 5,
+     "z": 6.36
+    }
+   ]
+  },
+  "s": "Illustration : 5 € par rayon, prix moyens français. Source : Eurostat, via FRED ; calcul : Capital Insight",
+  "chap": "Le ticket de caisse",
+  "fort": 0.6,
+  "l": [
+   "Voici un ticket de caisse. Du pain, de la viande, des laitages, des fruits. Novembre deux mille vingt : vingt euros.",
+   "Le même panier, six ans plus tard ? Un peu plus de vingt-cinq euros. Et dans le sac, rien n'a changé."
+  ]
+ },
+ {
+  "id": "h2",
+  "t": "Trio",
+  "p": {
+   "title": "En six ans, en France",
+   "items": [
+    {
+     "to": 25.5,
+     "dec": 1,
+     "pre": "+",
+     "suffix": " %",
+     "l": "Alimentation",
+     "s": "hors boissons"
+    },
+    {
+     "to": 69.8,
+     "dec": 1,
+     "pre": "+",
+     "suffix": " %",
+     "l": "Énergie du logement",
+     "s": "électricité, gaz, fioul"
+    },
+    {
+     "to": 21.5,
+     "dec": 1,
+     "pre": "+",
+     "suffix": " %",
+     "l": "Tous les prix",
+     "s": "en moyenne",
+     "c": "white"
+    }
+   ]
+  },
+  "s": "Source : Eurostat (IPCH, France), via FRED ; calcul : Capital Insight",
+  "fort": 0.7,
+  "l": [
+   "L'alimentation a pris vingt-cinq pour cent.",
+   "L'énergie du logement, près de soixante-dix pour cent.",
+   "Et l'ensemble des prix, plus de vingt et un pour cent."
+  ]
+ },
+ {
+  "id": "h3",
+  "t": "Suspects",
+  "p": {
+   "title": "Qui a fait monter les prix ?",
+   "intro": true,
+   "q": "Un coupable ? Ou *une addition* ?"
+  },
+  "s": "Enquête : Capital Insight",
+  "pause": 0.5,
+  "fort": 0.8,
+  "l": [
+   "Tout le monde a son coupable.",
+   "L'énergie. Les marges des entreprises. Les salaires. Ou la planche à billets.",
+   "Nous avons ouvert le dossier, et interrogé les quatre suspects. La réponse n'est pas celle que l'on entend le plus."
+  ]
+ },
+ {
+  "id": "logo",
+  "t": "Intro",
+  "p": {},
+  "hold": 3.6,
+  "l": []
+ },
+ {
+  "id": "a0",
+  "t": "Chapter",
+  "p": {
+   "n": "1",
+   "title": "La scène du crime",
+   "sub": "Ce que mesure vraiment l’inflation"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "a1",
+  "t": "Line",
+  "p": {
+   "title": "L’inflation ralentit, les prix continuent de monter",
+   "unit": "France, hausse des prix sur un an, en %",
+   "series": [
+    {
+     "d": "frm",
+     "from": "2019-12",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "2023-02",
+    "2025-06",
+    "2026-11"
+   ],
+   "marks": [
+    {
+     "x": "2023-02",
+     "l": "Février 2023 : 7,3 %"
+    }
+   ]
+  },
+  "s": "Source : Eurostat, via FRED",
+  "l": [
+   "Commençons par un malentendu. L'inflation n'est pas le niveau des prix. C'est leur vitesse. En février deux mille vingt-trois, en France, elle dépasse sept pour cent sur un an.",
+   "Puis elle ralentit. Mais ralentir n'est pas reculer. Une voiture qui passe de cent trente à trente à l'heure continue d'avancer. Les prix aussi.",
+   "Et fin deux mille vingt-six, elle accélère de nouveau : trois virgule un pour cent."
+  ]
+ },
+ {
+  "id": "a2",
+  "t": "Bars",
+  "p": {
+   "title": "Tous les prix ne montent pas",
+   "unit": "France, évolution de novembre 2020 à novembre 2026",
+   "items": [
+    {
+     "l": "Énergie du logement",
+     "v": 69.8,
+     "b": 1,
+     "hl": true
+    },
+    {
+     "l": "Alimentation",
+     "v": 25.5,
+     "b": 1,
+     "hl": true
+    },
+    {
+     "l": "Loyers",
+     "v": 10.6,
+     "b": 1
+    }
+   ],
+   "suffix": " %",
+   "dec": 1,
+   "c": "red",
+   "avant": {
+    "t": "Un chiffre, des *milliers de prix*",
+    "s": "Un immense panier, pondéré par nos dépenses"
+   }
+  },
+  "s": "Source : Eurostat (IPCH, France), via FRED ; calcul : Capital Insight",
+  "l": [
+   "Pour la mesurer, les statisticiens suivent un immense panier. Chaque produit y pèse selon la place qu'il occupe dans nos dépenses.",
+   "L'énergie s'envole. L'alimentation suit. Les loyers, bien moins. Et les communications ont même baissé, d'environ neuf pour cent."
+  ]
+ },
+ {
+  "id": "a3",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "On voit *le pain*.",
+    "On oublie *le forfait*."
+   ]
+  },
+  "s": "Analyse : Capital Insight",
+  "l": [
+   "Voilà pourquoi le chiffre officiel semble souvent trop bas. Nous achetons du pain plusieurs fois par semaine. Un téléphone, une fois tous les deux ou trois ans.",
+   "On remarque ce qui monte, et ce qu'on achète souvent. Votre inflation dépend de votre vie. Un chauffage au fioul, une longue route pour aller travailler, et l'indice moyen ne vous ressemble plus."
+  ]
+ },
+ {
+  "id": "a4",
+  "t": "Stat",
+  "p": {
+   "label": "Surface au-delà de laquelle un magasin doit afficher la « réduflation »",
+   "to": 400,
+   "suffix": " m²",
+   "sub": "France, depuis le 1er juillet 2024, pendant deux mois"
+  },
+  "s": "Source : DGCCRF, arrêté du 16 avril 2024",
+  "beat": 0,
+  "l": [
+   "Il existe même une hausse de prix qui ne se lit pas sur l'étiquette. Le paquet coûte pareil, mais il en contient moins. Depuis juillet deux mille vingt-quatre, en France, les magasins de plus de quatre cents mètres carrés doivent le signaler, pendant deux mois."
+  ]
+ },
+ {
+  "id": "b0",
+  "t": "Chapter",
+  "p": {
+   "n": "2",
+   "title": "Le premier suspect",
+   "sub": "L’énergie"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "b1",
+  "t": "Stat",
+  "p": {
+   "label": "Prix du baril de pétrole américain",
+   "from": 4.31,
+   "to": 10.11,
+   "dec": 2,
+   "suffix": " $",
+   "sub": "décembre 1973 → janvier 1974",
+   "c": "amber"
+  },
+  "s": "Source : prix affiché du WTI, FRED",
+  "l": [
+   "Ce suspect a un casier. Fin mille neuf cent soixante-treize, les pays arabes producteurs de pétrole réduisent leurs livraisons. En un mois, le prix du baril fait plus que doubler."
+  ]
+ },
+ {
+  "id": "b2",
+  "t": "Line",
+  "p": {
+   "title": "Dix ans de hausse",
+   "unit": "France, inflation annuelle moyenne, en %",
+   "series": [
+    {
+     "d": "fran",
+     "from": "1965-01",
+     "to": "1990-01",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "1974-01",
+    "1986-01",
+    "1990-01"
+   ],
+   "marks": [
+    {
+     "x": "1974-01",
+     "l": "1974 : 13,6 %",
+     "dx": -215
+    },
+    {
+     "x": "1980-01",
+     "l": "1980 : 13,6 %"
+    }
+   ]
+  },
+  "s": "Source : Banque mondiale, via FRED ; calcul : Capital Insight, 1974 – 1983",
+  "fort": 0.7,
+  "l": [
+   "En France, l'inflation atteint treize virgule six pour cent en mille neuf cent soixante-quatorze.",
+   "Elle y reviendra en mille neuf cent quatre-vingt, après le deuxième choc pétrolier. En dix ans, les prix sont multipliés par presque trois.",
+   "Il faudra attendre mille neuf cent quatre-vingt-six pour revoir une inflation inférieure à trois pour cent."
+  ]
+ },
+ {
+  "id": "b3",
+  "t": "Line",
+  "p": {
+   "title": "Le choc du gaz",
+   "unit": "Prix du gaz naturel en Europe, en dollars par million de BTU",
+   "series": [
+    {
+     "d": "gaz",
+     "from": "2019-01",
+     "c": "amber"
+    }
+   ],
+   "stops": [
+    "2022-08",
+    "2026-11"
+   ],
+   "marks": [
+    {
+     "x": "2022-08",
+     "l": "Août 2022 : 70 $"
+    }
+   ]
+  },
+  "s": "Source : FMI, via FRED",
+  "l": [
+   "Cinquante ans plus tard, même mécanique. La Russie envahit l'Ukraine, puis coupe peu à peu le gaz. En août deux mille vingt-deux, le gaz européen coûte près de dix fois plus cher qu'en janvier deux mille vingt et un.",
+   "L'énergie se cache partout. Dans l'engrais du blé. Dans le four du boulanger. Dans le camion qui livre."
+  ]
+ },
+ {
+  "id": "b4",
+  "t": "Stat",
+  "p": {
+   "label": "Carburants et lubrifiants en France, sur un an",
+   "to": 22.8,
+   "dec": 1,
+   "pre": "+",
+   "suffix": " %",
+   "sub": "novembre 2025 → novembre 2026",
+   "c": "red"
+  },
+  "s": "Sources : Insee, Note de conjoncture, décembre 2026 ; Eurostat, via FRED",
+  "fort": 0.7,
+  "l": [
+   "Et en deux mille vingt-six, l'histoire recommence. La guerre éclate au Proche-Orient. Les prix des hydrocarbures flambent. En novembre, les carburants coûtent près de vingt-trois pour cent de plus qu'un an auparavant."
+  ]
+ },
+ {
+  "id": "b5",
+  "t": "Suspects",
+  "p": {
+   "title": "Le premier verdict",
+   "on": 0,
+   "verdict": {
+    "t": "Déclencheur",
+    "c": "red"
+   },
+   "vb": 1
+  },
+  "s": "Analyse : Capital Insight",
+  "pause": 0.4,
+  "l": [
+   "Alors, affaire classée ? Pas tout à fait. Quand le prix de l'énergie redescend, les autres prix, eux, redescendent rarement.",
+   "L'énergie est bien le déclencheur. Mais quelqu'un a pris le relais."
+  ]
+ },
+ {
+  "id": "c0",
+  "t": "Chapter",
+  "p": {
+   "n": "3",
+   "title": "Les relais",
+   "sub": "Les marges et les salaires"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "c1",
+  "t": "Addition",
+  "p": {
+   "title": "Une facture que personne ne veut garder",
+   "facture": "Énergie importée",
+   "qui": [
+    "L’entreprise",
+    "Le client",
+    "L’employeur"
+   ],
+   "dit": [
+    "Ses coûts montent. Elle augmente ses prix.",
+    "Son pouvoir d’achat baisse. Il demande une hausse de salaire.",
+    "Ses charges montent. Il augmente encore ses prix."
+   ]
+  },
+  "s": "Schéma simplifié : Capital Insight",
+  "l": [
+   "Imaginez une facture qui arrive de l'étranger. L'énergie coûte plus cher. L'entreprise la reçoit en premier. Pour ne pas la payer seule, elle augmente ses prix.",
+   "Le client la récupère. Son salaire achète moins de choses. Il demande donc une augmentation.",
+   "Son employeur voit ses charges monter. Et il augmente encore ses prix. La facture n'a pas disparu. Elle circule."
+  ]
+ },
+ {
+  "id": "c2",
+  "t": "Stat",
+  "p": {
+   "label": "Hausse des profits par unité produite, zone euro",
+   "to": 9.4,
+   "dec": 1,
+   "pre": "+",
+   "suffix": " %",
+   "sub": "fin 2022, sur un an. Coût du travail par unité : +4,7 %",
+   "c": "amber"
+  },
+  "s": "Source : BCE, The ECB Blog, 30 mars 2023, quatrième trimestre 2022",
+  "fort": 0.6,
+  "l": [
+   "Mais tous n'ont pas la même force pour la repousser. Fin deux mille vingt-deux, dans la zone euro, les profits par unité produite augmentent deux fois plus vite que le coût du travail. D'après la Banque centrale européenne, ils expliquent alors plus de la moitié des tensions internes sur les prix."
+  ]
+ },
+ {
+  "id": "c3",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Pas *toutes* les entreprises.",
+    "Pas *tout le temps*."
+   ]
+  },
+  "s": "Interprétation : Capital Insight, d'après la BCE",
+  "lent": true,
+  "l": [
+   "Attention au raccourci. Un profit moyen cache des situations opposées. Certaines entreprises ont gonflé leurs marges. D'autres ont vu les leurs fondre. Et ce chiffre décrit un moment précis, pas une loi."
+  ]
+ },
+ {
+  "id": "c4",
+  "t": "Suspects",
+  "p": {
+   "title": "Et les salaires ?",
+   "on": 2,
+   "v": [
+    {
+     "t": "Déclencheur",
+     "c": "red"
+    },
+    {
+     "t": "Relais",
+     "c": "amber"
+    },
+    null,
+    null
+   ],
+   "verdict": {
+    "t": "Surtout victime"
+   },
+   "vb": 1
+  },
+  "s": "Source : Insee, Note de conjoncture, décembre 2026 (prévision)",
+  "fort": 0.55,
+  "l": [
+   "Et les salaires ? En France, ils ont augmenté. Mais moins vite que les prix. Selon l'Insee, à la mi-deux mille vingt-sept, les salaires réels n'auraient toujours pas retrouvé leur niveau du début de la décennie.",
+   "Cette fois, le salarié a surtout couru derrière."
+  ]
+ },
+ {
+  "id": "c5",
+  "t": "Loop",
+  "p": {
+   "title": "La spirale des années 1970",
+   "up": true,
+   "c": "red",
+   "nodes": [
+    "Les prix montent",
+    "Les salaires suivent",
+    "Les coûts augmentent"
+   ]
+  },
+  "s": "Schéma simplifié : Capital Insight, d'après Encyclopædia Universalis",
+  "l": [
+   "Cela n'a pas toujours été le cas. Dans les années soixante-dix, les prix montent vite.",
+   "Beaucoup de salaires suivent, presque automatiquement.",
+   "Les coûts des entreprises augmentent. Et les prix repartent."
+  ]
+ },
+ {
+  "id": "c6",
+  "t": "Line",
+  "p": {
+   "title": "1982 : la France coupe le lien",
+   "unit": "France, inflation annuelle moyenne, en %",
+   "series": [
+    {
+     "d": "fran",
+     "from": "1978-01",
+     "to": "1990-01",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "1982-01",
+    "1990-01"
+   ],
+   "marks": [
+    {
+     "x": "1982-01",
+     "l": "Juin 1982 : blocage",
+     "dx": 28
+    }
+   ]
+  },
+  "s": "Sources : Banque mondiale, via FRED ; Universalis ; Larousse, Journal de l'année",
+  "l": [
+   "En juin mille neuf cent quatre-vingt-deux, le gouvernement bloque les prix et les salaires. Puis il met fin à cette course automatique.",
+   "L'inflation finit par tomber, aidée par la baisse du pétrole. Mais la part des salaires dans la richesse produite recule aussi. Là encore, quelqu'un a payé."
+  ]
+ },
+ {
+  "id": "d0",
+  "t": "Chapter",
+  "p": {
+   "n": "4",
+   "title": "Le quatrième suspect",
+   "sub": "La monnaie, et ceux qui la pilotent"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "d1",
+  "t": "Line",
+  "p": {
+   "title": "La monnaie, longtemps sans inflation",
+   "unit": "Zone euro, hausse des prix sur un an, en %",
+   "series": [
+    {
+     "d": "ipce",
+     "from": "2015-01",
+     "c": "red"
+    }
+   ],
+   "stops": [
+    "2020-12",
+    "2022-10",
+    "2026-11"
+   ],
+   "marks": [
+    {
+     "x": "2022-10",
+     "l": "Octobre 2022 : 10,6 %",
+     "dx": -340
+    }
+   ]
+  },
+  "s": "Sources : BCE et Eurostat, via FRED. Interprétation : Capital Insight",
+  "l": [
+   "Reste la planche à billets. Entre deux mille quinze et deux mille vingt, le bilan des banques centrales de la zone euro passe d'environ deux mille deux cents à sept mille milliards d'euros. Et l'inflation ? Elle reste presque toujours sous deux pour cent.",
+   "Puis l'économie rouvre, les chaînes d'approvisionnement craquent, l'énergie flambe. Là, l'argent abondant trouve face à lui trop peu de choses à acheter.",
+   "La monnaie n'allume pas toujours le feu. Mais quand il prend, elle peut l'alimenter."
+  ]
+ },
+ {
+  "id": "d2",
+  "t": "Suspects",
+  "p": {
+   "title": "Quatre suspects, quatre rôles",
+   "on": 3,
+   "v": [
+    {
+     "t": "Déclencheur",
+     "c": "red"
+    },
+    {
+     "t": "Relais",
+     "c": "amber"
+    },
+    {
+     "t": "Surtout victime"
+    },
+    null
+   ],
+   "verdict": {
+    "t": "Carburant, parfois",
+    "c": "amber"
+   },
+   "vb": 1
+  },
+  "s": "Analyse : Capital Insight, période 2021 – 2026",
+  "l": [
+   "Aucun des quatre n'agit seul.",
+   "Et c'est bien le problème. Car la police, elle, n'a presque qu'une seule arme."
+  ]
+ },
+ {
+  "id": "d3",
+  "t": "Line",
+  "p": {
+   "title": "Le remède de Paul Volcker",
+   "unit": "États-Unis, en %",
+   "series": [
+    {
+     "d": "ffl",
+     "from": "1977-01",
+     "to": "1984-01",
+     "c": "amber",
+     "l": "Taux directeur"
+    },
+    {
+     "d": "usi",
+     "from": "1977-01",
+     "to": "1984-01",
+     "c": "red",
+     "l": "Inflation"
+    }
+   ],
+   "stops": [
+    "1980-03",
+    "1981-06",
+    "1984-01"
+   ]
+  },
+  "s": "Sources : FRED ; Federal Reserve History",
+  "fort": 0.75,
+  "l": [
+   "Cette arme, c'est le taux d'intérêt. En mars mille neuf cent quatre-vingt, l'inflation américaine approche les quinze pour cent.",
+   "Paul Volcker, à la tête de la banque centrale, laisse le taux directeur monter à dix-neuf pour cent. Emprunter devient presque impossible.",
+   "Trois ans plus tard, l'inflation est tombée sous trois pour cent. Mais le chômage, lui, a frôlé les onze pour cent."
+  ]
+ },
+ {
+  "id": "d4",
+  "t": "Line",
+  "p": {
+   "title": "Le taux de la BCE",
+   "unit": "Taux de la facilité de dépôt, en %",
+   "series": [
+    {
+     "d": "bce",
+     "from": "2019-01",
+     "c": "amber"
+    }
+   ],
+   "stops": [
+    "2023-09",
+    "2026-12"
+   ],
+   "marks": [
+    {
+     "x": "2023-09",
+     "l": "Septembre 2023 : 4 %"
+    }
+   ]
+  },
+  "s": "Source : BCE, décision du 17 décembre 2026, et FRED",
+  "l": [
+   "En Europe, la BCE fait passer le sien de moins zéro virgule cinq à quatre pour cent, en quatorze mois. Puis elle le baisse.",
+   "Et en décembre deux mille vingt-six, face au nouveau choc, elle le relève encore : deux virgule soixante-quinze pour cent."
+  ]
+ },
+ {
+  "id": "d5",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Un taux ne fabrique",
+    "pas de *pétrole*."
+   ]
+  },
+  "lent": true,
+  "pause": 0.4,
+  "l": [
+   "Mais un taux d'intérêt ne fabrique ni pétrole, ni gaz, ni blé. Il agit en freinant les achats. Donc aussi les projets, et parfois les emplois.",
+   "Le remède soigne la fièvre. Il peut aussi fatiguer le malade."
+  ]
+ },
+ {
+  "id": "d6",
+  "t": "Key",
+  "p": {
+   "lines": [
+    "Pourquoi pas",
+    "*zéro* ?"
+   ]
+  },
+  "s": "Source : BCE, stratégie de politique monétaire",
+  "l": [
+   "Alors, pourquoi viser deux pour cent, et pas zéro ? Parce que des prix qui baissent partout peuvent aussi faire des dégâts. La BCE veut garder une marge de sécurité contre ce risque, qu'on appelle la déflation."
+  ]
+ },
+ {
+  "id": "e0",
+  "t": "Chapter",
+  "p": {
+   "n": "5",
+   "title": "Qui paie l’addition ?",
+   "sub": "Les perdants, et les gagnants"
+  },
+  "hold": 2.6,
+  "l": []
+ },
+ {
+  "id": "e1",
+  "t": "Bars",
+  "p": {
+   "title": "Le même choc, deux vies",
+   "unit": "France 2023, surcoût lié à l’inflation, en % du niveau de vie, avant hausse des revenus",
+   "items": [
+    {
+     "l": "Les 10 % les plus modestes",
+     "v": 7.1,
+     "b": 1,
+     "hl": true
+    },
+    {
+     "l": "Les 10 % les plus aisés",
+     "v": 3.1,
+     "b": 2
+    }
+   ],
+   "suffix": " %",
+   "dec": 1,
+   "c": "red",
+   "avant": {
+    "t": "La même hausse, pas le même *poids*",
+    "s": "730 € pour les uns, 2 170 € pour les autres"
+   }
+  },
+  "s": "Source : Insee, 2024, à consommation inchangée",
+  "fort": 0.65,
+  "l": [
+   "Reste la vraie question. Qui paie ? En deux mille vingt-trois, la hausse des prix représente un surcoût moyen de sept cent trente euros par personne pour les plus modestes, et de deux mille cent soixante-dix euros pour les plus aisés.",
+   "Mais rapporté au niveau de vie, tout s'inverse. Pour les uns, sept virgule un pour cent.",
+   "Pour les autres, trois virgule un pour cent."
+  ]
+ },
+ {
+  "id": "e2",
+  "t": "Fonte",
+  "p": {
+   "title": "1 000 € qui dorment",
+   "unit": "Pouvoir d’achat restant d’une somme qui ne rapporte rien",
+   "r": [
+    {
+     "t": "2 % par an",
+     "n": 67.3
+    },
+    {
+     "t": "5 % par an",
+     "n": 37.7
+    },
+    {
+     "t": "10 % par an",
+     "n": 14.9
+    }
+   ]
+  },
+  "s": "Calcul théorique : Capital Insight",
+  "fort": 0.6,
+  "l": [
+   "Deuxième perdant : l'argent qui dort. Prenez mille euros, et laissez-les vingt ans, sans intérêts.",
+   "Avec deux pour cent d'inflation, il reste l'équivalent de six cent soixante-treize euros.",
+   "Avec cinq pour cent, à peine trois cent soixante-dix-sept.",
+   "Avec dix pour cent, cent quarante-neuf. Le chiffre sur le compte, lui, n'a pas bougé."
+  ]
+ },
+ {
+  "id": "e3",
+  "t": "Trio",
+  "p": {
+   "title": "La règle de 70",
+   "unit": "70 ÷ inflation ≈ nombre d’années pour que les prix doublent",
+   "items": [
+    {
+     "to": 35,
+     "suffix": " ans",
+     "l": "à 2 % par an",
+     "s": "70 ÷ 2",
+     "c": "white"
+    },
+    {
+     "to": 14,
+     "suffix": " ans",
+     "l": "à 5 % par an",
+     "s": "70 ÷ 5",
+     "c": "amber"
+    },
+    {
+     "to": 7,
+     "suffix": " ans",
+     "l": "à 10 % par an",
+     "s": "70 ÷ 10"
+    }
+   ]
+  },
+  "s": "Approximation mathématique usuelle",
+  "l": [
+   "Il existe une astuce pour le calculer de tête. Divisez soixante-dix par l'inflation. À deux pour cent, les prix doublent en trente-cinq ans.",
+   "À cinq pour cent, en quatorze ans.",
+   "À dix pour cent, en sept ans."
+  ]
+ },
+ {
+  "id": "e4",
+  "t": "Compare",
+  "p": {
+   "title": "L’inflation déplace la richesse",
+   "a": {
+    "t": "Souvent perdant",
+    "rows": [
+     "L’épargne mal rémunérée",
+     "Le revenu qui ne suit pas",
+     "Celui qui a prêté"
+    ]
+   },
+   "b": {
+    "t": "Souvent gagnant",
+    "rows": [
+     "La dette à taux fixe",
+     "À condition que le revenu suive",
+     "Celui qui doit"
+    ]
+   }
+  },
+  "s": "Principe général. Contenu éducatif",
+  "l": [
+   "Et il y a des gagnants, plus discrets. Celui qui a emprunté à taux fixe rembourse toujours la même mensualité. Si son salaire augmente, elle pèse de moins en moins.",
+   "L'inflation ne détruit pas seulement du pouvoir d'achat. Elle le déplace. De celui qui a prêté, vers celui qui doit."
+  ]
+ },
+ {
+  "id": "e5",
+  "t": "Lessons",
+  "p": {
+   "title": "Trois idées à garder",
+   "items": [
+    {
+     "t": "L’inflation est une vitesse",
+     "s": "Quand elle ralentit, les prix montent encore."
+    },
+    {
+     "t": "Un déclencheur, puis des relais",
+     "s": "L’énergie allume souvent, le reste propage."
+    },
+    {
+     "t": "Comparer avec l’inflation",
+     "s": "Un salaire ou un livret se juge après hausse des prix."
+    }
+   ]
+  },
+  "s": "Contenu éducatif, pas un conseil en investissement",
+  "l": [
+   "Que faut-il retenir ? Un. L'inflation est une vitesse. Quand elle ralentit, les prix montent encore.",
+   "Deux. Le plus souvent, ce n'est pas un coupable unique. C'est un déclencheur, puis des relais.",
+   "Trois. Un salaire, un loyer, un livret ne se jugent jamais seuls. Ils se comparent à la hausse des prix."
+  ]
+ },
+ {
+  "id": "z1",
+  "t": "Ticket",
+  "p": {
+   "la": "Nov. 2020",
+   "lz": "Nov. 2026",
+   "items": [
+    {
+     "l": "Pain et céréales",
+     "a": 5,
+     "z": 6.16
+    },
+    {
+     "l": "Viande",
+     "a": 5,
+     "z": 6.25
+    },
+    {
+     "l": "Lait, fromage, œufs",
+     "a": 5,
+     "z": 6.35
+    },
+    {
+     "l": "Fruits",
+     "a": 5,
+     "z": 6.36
+    }
+   ],
+   "fin": [
+    "Pas vraiment *un voleur*.",
+    "Plutôt *une addition*."
+   ]
+  },
+  "s": "Illustration : 5 € par rayon. Source : Eurostat, via FRED ; calcul : Capital Insight",
+  "chap": "L’addition",
+  "lent": true,
+  "pause": 0.9,
+  "fort": 0.7,
+  "l": [
+   "Reprenons notre ticket de caisse. On dit souvent que l'inflation est un voleur. C'est presque vrai.",
+   "Mais un voleur s'enfuit. L'inflation, elle, ressemble plutôt à une addition, posée au milieu de la table. Et la seule vraie question, c'est de savoir qui va la payer."
+  ]
+ },
+ {
+  "id": "z2",
+  "t": "Outro",
+  "p": {
+   "next": "Une banque peut-elle mourir en un jour ?",
+   "mention": "Voix off de synthèse. Contenu éducatif, pas un conseil en investissement. Risque de perte en capital."
+  },
+  "hold": 10,
+  "l": [
+   "Pour comprendre l'argent avant de le placer, abonnez-vous à Capital Insight. Dans le prochain documentaire, une banque solide le matin, fermée le lendemain. Comment une banque peut-elle mourir en un jour ?"
+  ]
+ }
+]

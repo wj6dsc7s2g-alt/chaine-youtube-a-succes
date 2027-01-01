@@ -14,4 +14,10 @@ for k, (i, d, q) in S.items():
 # séries dérivées : inflation zone euro sur un an, indice français ramené à 100 en novembre 2016
 h = dict(D['hicp']); k = [a for a, _ in D['hicp']]; D['ipce'] = [[k[i], round(100 * (h[k[i]] / h[k[i - 12]] - 1), 2)] for i in range(12, len(k))]
 b = D['hfr'][0][1]; D['hfr'] = [[a, round(v / b * 100, 2)] for a, v in D['hfr']]
+# film 4 : inflation française (annuelle, puis mensuelle sur un an), prix du gaz européen, États-Unis depuis 1970
+def brut(i): return {a[:7]: float(b) for a, b in list(csv.reader(io.StringIO(urllib.request.urlopen(f'https://fred.stlouisfed.org/graph/fredgraph.csv?id={i}', timeout=40).read().decode())))[1:] if b not in ('', '.')}
+def an(d): return {k: round(100 * (v / d[f'{int(k[:4]) - 1}{k[4:]}'] - 1), 2) for k, v in d.items() if f'{int(k[:4]) - 1}{k[4:]}' in d}
+for k, f, d in (('fran', lambda: brut('FPCPITOTLZGFRA'), '1965'), ('frm', lambda: an(brut('CP0000FRM086NEST')), '2019-12'), ('gaz', lambda: brut('PNGASEUUSDM'), '2019-01'), ('usi', lambda: an(brut('CPIAUCNS')), '1970'), ('ffl', lambda: brut('FEDFUNDS'), '1970')):
+    try: D[k] = [[a, round(b, 2)] for a, b in f().items() if a >= d]; print(k, D[k][-1])
+    except Exception as e: print(k, 'non actualisée :', e)
 json.dump(D, open(P, 'w'), separators=(',', ':'))
